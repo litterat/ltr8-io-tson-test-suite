@@ -1,0 +1,10 @@
+!!id:"https://tson.io/test-suite/class2/validate/invalid/a-time-beyond-eighteen-hours-of-offset-and-past-its-max-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/validate-sidecar.tn"
+{
+  spec: "[TSON-DATA] §5.4, [TSON-SCHEMA] §5.5"
+  description: "`early` is `before_two`, whose `max` is `02:00:00Z`. `10:00:00+20:00` is `14:00:00Z`: the token is a time, so the refusal is the bound's and a validation error, not a token no atom accepts. RFC 3339's `time-numoffset` runs to 23:59 either side, and a processor whose host type holds a narrower offset still reads the value."
+  error: {
+    category: validation
+    path: "/early"
+  }
+}

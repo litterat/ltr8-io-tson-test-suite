@@ -1,0 +1,5 @@
+!!id:"https://tson.io/test-suite/class2/validate/valid/a-datetime-whose-negative-offset-is-beyond-eighteen-hours.tn"
+!!import:"https://tson.io/test-suite/schemas/fixtures/validate-instant-bounds.tn"
+!moments {
+  instant: "2025-12-31T04:01:00-19:59"
+}

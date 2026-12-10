@@ -1,0 +1,7 @@
+!!id:"https://tson.io/test-suite/class2/validate/valid/a-time-at-the-unknown-offset-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/validate-sidecar.tn"
+{
+  spec: "[TSON-DATA] §5.4, [TSON-SCHEMA] §5.5"
+  description: "`clock` is `noon`, pinned at `12:00:00Z`. `-00:00`, RFC 3339 §4.3's unknown offset, is the same time of day as `Z`, so `12:00:00-00:00` is the pinned value and is admitted."
+  valid: _
+}

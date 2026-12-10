@@ -1,0 +1,7 @@
+!!id:"https://tson.io/test-suite/class2/validate/valid/a-datetime-whose-negative-offset-is-beyond-eighteen-hours-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/validate-sidecar.tn"
+{
+  spec: "[TSON-DATA] §5.4, [TSON-SCHEMA] §5.5"
+  description: "`instant` is `new_year`, pinned at `2026-01-01T00:00:00Z`. `2025-12-31T04:01:00-19:59` is that instant and is admitted. RFC 3339's `time-numoffset` runs to 23:59 either side, and a processor whose host type holds a narrower offset still reads the value."
+  valid: _
+}
