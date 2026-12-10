@@ -1,0 +1,17 @@
+!!id:"https://tson.io/test-suite/class2/schema/valid/a-media-type-suffix-of-127-characters-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.5"
+  description: """
+    An entry of `suffixes` is an RFC 6838 restricted name, of at most 127 characters. A suffix of 127
+    characters follows no `+` in a subtype, which is itself at most 127, but it admits the subtype that is
+    the suffix itself, so the body admits a value and the schema resolves.
+    """
+  valid: {
+    resolved: """
+      !schema {
+        long_suffix => !net.media_type_type { suffixes: [s012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789abcdef] }
+      }
+      """
+  }
+}

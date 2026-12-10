@@ -1,0 +1,13 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/a-media-type-suffix-that-is-empty-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.5"
+  description: """
+    An entry of `suffixes` is an RFC 6838 restricted name, which has at least one character. The empty text
+    is not a suffix, though a subtype may end in `+`: a suffix also admits the subtype that is the suffix
+    itself, and no subtype is empty.
+    """
+  error: {
+    category: resolver
+  }
+}

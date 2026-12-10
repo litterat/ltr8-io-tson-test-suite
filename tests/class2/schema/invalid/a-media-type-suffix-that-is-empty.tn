@@ -1,0 +1,5 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/a-media-type-suffix-that-is-empty.tn"
+!!import:"https://tson.io/2026/40/m/net.tn"
+!schema {
+  any_plus => !net.media_type_type { suffixes: [""] }
+}
