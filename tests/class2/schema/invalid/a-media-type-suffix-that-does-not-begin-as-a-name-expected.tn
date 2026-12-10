@@ -1,0 +1,13 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/a-media-type-suffix-that-does-not-begin-as-a-name-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.5"
+  description: """
+    An entry of `suffixes` is an RFC 6838 restricted name, whose first character is a letter or a digit.
+    `-json` may follow a subtype's `+`, but a suffix also admits the subtype that is the suffix itself, and
+    `-json` is no subtype.
+    """
+  error: {
+    category: resolver
+  }
+}

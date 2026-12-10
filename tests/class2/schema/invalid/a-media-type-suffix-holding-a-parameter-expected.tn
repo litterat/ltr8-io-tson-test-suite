@@ -1,0 +1,14 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/a-media-type-suffix-holding-a-parameter-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.5"
+  description: """
+    An entry of `suffixes` is an RFC 6839 structured suffix, the text after a subtype's last `+`, and so an
+    RFC 6838 restricted name. `json;a=b` holds `;`, which no restricted name does: it is not a suffix, and a
+    processor that judged it by reading a media type built from it would take the `;` for a parameter's
+    separator and accept the schema.
+    """
+  error: {
+    category: resolver
+  }
+}

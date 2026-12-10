@@ -1,0 +1,5 @@
+!!id:"https://tson.io/test-suite/class2/schema/valid/a-media-type-suffix-of-127-characters.tn"
+!!import:"https://tson.io/2026/40/m/net.tn"
+!schema {
+  long_suffix => !net.media_type_type { suffixes: [s012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789abcdef] }
+}

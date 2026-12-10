@@ -1,0 +1,5 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/a-media-type-suffix-that-does-not-begin-as-a-name.tn"
+!!import:"https://tson.io/2026/40/m/net.tn"
+!schema {
+  dashed => !net.media_type_type { suffixes: ["-json"] }
+}

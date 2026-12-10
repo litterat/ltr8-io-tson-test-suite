@@ -1,0 +1,5 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/a-media-type-suffix-holding-a-parameter.tn"
+!!import:"https://tson.io/2026/40/m/net.tn"
+!schema {
+  json_type => !net.media_type_type { suffixes: ["json;a=b"] }
+}
