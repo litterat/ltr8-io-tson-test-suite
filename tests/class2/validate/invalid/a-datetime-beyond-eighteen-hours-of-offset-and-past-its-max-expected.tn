@@ -1,0 +1,10 @@
+!!id:"https://tson.io/test-suite/class2/validate/invalid/a-datetime-beyond-eighteen-hours-of-offset-and-past-its-max-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/validate-sidecar.tn"
+{
+  spec: "[TSON-DATA] §5.4, [TSON-SCHEMA] §5.5"
+  description: "`instant` is `new_year`, pinned at `2026-01-01T00:00:00Z`. `2026-01-01T21:00:00+20:00` is `2026-01-01T01:00:00Z`, an hour past the `max`: the token is a datetime, so the refusal is the bound's and a validation error. RFC 3339's `time-numoffset` runs to 23:59 either side, and a processor whose host type holds a narrower offset still reads the value."
+  error: {
+    category: validation
+    path: "/instant"
+  }
+}

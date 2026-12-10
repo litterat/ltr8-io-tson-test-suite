@@ -1,0 +1,5 @@
+!!id:"https://tson.io/test-suite/class2/validate/invalid/a-datetime-beyond-eighteen-hours-of-offset-and-past-its-max.tn"
+!!import:"https://tson.io/test-suite/schemas/fixtures/validate-instant-bounds.tn"
+!moments {
+  instant: "2026-01-01T21:00:00+20:00"
+}

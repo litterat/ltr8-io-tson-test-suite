@@ -1,0 +1,5 @@
+!!id:"https://tson.io/test-suite/class2/validate/valid/a-datetime-whose-offset-is-beyond-eighteen-hours.tn"
+!!import:"https://tson.io/test-suite/schemas/fixtures/validate-instant-bounds.tn"
+!moments {
+  instant: "2026-01-01T20:00:00+20:00"
+}
