@@ -1,0 +1,17 @@
+!!id:"https://tson.io/test-suite/class2/schema/valid/a-uuid-refinement-with-version-fifteen-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.5, [TSON-SCHEMA] §7.4"
+  description: """
+    `version` on `net.uuid_type` is bounded by the width of RFC 9562's version field and not by the versions
+    the RFC defines a layout for: 15 is the largest value the four bits hold, so `version: 15` admits a
+    value and the refinement is coherent.
+    """
+  valid: {
+    resolved: """
+      !schema {
+        last_version => !net.uuid_type { chain: { supertypes: [uuid] }  version: 15 }
+      }
+      """
+  }
+}

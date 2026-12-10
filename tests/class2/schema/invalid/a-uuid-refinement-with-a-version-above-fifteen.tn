@@ -1,0 +1,5 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/a-uuid-refinement-with-a-version-above-fifteen.tn"
+!!import:"https://tson.io/2026/40/m/net.tn"
+!schema {
+  no_such_version => !uuid ^ { version: 16 }
+}

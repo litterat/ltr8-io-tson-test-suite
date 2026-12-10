@@ -1,0 +1,13 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/a-uuid-refinement-with-a-version-above-fifteen-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.5, [TSON-SCHEMA] §7.4"
+  description: """
+    `version` on `net.uuid_type` names a value of RFC 9562's version field, which is four bits, so no UUID
+    has a version above 15 and `version: 16` admits no value. A body's facets must between them admit a
+    value, and the larger value is a schema-load coherence error.
+    """
+  error: {
+    category: resolver
+  }
+}
