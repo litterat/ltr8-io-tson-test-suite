@@ -1,0 +1,17 @@
+!!id:"https://tson.io/test-suite/class2/schema/valid/a-bytes-type-states-an-exact-length-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.5, [TSON-SCHEMA] §5.7"
+  description: """
+    `binary.bytes_type` carries `length` beside `min_length` and `max_length`, counted in octets, so a bytes
+    type states an exact length by refining `bytes` or as an instance of the constructor, in any alphabet.
+    """
+  valid: {
+    resolved: """
+      !schema {
+        digest  => !binary.bytes_type { chain: { supertypes: [bytes] }  length: 2 }
+        hexpair => !binary.bytes_type { encoding: HEX  length: 2 }
+      }
+      """
+  }
+}

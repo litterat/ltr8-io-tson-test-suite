@@ -1,0 +1,12 @@
+!!id:"https://tson.io/test-suite/class1/vocabulary/valid/period-widest-months-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/vocabulary-sidecar.tn"
+{
+  spec: "§5.4"
+  description: "The longest period there is: 2^31 - 1 months, about 178 million years. A processor must represent every period up to here."
+  type-ref: "period"
+  valid: {
+    value: {
+      decimal: "2147483647"
+    }
+  }
+}

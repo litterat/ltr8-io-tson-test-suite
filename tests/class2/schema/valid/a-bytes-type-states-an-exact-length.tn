@@ -1,0 +1,7 @@
+!!id:"https://tson.io/test-suite/class2/schema/valid/a-bytes-type-states-an-exact-length.tn"
+!!import:"https://tson.io/2026/40/m/meta.tn"
+!!import:"https://tson.io/2026/40/m/core.tn"
+!schema {
+  digest  => !bytes ^ { length: 2 }
+  hexpair => !binary.bytes_type { encoding: HEX  length: 2 }
+}

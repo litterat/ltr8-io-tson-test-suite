@@ -1,0 +1,7 @@
+!!id:"https://tson.io/test-suite/class2/validate/valid/a-datetime-whose-offset-is-the-widest-negative-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/validate-sidecar.tn"
+{
+  spec: "[TSON-DATA] §5.4, [TSON-SCHEMA] §5.5"
+  description: "`instant` is `new_year`, pinned at `2026-01-01T00:00:00Z`. `2025-12-31T00:01:00-23:59` is that instant, at the widest offset RFC 3339's `time-numoffset` admits, and is admitted. The vector states no written form: a processor whose host type holds the offset may write it back as `-23:59`, and one whose host type does not as the same instant at `Z`; either writes an equal value."
+  valid: _
+}
