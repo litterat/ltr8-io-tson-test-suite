@@ -1,0 +1,5 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/an-empty-types-list-admits-no-media-type.tn"
+!!import:"https://tson.io/2026/40/m/net.tn"
+!schema {
+  nothing => !net.media_type_type { types: [] }
+}

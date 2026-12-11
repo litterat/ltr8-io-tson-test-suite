@@ -1,0 +1,12 @@
+!!id:"https://tson.io/test-suite/class1/vocabulary/invalid/cidr4-prefix-above-width-on-no-address-rejected-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/vocabulary-sidecar.tn"
+{
+  spec: "§5.5"
+  description: """
+    `999.0.0.0` is no IPv4 address, so the token does not match CIDR notation at all and is a resolver
+    error. A prefix length above 32 is a validation error only where the text before the slash is an
+    address, as in `cidr4-prefix-out-of-family-range-rejected`.
+    """
+  type-ref: "cidr4"
+  error: { category: resolver }
+}

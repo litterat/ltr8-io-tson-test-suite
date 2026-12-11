@@ -1,0 +1,6 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/an-empty-within-list-on-ipv6-admits-no-address.tn"
+!!import:"https://tson.io/2026/40/m/meta.tn"
+!!import:"https://tson.io/2026/40/m/net.tn"
+!schema {
+  nowhere => !ipv6 ^ { within: [] }
+}

@@ -1,0 +1,13 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/an-empty-within-list-on-ipv4-admits-no-address-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.5"
+  description: """
+    `net.ipv4_type`'s `within` lists the networks an address must lie inside one of, and is the set it
+    holds. An empty list names none, so the type admits no address and the schema does not load; an absent
+    `within` is what leaves every address admitted.
+    """
+  error: {
+    category: resolver
+  }
+}

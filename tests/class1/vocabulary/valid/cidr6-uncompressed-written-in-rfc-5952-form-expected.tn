@@ -1,0 +1,13 @@
+!!id:"https://tson.io/test-suite/class1/vocabulary/valid/cidr6-uncompressed-written-in-rfc-5952-form-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/vocabulary-sidecar.tn"
+{
+  spec: "§5.5"
+  description: """
+    An IPv6 network read from its uncompressed text is written with its address in RFC 5952's form, as
+    `!host` writes an IPv6 address: leading zeros dropped and the longest run of zero groups compressed.
+    """
+  type-ref: "cidr6"
+  valid: {
+    value: { text: "2001:db8::/32" }
+  }
+}
