@@ -1,0 +1,12 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/an-empty-types-list-admits-no-media-type-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.5"
+  description: """
+    `types` lists the top-level types a media type may have, and is the set it holds. An empty list names
+    none, so the type admits no media type and the schema does not load.
+    """
+  error: {
+    category: resolver
+  }
+}

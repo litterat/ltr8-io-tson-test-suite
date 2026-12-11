@@ -1,0 +1,16 @@
+!!id:"https://tson.io/test-suite/class2/schema/valid/an-empty-excluding-list-excludes-nothing-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.5"
+  description: """
+    `excluding` lists the networks an address must lie outside, and is the set it holds. An empty list
+    excludes nothing, which no rule refuses, so the schema loads and the type admits every address.
+    """
+  valid: {
+    resolved: """
+      !schema {
+        anywhere => !net.ipv4_type { chain: { supertypes: [ipv4] }  excluding: [] }
+      }
+      """
+  }
+}

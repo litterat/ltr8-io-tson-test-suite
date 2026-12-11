@@ -1,0 +1,12 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/an-empty-scheme-set-admits-no-reference-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.5"
+  description: """
+    `uri_type.schemes` is a `net.scheme_set`, whose `min_items` is 1: an empty set names no scheme, so it
+    would admit no reference, and it is not valid data for the facet.
+    """
+  error: {
+    category: resolver
+  }
+}

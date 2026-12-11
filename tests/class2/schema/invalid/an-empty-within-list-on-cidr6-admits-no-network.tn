@@ -1,0 +1,6 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/an-empty-within-list-on-cidr6-admits-no-network.tn"
+!!import:"https://tson.io/2026/40/m/meta.tn"
+!!import:"https://tson.io/2026/40/m/net.tn"
+!schema {
+  nowhere => !cidr6 ^ { within: [] }
+}

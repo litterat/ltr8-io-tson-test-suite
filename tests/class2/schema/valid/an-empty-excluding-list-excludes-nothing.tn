@@ -1,0 +1,5 @@
+!!id:"https://tson.io/test-suite/class2/schema/valid/an-empty-excluding-list-excludes-nothing.tn"
+!!import:"https://tson.io/2026/40/m/net.tn"
+!schema {
+  anywhere => !ipv4 ^ { excluding: [] }
+}
