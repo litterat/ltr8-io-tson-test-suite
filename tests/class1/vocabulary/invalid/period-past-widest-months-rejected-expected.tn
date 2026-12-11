@@ -1,0 +1,8 @@
+!!id:"https://tson.io/test-suite/class1/vocabulary/invalid/period-past-widest-months-rejected-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/vocabulary-sidecar.tn"
+{
+  spec: "§5.4"
+  description: "One month past the longest period. The range is the format's and not the reader's: a processor whose period type would hold this rejects it all the same, as it rejects a duration past its magnitude, or a document's meaning depends on who opens it."
+  type-ref: "period"
+  error: { category: validation }
+}

@@ -1,0 +1,10 @@
+!!id:"https://tson.io/test-suite/class2/validate/invalid/bytes-one-octet-over-their-exact-length-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/validate-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.5"
+  description: "`p` is `pair`, exactly two octets. `AAEC` is three, 00 01 02: a range violation of `length`, and a validation error."
+  error: {
+    category: validation
+    path: "/p"
+  }
+}

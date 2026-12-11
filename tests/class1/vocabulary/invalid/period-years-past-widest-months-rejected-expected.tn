@@ -1,0 +1,8 @@
+!!id:"https://tson.io/test-suite/class1/vocabulary/invalid/period-years-past-widest-months-rejected-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/vocabulary-sidecar.tn"
+{
+  spec: "§5.4"
+  description: "178956971 years is 2147483652 months, past the longest period though the year count is small: the range is on the value, the months summed from Y and M, and not on either component."
+  type-ref: "period"
+  error: { category: validation }
+}

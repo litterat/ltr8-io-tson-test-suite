@@ -1,0 +1,12 @@
+!!id:"https://tson.io/test-suite/class1/vocabulary/valid/period-widest-months-negated-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/vocabulary-sidecar.tn"
+{
+  spec: "§5.4"
+  description: "The most negative period there is: -2^31 months. The range is a signed 32-bit number of months, so it reaches one further below zero than above it."
+  type-ref: "period"
+  valid: {
+    value: {
+      decimal: "-2147483648"
+    }
+  }
+}

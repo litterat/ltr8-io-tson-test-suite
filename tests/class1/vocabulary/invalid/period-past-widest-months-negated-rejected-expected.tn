@@ -1,0 +1,8 @@
+!!id:"https://tson.io/test-suite/class1/vocabulary/invalid/period-past-widest-months-negated-rejected-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/vocabulary-sidecar.tn"
+{
+  spec: "§5.4"
+  description: "One month below the most negative period, -2^31 months. A processor whose period type would hold this rejects it all the same, as it rejects a duration past its magnitude."
+  type-ref: "period"
+  error: { category: validation }
+}

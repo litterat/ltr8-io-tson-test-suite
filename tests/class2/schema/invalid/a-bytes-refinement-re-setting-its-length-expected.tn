@@ -1,0 +1,13 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/a-bytes-refinement-re-setting-its-length-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.5, [TSON-SCHEMA] §5.7"
+  description: """
+    An exact length admits one length, so a refinement setting another admits nothing its source admits and
+    narrows nothing: `half_digest` re-sets `digest`'s `length` from 32 to 16, and the schema fails to load.
+    Restating `length: 32` would be no change.
+    """
+  error: {
+    category: resolver
+  }
+}

@@ -1,0 +1,11 @@
+!!id:"https://tson.io/test-suite/schemas/fixtures/validate-bytes-length.tn"
+!!import:"https://tson.io/2026/40/m/meta.tn"
+!!import:"https://tson.io/2026/40/m/core.tn"
+@doc:"""
+  `binary.bytes_type`'s `length` counts octets, whatever the alphabet spells them in ([TSON-SCHEMA] §5.5):
+  `pair` admits exactly two, which base64 writes in four characters with one pad.
+  """
+!schema {
+  pair   => !bytes ^ { length: 2 }
+  packet => { p?: pair }
+}

@@ -1,0 +1,8 @@
+!!id:"https://tson.io/test-suite/class1/vocabulary/invalid/duration-time-designator-with-no-component-rejected-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/vocabulary-sidecar.tn"
+{
+  spec: "§5.4"
+  description: "A `T` with no component after it is no time part: RFC 3339 Appendix A's `dur-time` puts an hour, a minute or a second after every `T`, and XML Schema 1.1 Part 2's production [13] does too. `P1D` is a duration; `P1DT` is not."
+  type-ref: "duration"
+  error: { category: resolver }
+}

@@ -1,0 +1,12 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/a-bytes-length-below-its-min-length-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.5, [TSON-SCHEMA] §5.7"
+  description: """
+    An exact length is a floor and a ceiling at once, so `length: 2` beside `min_length: 4` admits no
+    value: each facet is legal alone and the body is empty, and the schema fails to load ([TSON-SCHEMA] §7.4).
+    """
+  error: {
+    category: resolver
+  }
+}

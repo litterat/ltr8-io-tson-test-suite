@@ -1,0 +1,12 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/a-bytes-length-above-its-max-length-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.5, [TSON-SCHEMA] §5.7"
+  description: """
+    `length: 8` beside `max_length: 4` admits no value, so the schema fails to load ([TSON-SCHEMA] §7.4). The
+    instance form is judged as the refinement form is.
+    """
+  error: {
+    category: resolver
+  }
+}
