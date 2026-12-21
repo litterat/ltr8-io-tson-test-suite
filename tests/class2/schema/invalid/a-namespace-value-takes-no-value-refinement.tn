@@ -1,6 +1,6 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/a-namespace-value-takes-no-value-refinement.tn"
-!!import:"https://tson.io/2026/40/m/meta.tn"
-!!import:"https://tson.io/2026/40/m/core.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
+!!import:"https://tson.io/2027/41/m/core.tn"
 !schema {
   api    => !meta.namespace { key_type: meta.identifier  value_type: text }
   orders => !api { a => "x"  b => "y" }

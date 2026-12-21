@@ -1,5 +1,5 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/extern-foreign.tn"
-!!import:"https://tson.io/2026/40/m/core.tn"
+!!import:"https://tson.io/2027/41/m/core.tn"
 @doc:"""
   A fixture schema whose entries extern-holder.tn names through externs ([TSON-SCHEMA] §5.13), one of each sort a
   value read through an extern can have: a record holding a record of its own, an abstract record selected by tag

@@ -1,6 +1,6 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/validate-refined-namespace.tn"
-!!import:"https://tson.io/2026/40/m/meta.tn"
-!!import:"https://tson.io/2026/40/m/core.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
+!!import:"https://tson.io/2027/41/m/core.tn"
 @doc:"""
   A namespace type and a refinement of it. `orders` maps identifiers to `order` records and states no bound;
   `few_orders => !orders ^ { max_items: 2 }` is a namespace type IS-A `orders` holding at most two

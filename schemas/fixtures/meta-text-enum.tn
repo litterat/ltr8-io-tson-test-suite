@@ -1,5 +1,5 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/meta-text-enum.tn"
-!!import:"https://tson.io/2026/40/m/meta.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
 @doc:"""
   A schema declaring an enum left open, whose completions' members may contain a space. `text_identifier` is a
   second identifier family, and `text_enum` writes it as `name_type`, a slot the kernel types `meta.identifier_ref`:

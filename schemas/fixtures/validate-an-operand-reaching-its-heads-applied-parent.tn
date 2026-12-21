@@ -1,6 +1,6 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/validate-an-operand-reaching-its-heads-applied-parent.tn"
-!!import:"https://tson.io/2026/40/m/meta.tn"
-!!import:"https://tson.io/2026/40/m/core.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
+!!import:"https://tson.io/2027/41/m/core.tn"
 @doc:"""
   An application at a composition operand takes its head's written parents' edges, an applied parent reaching the
   entry a declaration gives that application ([TSON-SCHEMA] §5.8, §5.10).

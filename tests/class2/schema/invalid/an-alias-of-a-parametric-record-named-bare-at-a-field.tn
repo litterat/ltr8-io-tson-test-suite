@@ -1,6 +1,6 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/an-alias-of-a-parametric-record-named-bare-at-a-field.tn"
-!!import:"https://tson.io/2026/40/m/meta.tn"
-!!import:"https://tson.io/2026/40/m/core.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
+!!import:"https://tson.io/2027/41/m/core.tn"
 !schema {
   box    => <V> { item: V }
   bx     => box

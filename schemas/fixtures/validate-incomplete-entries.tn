@@ -1,6 +1,6 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/validate-incomplete-entries.tn"
-!!import:"https://tson.io/2026/40/m/meta.tn"
-!!import:"https://tson.io/2026/40/m/core.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
+!!import:"https://tson.io/2027/41/m/core.tn"
 @doc:"""
   Types completed from incomplete entries ([TSON-SCHEMA] §5.5): `nonempty` and `distinct` are array
   constructions left open, `tags` and `ids` complete them, and `holder` completes `nonempty` in place.

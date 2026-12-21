@@ -1,5 +1,5 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/meta-reference-reach.tn"
-!!import:"https://tson.io/2026/40/m/meta.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
 @doc:"""
   Values whose names a reference reaches past a [TSON-DATA] §7.7 identifier, or in a folded form. `word` is an
   identifier family whose names may hold a single space between two characters, and `verb` an ASCII one whose names

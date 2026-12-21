@@ -1,6 +1,6 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/validate-exclusive-bounds.tn"
-!!import:"https://tson.io/2026/40/m/meta.tn"
-!!import:"https://tson.io/2026/40/m/core.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
+!!import:"https://tson.io/2027/41/m/core.tn"
 @doc:"""
   An exclusive bound on every ordered atom family. [TSON-SCHEMA] §5.5 and §5.7 state each family's bounds
   as two field groups, `( min | exclusive_min )?` and `( max | exclusive_max )?`, and a value outside a

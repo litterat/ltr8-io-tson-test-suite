@@ -1,5 +1,5 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/extern-family-envelope.tn"
-!!import:"https://tson.io/2026/40/m/core.tn"
+!!import:"https://tson.io/2027/41/m/core.tn"
 @doc:"""
   A fixture schema of choices whose variants are externs ([TSON-SCHEMA] §5.4, §5.13, §7.9). It externs a base and
   a subtype of each family extern-family-1.tn and extern-family-2.tn both declare, suffixed `_v1` and `_v2`, and

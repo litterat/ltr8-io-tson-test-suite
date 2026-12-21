@@ -1,6 +1,6 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/validate-nested-choice.tn"
-!!import:"https://tson.io/2026/40/m/meta.tn"
-!!import:"https://tson.io/2026/40/m/core.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
+!!import:"https://tson.io/2027/41/m/core.tn"
 @doc:"""
   A choice holding a choice ([TSON-SCHEMA] §5.4). `narrow` sets `int32` beside `text` and is disjoint; `outer`
   sets `boolean` beside `narrow`, and a nested choice has no class, so `outer` is not disjoint and a value of

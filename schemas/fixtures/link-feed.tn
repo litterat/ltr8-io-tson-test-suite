@@ -1,5 +1,5 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/link-feed.tn"
-!!import:"https://tson.io/2026/40/m/meta.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
 @doc:"""
   A family selected by its pins, a record holding a member of it, and a record no host class binds, declared by a
   schema importing meta.tn alone. `feed` selects its members by the pin on `format` ([TSON-SCHEMA] §5.2) and declares

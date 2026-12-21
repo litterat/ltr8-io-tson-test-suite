@@ -1,5 +1,5 @@
 !!id:"https://tson.io/test-suite/class2/link/valid/an-extern-names-any-type-of-its-schemas-closure.tn"
-!!import:"https://tson.io/2026/40/m/core.tn"
+!!import:"https://tson.io/2027/41/m/core.tn"
 !schema {
   x_rec => !meta.extern { schema: "https://tson.io/test-suite/schemas/fixtures/extern-library.tn"  type: rec }
   x_pet => !meta.extern { schema: "https://tson.io/test-suite/schemas/fixtures/extern-library.tn"  type: pet }

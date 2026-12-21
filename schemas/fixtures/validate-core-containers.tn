@@ -1,6 +1,6 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/validate-core-containers.tn"
-!!import:"https://tson.io/2026/40/m/meta.tn"
-!!import:"https://tson.io/2026/40/m/core.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
+!!import:"https://tson.io/2027/41/m/core.tn"
 @doc:"""
   Fields typed by core's container constructors the way an author writes them. `set<text>` constructs
   through the root's `set`, an alias of `meta.set_type` ([TSON-SCHEMA] §5.3): a set with no bound of its
