@@ -1,6 +1,7 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/validate-instant-bounds.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
 !!import:"https://tson.io/2027/41/m/core.tn"
+!!import:"https://tson.io/2027/41/m/temporal.tn"
 @doc:"""
   Bounds on `time` and `datetime` written in offsets other than the value's. [TSON-SCHEMA] §5.5 makes the
   offset a spelling: a `datetime` is the instant on the UTC timeline and a `time` the time of day in UTC on

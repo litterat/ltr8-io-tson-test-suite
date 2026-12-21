@@ -189,7 +189,8 @@ implementation under test, so a broken parser fails loudly rather than quietly a
 The circularity is the point.
 
 It also means the sidecars are held to their own schemas. `schemas/<layer>-sidecar.tn` is a real TSON
-schema importing the bundled core.tn, and through it every bundled document, and each layer's sidecars import it with
+schema importing the bundled core.tn, and through it numeric.tn, net.tn and the kernel, and each layer's sidecars
+import it with
 `!!import`. Each is one **field group** ([TSON-SCHEMA] §5.11) over the layer's outcomes, so exactly
 one of `valid`/`error`/`schema-document` is present and the member label *is* the outcome — there is
 no separate `outcome` field that could disagree with the payload beside it. `valid` cannot omit what
@@ -213,8 +214,9 @@ exactly what is on disk — the same reason the subject is a standalone file at 
 
 The cost is that the bundled schemas' identities carry the spec revision, so a revision bump rewrites them
 in every subject that imports one, as it rewrites them in the fixtures. meta.tn is the kernel; numeric.tn,
-temporal.tn and net.tn are the data-format libraries, each importing the kernel alone; and core.tn imports the
-three, so one import has every bundled type, and declares the author annotations. Each keeps its root to the
+temporal.tn and net.tn are the data-format libraries, each importing the kernel alone; and core.tn imports numeric.tn
+and net.tn and declares the author annotations, so a subject naming a temporal type imports temporal.tn too. Each
+keeps its root to the
 vocabulary an author writes and its machinery under a nested map of its own name, `meta` (open), `numeric`,
 `temporal` or `net`:
 
