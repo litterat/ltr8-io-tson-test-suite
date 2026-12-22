@@ -1,0 +1,5 @@
+!!id:"https://tson.io/test-suite/class2/link/valid/a-schema-importing-core-has-the-integer-family.tn"
+!!import:"https://tson.io/2027/41/m/core.tn"
+!schema {
+  reading => { at: integer  total: int64  id: uuid }
+}

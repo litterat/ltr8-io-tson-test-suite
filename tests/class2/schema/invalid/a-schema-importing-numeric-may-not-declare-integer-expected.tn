@@ -1,0 +1,12 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/a-schema-importing-numeric-may-not-declare-integer-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §2.2.3"
+  description: """
+    numeric.tn declares `integer` at its root, so `integer` is a root name of every closure holding numeric.tn, and
+    a schema importing it may not declare one: this schema's `integer` collides with numeric.tn's.
+    """
+  error: {
+    category: resolver
+  }
+}

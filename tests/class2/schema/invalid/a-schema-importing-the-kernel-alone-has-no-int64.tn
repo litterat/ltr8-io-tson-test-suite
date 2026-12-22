@@ -1,0 +1,5 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/a-schema-importing-the-kernel-alone-has-no-int64.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
+!schema {
+  tally => { n: int64 }
+}

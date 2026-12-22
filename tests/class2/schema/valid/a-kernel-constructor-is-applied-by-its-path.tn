@@ -3,7 +3,7 @@
 @doc:"A schema importing the kernel alone names its constructors by path and its types bare."
 !schema {
   @doc:"A percentage."
-  percent => !numeric.integer_type { min: 0  max: 100 }
+  percent => !meta.count_type { max: 100 }
   code    => !unicode.text_type { length: 2 }
   reading => { at: percent  label: text  ok: boolean }
 }

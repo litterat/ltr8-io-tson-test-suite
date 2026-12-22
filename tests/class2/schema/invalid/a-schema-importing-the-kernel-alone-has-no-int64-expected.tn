@@ -1,0 +1,12 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/a-schema-importing-the-kernel-alone-has-no-int64-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §3.3.2, [TSON-SCHEMA] §9"
+  description: """
+    `int64` is numeric.tn's, beside the rest of the sized ladder. A schema importing meta.tn alone and declaring no
+    `int64` names nothing by it: the field's type is an unresolved reference.
+    """
+  error: {
+    category: resolver
+  }
+}

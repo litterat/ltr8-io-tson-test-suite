@@ -1,0 +1,17 @@
+!!id:"https://tson.io/test-suite/class2/schema/valid/a-schema-importing-the-kernel-may-declare-integer-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §2.2.3, [TSON-SCHEMA] §9"
+  description: """
+    The kernel declares its constructors under its maps and its types at its root, and `integer` is no longer
+    among them: numeric.tn declares it, with `numeric.integer_type`. A schema importing meta.tn alone may declare an
+    `integer` of its own, here a pattern over text, which is an ordinary entry of that schema.
+    """
+  valid: {
+    resolved: """
+      !schema {
+        integer => !unicode.text_type { pattern: "-?[0-9]+" }
+      }
+      """
+  }
+}

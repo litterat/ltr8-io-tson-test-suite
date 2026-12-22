@@ -3,8 +3,8 @@
 {
   spec: "[TSON-SCHEMA] §5.6"
   description: """
-    `integer_size.bits` is a `meta.count`, which admits 0, and that a width is above zero is a schema-load
-    coherence check. A width of zero describes no representation, and the schema does not load.
+    `numeric.integer_size.bits` is an `integer`, and that a width is above zero is a schema-load coherence
+    check. A width of zero describes no representation, and the schema does not load.
     """
   error: {
     category: resolver

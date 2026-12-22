@@ -4,10 +4,10 @@
   spec: "[TSON-SCHEMA] §2.2.3"
   description: """
     A schema reserves the names of its import closure and no others. temporal.tn's closure is the kernel and
-    temporal.tn, so a schema importing it alone may declare `int32` and `float64`, numeric.tn's root entries, as
-    ordinary entries of its own. `numeric` it may not: the kernel declares that map.
+    temporal.tn, so a schema importing it alone may declare `integer`, `int32` and `float64`, numeric.tn's root
+    entries, and a map `numeric`, as ordinary entries of its own: the kernel declares neither.
     """
   valid: {
-    binds: [int32 float64 date integer]
+    binds: [integer int32 float64 numeric.reading date]
   }
 }

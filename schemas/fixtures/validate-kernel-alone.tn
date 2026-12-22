@@ -2,5 +2,5 @@
 !!import:"https://tson.io/2027/41/m/meta.tn"
 @doc:"A schema importing the kernel alone, its fields typed by the types of the kernel's loop."
 !schema {
-  point => { x: integer  label: text  shown?: boolean  tag?: meta.identifier }
+  point => { x: meta.count  label: text  shown?: boolean  tag?: meta.identifier }
 }

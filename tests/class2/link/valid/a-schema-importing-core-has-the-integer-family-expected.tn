@@ -1,0 +1,13 @@
+!!id:"https://tson.io/test-suite/class2/link/valid/a-schema-importing-core-has-the-integer-family-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/link-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §2.2.3, [TSON-SCHEMA] §9"
+  description: """
+    core.tn imports numeric.tn, and an import contributes the imported schema's entire namespace, its own imports'
+    included, so a schema importing core.tn alone has numeric.tn's integer family as it has net.tn's and uuid.tn's
+    names.
+    """
+  valid: {
+    binds: [reading integer int64 uuid numeric.integer_type numeric.integer_size]
+  }
+}

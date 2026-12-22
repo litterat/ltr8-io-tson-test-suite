@@ -1,0 +1,34 @@
+!!id:"https://tson.io/test-suite/class2/schema/valid/a-schema-importing-the-kernel-declares-integer-int64-and-a-numeric-map-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §2.2.3, [TSON-SCHEMA] §5.12, [TSON-SCHEMA] §9"
+  description: """
+    A schema reserves the names of its import closure and no others, and the kernel's closure holds no `integer`,
+    no `int64` and no map `numeric`: its maps are `meta`, `atom`, `unicode` and `binary`. So a schema importing
+    meta.tn alone declares all three as its own, the map with a member named as numeric.tn's constructor is, and
+    each name means the schema's entry wherever it is written.
+    """
+  valid: {
+    resolved: """
+      !schema {
+        integer => !meta.count_type { chain: { supertypes: [meta.count] }  max: 1000 }
+
+        int64 => !meta.record { fields: {
+          high => !meta.record_field { type: integer }
+          low  => !meta.record_field { type: integer }
+        } }
+
+        numeric => !meta.schema {
+          integer_type => !meta.record { fields: {
+            digits => !meta.record_field { type: text }
+          } }
+        }
+
+        reading => !meta.record { fields: {
+          value => !meta.record_field { type: int64 }
+          form  => !meta.record_field { type: numeric.integer_type }
+        } }
+      }
+      """
+  }
+}

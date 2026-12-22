@@ -1,0 +1,13 @@
+!!id:"https://tson.io/test-suite/class2/link/valid/a-schema-importing-numeric-alone-has-the-integer-family-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/link-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §2.2.3, [TSON-SCHEMA] §9"
+  description: """
+    numeric.tn declares the integer family whole: `numeric.integer_type`, `numeric.integer_size` and
+    `numeric.integer_member_set` in its map, `integer` and `int64` at its root beside the sized ladder. It imports
+    the kernel alone, so a schema importing numeric.tn alone has every one of them, and the kernel's `meta.count`.
+    """
+  valid: {
+    binds: [reading integer int64 int8 numeric.integer_type numeric.integer_size numeric.integer_member_set meta.count]
+  }
+}
