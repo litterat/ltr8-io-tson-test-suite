@@ -1,0 +1,15 @@
+!!id:"https://tson.io/test-suite/class2/schema/valid/an-empty-root-schema-map-declares-nothing-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §2.1, [TSON-SCHEMA] §12.1"
+  description: """
+    A root schema map may be empty: the document declares nothing, and its namespace is its import closure. A
+    schema that bundles other schemas for its importers is its imports alone, with no declaration invented to
+    satisfy the grammar. Its resolved output is the empty schema map, imported names never being written there.
+    """
+  valid: {
+    resolved: """
+      !schema {}
+      """
+  }
+}

@@ -1,0 +1,3 @@
+!!id:"https://tson.io/test-suite/class2/validate/valid/a-data-document-reads-through-an-import-only-schemas-closure.tn"
+!!import:"https://tson.io/test-suite/schemas/fixtures/import-only-money.tn"
+!money { amount: 1250  currency: EUR }

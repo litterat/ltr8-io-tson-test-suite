@@ -1,0 +1,11 @@
+!!id:"https://tson.io/test-suite/class2/validate/valid/a-data-document-reads-through-an-import-only-schemas-closure-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/validate-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §2.1, [TSON-SCHEMA] §7.1"
+  description: """
+    A data document's root tag resolves in its imports' namespace, and the namespace of a schema declaring
+    nothing is its own import closure: `money` is declared by link-money.tn and reached through the empty schema
+    that imports it.
+    """
+  valid: _
+}

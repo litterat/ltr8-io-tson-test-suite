@@ -1,0 +1,12 @@
+!!id:"https://tson.io/test-suite/class2/link/valid/an-import-only-schema-binds-its-closure-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/link-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §2.1, [TSON-SCHEMA] §2.2.3"
+  description: """
+    A schema declaring nothing links to its import closure: each import's entries, and the kernel's once through
+    both, are bound in its namespace as they are in any importer's.
+    """
+  valid: {
+    binds: [money date temporal.date_type meta.record]
+  }
+}
