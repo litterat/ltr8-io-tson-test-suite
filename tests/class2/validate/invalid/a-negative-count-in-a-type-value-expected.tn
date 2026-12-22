@@ -1,0 +1,13 @@
+!!id:"https://tson.io/test-suite/class2/validate/invalid/a-negative-count-in-a-type-value-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/validate-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §4.2, [TSON-DATA] §8.1"
+  description: """
+    A type value written as data is held to the kernel's types: `meta.array.min_items` is a `meta.count`, written as
+    decimal digits with no sign, so `-1` is outside the count's grammar at the field, a resolver error.
+    """
+  error: {
+    category: resolver
+    path: "/min_items"
+  }
+}

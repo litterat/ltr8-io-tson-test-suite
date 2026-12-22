@@ -1,0 +1,12 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/a-count-refinement-lowering-its-floor-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.7"
+  description: """
+    A refinement tightens and never loosens: `natural` lowers the floor `positive` states from 1 to 0, which widens
+    the type, so the schema does not load.
+    """
+  error: {
+    category: resolver
+  }
+}

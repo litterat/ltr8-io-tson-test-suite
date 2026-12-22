@@ -1,0 +1,12 @@
+!!id:"https://tson.io/test-suite/class2/validate/invalid/a-count-written-as-a-decimal-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/validate-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.5, [TSON-DATA] §8.1"
+  description: """
+    A count is a whole number written as decimal digits, so `1.0` is outside the count's grammar: a resolver error.
+    """
+  error: {
+    category: resolver
+    path: "/size"
+  }
+}

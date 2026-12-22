@@ -1,0 +1,12 @@
+!!id:"https://tson.io/test-suite/class2/validate/invalid/a-count-above-its-refined-maximum-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/validate-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.5"
+  description: """
+    `size` is `!meta.count ^ { max: 10 }`, and 11 is above it: a range violation at the field.
+    """
+  error: {
+    category: validation
+    path: "/size"
+  }
+}

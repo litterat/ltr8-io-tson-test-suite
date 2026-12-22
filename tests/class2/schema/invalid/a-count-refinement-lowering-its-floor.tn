@@ -1,0 +1,7 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/a-count-refinement-lowering-its-floor.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
+!schema {
+
+  positive => !meta.count ^ { min: 1 }
+  natural  => !positive ^ { min: 0 }
+}

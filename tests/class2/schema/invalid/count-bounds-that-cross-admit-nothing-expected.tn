@@ -1,0 +1,12 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/count-bounds-that-cross-admit-nothing-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.5"
+  description: """
+    A `meta.count` refinement whose `min` is above its `max` admits no value, which is a schema-load coherence
+    check, as it is for an integer's bounds.
+    """
+  error: {
+    category: resolver
+  }
+}

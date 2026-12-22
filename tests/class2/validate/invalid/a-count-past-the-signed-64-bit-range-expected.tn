@@ -1,0 +1,12 @@
+!!id:"https://tson.io/test-suite/class2/validate/invalid/a-count-past-the-signed-64-bit-range-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/validate-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.5"
+  description: """
+    A `meta.count` stops at 2^63-1, and 2^63 is a well-formed count outside that range: a range violation.
+    """
+  error: {
+    category: validation
+    path: "/any"
+  }
+}

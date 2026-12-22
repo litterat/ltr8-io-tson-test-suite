@@ -3,7 +3,7 @@
 {
   spec: "[TSON-SCHEMA] §5.3, [TSON-SCHEMA] §5.5"
   description: """
-    Every facet that counts something is a `numeric.count`, 0 to 2^63-1: a signed 64-bit integer's
+    Every facet that counts something is a `meta.count`, 0 to 2^63-1: a signed 64-bit integer's
     non-negative half, which every implementation holds in a native type. The top of that range is a
     count like any other, on a text length and an item count alike, and resolves as written.
     """

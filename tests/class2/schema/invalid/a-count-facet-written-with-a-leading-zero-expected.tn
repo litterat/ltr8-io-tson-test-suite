@@ -1,0 +1,13 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/a-count-facet-written-with-a-leading-zero-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.5"
+  description: """
+    A count facet is a `meta.count`, written as decimal digits only: `0`, or a digit 1 to 9 followed by digits.
+    `010` carries a leading zero, so it is outside the count's grammar and the schema does not load. One value has
+    one spelling.
+    """
+  error: {
+    category: resolver
+  }
+}

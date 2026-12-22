@@ -1,0 +1,13 @@
+!!id:"https://tson.io/test-suite/class2/validate/invalid/a-negative-count-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/validate-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.5, [TSON-DATA] §8.1"
+  description: """
+    A count is written as decimal digits with no sign, so `-1` is outside the count's grammar: the contract rejects
+    the token, a resolver error, where a value of the right form out of range is a validation error.
+    """
+  error: {
+    category: resolver
+    path: "/any"
+  }
+}

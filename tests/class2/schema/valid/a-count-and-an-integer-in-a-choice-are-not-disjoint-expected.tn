@@ -1,0 +1,19 @@
+!!id:"https://tson.io/test-suite/class2/schema/valid/a-count-and-an-integer-in-a-choice-are-not-disjoint-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.4"
+  description: """
+    A count is written as a number, so `meta.count` is number-class like every numeric family: beside `integer`
+    neither variant is told apart by form, and the choice is not disjoint; beside `text` it is. Both choices list
+    names, so both load, a value of the first selecting its variant by a tag.
+    """
+  valid: {
+    resolved: """
+      !schema {
+        count_or_integer => !meta.choice { variants: [meta.count integer]  disjoint: false }
+
+        count_or_text => !meta.choice { variants: [meta.count text]  disjoint: true }
+      }
+      """
+  }
+}

@@ -26,8 +26,8 @@
             value_type     => !meta.record_field { type: meta.type_expr }
             voidable       => !meta.record_field { type: boolean  optional: true  role: DEFAULT  value: false }
             ordered        => !meta.record_field { type: boolean  optional: true  role: DEFAULT  value: false }
-            min_items      => !meta.record_field { type: numeric.count  optional: true }
-            max_items      => !meta.record_field { type: numeric.count  optional: true }
+            min_items      => !meta.record_field { type: meta.count  optional: true }
+            max_items      => !meta.record_field { type: meta.count  optional: true }
             label          => !meta.record_field { type: text  optional: true }
           }
         }

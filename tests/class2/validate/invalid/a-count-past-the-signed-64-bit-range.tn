@@ -1,0 +1,3 @@
+!!id:"https://tson.io/test-suite/class2/validate/invalid/a-count-past-the-signed-64-bit-range.tn"
+!!import:"https://tson.io/test-suite/schemas/fixtures/validate-meta-count.tn"
+!tally { any: 9223372036854775808 }

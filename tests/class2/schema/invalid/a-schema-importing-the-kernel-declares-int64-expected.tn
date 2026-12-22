@@ -3,9 +3,8 @@
 {
   spec: "[TSON-SCHEMA] §2.2.3"
   description: """
-    `int64` is the kernel's, declared at its root beside `integer` because `numeric.count` refines it, and numeric.tn
-    declares the rest of the sized ladder. A schema importing meta.tn alone has `int64` in its namespace and cannot
-    declare an entry of that name.
+    `int64` is the kernel's, declared at its root beside `integer`, and numeric.tn declares the rest of the sized
+    ladder. A schema importing meta.tn alone has `int64` in its namespace and cannot declare an entry of that name.
     """
   error: { category: resolver }
 }

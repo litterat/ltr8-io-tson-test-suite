@@ -1,0 +1,12 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/a-size-sugar-written-in-hexadecimal-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.3, [TSON-SCHEMA] §5.5"
+  description: """
+    `[text; 0x2..]` is the construction `!meta.array { element_type: text min_items: 0x2 }`, and `min_items` is a
+    `meta.count`, written as decimal digits only, so the schema does not load.
+    """
+  error: {
+    category: resolver
+  }
+}
