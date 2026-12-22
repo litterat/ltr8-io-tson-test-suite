@@ -1,0 +1,19 @@
+!!id:"https://tson.io/test-suite/class2/schema/valid/a-schema-importing-binary-alone-refines-bytes-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.5, [TSON-SCHEMA] §9"
+  description: """
+    binary.tn declares `bytes` and its constructor `binary.bytes_type`, and imports the kernel alone, its length
+    facets the kernel's `meta.count`. So a schema importing binary.tn alone refines `bytes` for a length and
+    declares another alphabet as an instance of the constructor, applied by its path.
+    """
+  valid: {
+    resolved: """
+      !schema {
+        digest => !binary.bytes_type { chain: { supertypes: [bytes] }  length: 32 }
+
+        hexid => !binary.bytes_type { encoding: HEX  min_length: 2  max_length: 8 }
+      }
+      """
+  }
+}

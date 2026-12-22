@@ -1,0 +1,29 @@
+!!id:"https://tson.io/test-suite/class2/schema/valid/a-schema-importing-the-kernel-declares-bytes-and-a-binary-map-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §2.2.3, [TSON-SCHEMA] §5.12, [TSON-SCHEMA] §9"
+  description: """
+    A schema reserves the names of its import closure and no others, and the kernel's closure holds no `bytes` and
+    no map `binary`: its maps are `meta`, `atom` and `unicode`. So a schema importing meta.tn alone declares both
+    as its own, the map with a member named as binary.tn's constructor is, and each name means the schema's entry
+    wherever it is written.
+    """
+  valid: {
+    resolved: """
+      !schema {
+        bytes => !unicode.text_type { chain: { supertypes: [text] }  max_length: 64 }
+
+        binary => !meta.schema {
+          bytes_type => !meta.record { fields: {
+            octets => !meta.record_field { type: text }
+          } }
+        }
+
+        blob => !meta.record { fields: {
+          data => !meta.record_field { type: bytes }
+          raw  => !meta.record_field { type: binary.bytes_type }
+        } }
+      }
+      """
+  }
+}

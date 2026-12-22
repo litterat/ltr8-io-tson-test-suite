@@ -1,0 +1,11 @@
+!!id:"https://tson.io/test-suite/schemas/fixtures/validate-binary-alone.tn"
+!!import:"https://tson.io/2027/41/m/binary.tn"
+@doc:"""
+  A schema importing binary.tn alone: a digest of exactly four octets in base64, and an identifier of two octets
+  spelled in HEX, an instance of `binary.bytes_type` in another alphabet ([TSON-SCHEMA] §5.5, §9).
+  """
+!schema {
+  digest => !bytes ^ { length: 4 }
+  hexid  => !binary.bytes_type { encoding: HEX  length: 2 }
+  stamp  => { sum: digest  id?: hexid }
+}

@@ -1,0 +1,13 @@
+!!id:"https://tson.io/test-suite/class2/link/valid/a-schema-importing-binary-alone-has-the-bytes-family-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/link-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §2.2.3, [TSON-SCHEMA] §9"
+  description: """
+    binary.tn declares the octet-sequence family whole: `binary.bytes_type` and `binary.bytes_encoding` in its
+    map, `bytes` at its root. It imports the kernel alone, so a schema importing binary.tn alone has every one of
+    them, and the kernel's vocabulary.
+    """
+  valid: {
+    binds: [blob bytes binary.bytes_type binary.bytes_encoding meta.count text]
+  }
+}

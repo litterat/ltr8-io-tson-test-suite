@@ -1,0 +1,9 @@
+!!id:"https://tson.io/test-suite/class2/validate/invalid/bytes-in-the-wrong-alphabet-against-binary-alone-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/validate-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.5, [TSON-SCHEMA] §9"
+  description: "`id` is `hexid`, spelled in HEX. `AQI=` is base64's spelling of 01 02, and `Q`, `I` and `=` are no hex digits, so the text is outside the type's grammar."
+  error: {
+    category: resolver
+  }
+}

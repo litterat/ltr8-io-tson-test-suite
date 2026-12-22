@@ -4,7 +4,7 @@
   spec: "[TSON-SCHEMA] §2.2.3, [TSON-SCHEMA] §5.12, [TSON-SCHEMA] §9"
   description: """
     A schema reserves the names of its import closure and no others, and the kernel's closure holds no `integer`,
-    no `int64` and no map `numeric`: its maps are `meta`, `atom`, `unicode` and `binary`. So a schema importing
+    no `int64` and no map `numeric`: its maps are `meta`, `atom` and `unicode`. So a schema importing
     meta.tn alone declares all three as its own, the map with a member named as numeric.tn's constructor is, and
     each name means the schema's entry wherever it is written.
     """

@@ -3,9 +3,9 @@
 {
   spec: "[TSON-SCHEMA] §2.2.3"
   description: """
-    The pre-loaded kernel declares its machinery under six schema maps, `meta`, `atom`, `numeric`, `unicode`, `net`
-    and `binary`, so every schema has those names in its namespace, importing nothing: a record named `unicode`
-    collides with the kernel's map.
+    The pre-loaded kernel declares its machinery under three schema maps, `meta`, `atom` and `unicode`, so every
+    schema has those names in its namespace, importing nothing: a record named `unicode` collides with the kernel's
+    map.
     """
   error: { category: resolver }
 }

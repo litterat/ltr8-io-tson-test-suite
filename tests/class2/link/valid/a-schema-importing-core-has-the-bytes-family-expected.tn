@@ -1,0 +1,12 @@
+!!id:"https://tson.io/test-suite/class2/link/valid/a-schema-importing-core-has-the-bytes-family-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/link-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §2.2.3, [TSON-SCHEMA] §9"
+  description: """
+    core.tn imports binary.tn beside numeric.tn, so a schema importing core.tn alone has `bytes` and its
+    constructor as it has `int32`.
+    """
+  valid: {
+    binds: [blob bytes binary.bytes_type binary.bytes_encoding int32]
+  }
+}

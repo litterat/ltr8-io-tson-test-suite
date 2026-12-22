@@ -1,0 +1,6 @@
+!!id:"https://tson.io/test-suite/class2/schema/valid/a-schema-importing-binary-alone-refines-bytes.tn"
+!!import:"https://tson.io/2027/41/m/binary.tn"
+!schema {
+  digest => !bytes ^ { length: 32 }
+  hexid  => !binary.bytes_type { encoding: HEX  min_length: 2  max_length: 8 }
+}
