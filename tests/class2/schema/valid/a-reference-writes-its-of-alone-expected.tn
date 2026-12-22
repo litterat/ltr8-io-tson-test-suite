@@ -11,13 +11,13 @@
   valid: {
     resolved: """
       !schema {
-        stock_id => !net.uuid_type {}
+        stock_id => !uuid_type {}
 
-        customer_id => !net.uuid_type {}
+        customer_id => !uuid_type {}
 
         count => !numeric.integer_type {}
 
-        any_id => !meta.ref { of: net.uuid_type }
+        any_id => !meta.ref { of: uuid_type }
       }
       """
   }

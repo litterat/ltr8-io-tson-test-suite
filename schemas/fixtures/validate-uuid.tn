@@ -1,0 +1,9 @@
+!!id:"https://tson.io/test-suite/schemas/fixtures/validate-uuid.tn"
+!!import:"https://tson.io/2027/41/m/uuid.tn"
+@doc:"""
+  An order's id is any UUID and its token a version 4 UUID, read under uuid.tn alone.
+  """
+!schema {
+  v4 => !uuid ^ { version: 4 }
+  order => { id: uuid  token?: v4 }
+}

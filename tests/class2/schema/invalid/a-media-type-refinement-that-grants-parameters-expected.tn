@@ -2,7 +2,7 @@
 !!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
 {
   spec: "[TSON-SCHEMA] §5.7"
-  description: "allow_parameters is a permission, withdrawn and never granted back: net.tn's media_type refuses it, and a refinement cannot grant it."
+  description: "allow_parameters is a permission, withdrawn and never granted back: http.tn's media_type refuses it, and a refinement cannot grant it."
   error: {
     category: resolver
   }

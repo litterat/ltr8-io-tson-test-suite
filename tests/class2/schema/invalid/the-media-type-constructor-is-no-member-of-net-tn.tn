@@ -1,0 +1,5 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/the-media-type-constructor-is-no-member-of-net-tn.tn"
+!!import:"https://tson.io/2027/41/m/net.tn"
+!schema {
+  json_type => !net.media_type_type { suffixes: [json] }
+}

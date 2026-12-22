@@ -1,0 +1,3 @@
+!!id:"https://tson.io/test-suite/class2/validate/invalid/a-uuid-of-another-version-is-refused.tn"
+!!import:"https://tson.io/test-suite/schemas/fixtures/validate-uuid.tn"
+!order { id: "9f1c8e2a-4b7d-4e6f-9a3b-2c5d8e7f1a09"  token: "9f1c8e2a-4b7d-7e6f-9a3b-2c5d8e7f1a09" }

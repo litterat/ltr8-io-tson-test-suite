@@ -2,5 +2,5 @@
 !!import:"https://tson.io/2027/41/m/numeric.tn"
 !!import:"https://tson.io/2027/41/m/net.tn"
 !schema {
-  device => { id: uuid  address: ipv4  load: float64  ports: [uint16] }
+  device => { id: mac  address: ipv4  load: float64  ports: [uint16] }
 }
