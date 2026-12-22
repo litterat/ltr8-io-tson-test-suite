@@ -1,0 +1,6 @@
+!!id:"https://tson.io/test-suite/class2/schema/valid/an-integer-width-is-an-integer.tn"
+!!import:"https://tson.io/2027/41/m/numeric.tn"
+!schema {
+  based => !integer ^ { size: { bits: 0x40  signed: true } }
+  vast  => !integer ^ { size: { bits: 9223372036854775808  signed: false } }
+}

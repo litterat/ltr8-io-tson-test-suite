@@ -2,5 +2,5 @@
 !!import:"https://tson.io/2027/41/m/meta.tn"
 !schema {
   bounded => !meta.record { fields: { level => { type: level  optional: true  role: DEFAULT  value: !level 5 } } }
-  level   => @bounded:{} !integer ^ { min: 0 }
+  level   => @bounded:{} !meta.count ^ { max: 10 }
 }

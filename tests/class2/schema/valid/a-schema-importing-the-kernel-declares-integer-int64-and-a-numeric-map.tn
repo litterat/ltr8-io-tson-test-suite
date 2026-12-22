@@ -1,0 +1,10 @@
+!!id:"https://tson.io/test-suite/class2/schema/valid/a-schema-importing-the-kernel-declares-integer-int64-and-a-numeric-map.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
+!schema {
+  integer => !meta.count ^ { max: 1000 }
+  int64   => { high: integer  low: integer }
+  numeric => !schema {
+    integer_type => { digits: text }
+  }
+  reading => { value: int64  form: numeric.integer_type }
+}

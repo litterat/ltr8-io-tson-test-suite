@@ -1,0 +1,12 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/a-schema-importing-the-kernel-alone-has-no-integer-constructor-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §3.3.1, [TSON-SCHEMA] §9"
+  description: """
+    The kernel declares no map `numeric`, so `numeric.integer_type`, numeric.tn's constructor, is no entry of a
+    schema importing meta.tn alone: a tag naming it names nothing in the schema's namespace.
+    """
+  error: {
+    category: resolver
+  }
+}
