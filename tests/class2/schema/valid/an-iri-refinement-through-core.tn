@@ -1,0 +1,5 @@
+!!id:"https://tson.io/test-suite/class2/schema/valid/an-iri-refinement-through-core.tn"
+!!import:"https://tson.io/2027/41/m/core.tn"
+!schema {
+  web => !iri ^ { schemes: [https] }
+}
