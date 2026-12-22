@@ -5,8 +5,8 @@
   description: """
     A reference has one spelling, `meta.ref<T>`, whatever `T` names: over a constructor it holds the names of
     the types built with it, and otherwise the names of values of `T`. The kernel declares no `kind` parametric
-    record beside it, so `meta.kind<net.uuid_type>` applies a head that resolves to nothing, a resolver error at
-    `ids`; `meta.ref<net.uuid_type>` is the spelling.
+    record beside it, so `meta.kind<uuid_type>` applies a head that resolves to nothing, a resolver error at
+    `ids`; `meta.ref<uuid_type>` is the spelling.
     """
   error: {
     category: resolver

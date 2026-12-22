@@ -2,5 +2,5 @@
 !!import:"https://tson.io/2027/41/m/meta.tn"
 !!import:"https://tson.io/2027/41/m/core.tn"
 !schema {
-  ids => meta.kind<net.uuid_type>
+  ids => meta.kind<uuid_type>
 }

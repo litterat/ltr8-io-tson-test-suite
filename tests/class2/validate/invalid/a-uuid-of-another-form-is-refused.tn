@@ -1,0 +1,3 @@
+!!id:"https://tson.io/test-suite/class2/validate/invalid/a-uuid-of-another-form-is-refused.tn"
+!!import:"https://tson.io/test-suite/schemas/fixtures/validate-uuid.tn"
+!order { id: "9f1c8e2a4b7d4e6f9a3b2c5d8e7f1a09" }

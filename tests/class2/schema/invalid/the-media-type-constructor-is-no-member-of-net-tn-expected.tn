@@ -1,0 +1,12 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/the-media-type-constructor-is-no-member-of-net-tn-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §3.3.1, [TSON-SCHEMA] §9"
+  description: """
+    net.tn's `net` holds no media type constructor: `media_type_type` is a member of http.tn's `http`,
+    so `net.media_type_type` names nothing and the application's head is unresolved.
+    """
+  error: {
+    category: resolver
+  }
+}

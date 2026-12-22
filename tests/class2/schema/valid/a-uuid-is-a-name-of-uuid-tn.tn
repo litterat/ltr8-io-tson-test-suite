@@ -1,0 +1,6 @@
+!!id:"https://tson.io/test-suite/class2/schema/valid/a-uuid-is-a-name-of-uuid-tn.tn"
+!!import:"https://tson.io/2027/41/m/uuid.tn"
+!schema {
+  order => { id: uuid  token?: v4 }
+  v4 => !uuid ^ { version: 4 }
+}
