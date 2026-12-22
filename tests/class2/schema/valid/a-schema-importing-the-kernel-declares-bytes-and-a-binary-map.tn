@@ -1,0 +1,9 @@
+!!id:"https://tson.io/test-suite/class2/schema/valid/a-schema-importing-the-kernel-declares-bytes-and-a-binary-map.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
+!schema {
+  bytes  => !text ^ { max_length: 64 }
+  binary => !schema {
+    bytes_type => { octets: text }
+  }
+  blob   => { data: bytes  raw: binary.bytes_type }
+}

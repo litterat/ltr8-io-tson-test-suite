@@ -153,11 +153,12 @@ never fetched. The schema an extern names ([TSON-SCHEMA] §5.13) is served by th
 the subject as an import is. A reference reaching the subject's own `!!id`, from the subject or from a fixture, names
 the subject itself, whose resolution is in progress: it is a reference cycle ([TSON-SCHEMA] §2.2.3), never served.
 
-**A runner's processor holds every bundled schema, the five data-format libraries included**: numeric.tn,
-temporal.tn, net.tn, uuid.tn and http.tn, beside the kernel, core.tn and policy.tn. A `class1/` subject reads its type
-annotations (`!int32`, `!date`, `!uuid`) by the built-in names of the libraries its processor holds, and its imports
-are never fetched, so a processor composed with fewer reads those vectors as naming unknown types; a `class2/` subject
-importing a bundled schema its processor does not hold, policy.tn included, fails on an import it cannot obtain.
+**A runner's processor holds every bundled schema, the six data-format libraries included**: numeric.tn,
+binary.tn, temporal.tn, net.tn, uuid.tn and http.tn, beside the kernel, core.tn and policy.tn. A `class1/` subject
+reads its type annotations (`!int32`, `!bytes`, `!date`, `!uuid`) by the built-in names of the libraries its
+processor holds, and its imports are never fetched, so a processor composed with fewer reads those vectors as naming
+unknown types; a `class2/` subject importing a bundled schema its processor does not hold, policy.tn included, fails
+on an import it cannot obtain.
 
 A subject is a schema document exactly when its root is tagged `!schema`, after any root annotations; any other
 root is data. So a `class2/schema/` or `class2/link/` subject is tagged, a `class2/validate/` subject names its

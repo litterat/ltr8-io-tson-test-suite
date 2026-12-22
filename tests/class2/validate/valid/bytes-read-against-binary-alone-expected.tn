@@ -1,0 +1,7 @@
+!!id:"https://tson.io/test-suite/class2/validate/valid/bytes-read-against-binary-alone-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/validate-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.5, [TSON-SCHEMA] §9"
+  description: "A schema importing binary.tn alone reads `bytes` and its instances. `AQIDBA==` is four octets, 01 02 03 04, and `0a0b` two in HEX: both are admitted."
+  valid: _
+}
