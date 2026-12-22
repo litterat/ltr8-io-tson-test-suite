@@ -106,11 +106,12 @@ forever. That is why none of this may decide validity, and why the outcome is it
 ### 3e. At the identity layer, judge the subject's first directive
 
 The subject of an identity vector is a header and an empty body, and the vector is about its first
-directive's argument alone. Nothing is fetched or resolved. If the directive is `!!id`, it is a document's
-own name, and §2.2.1 requires that it be written in canonical form. If it is `!!import`, it is a reference,
-read in any spelling of its identity. A `valid` vector's `identity` is the canonical identity: host plus
-path, with no scheme or query. The runner compares it byte for byte with the one it computed. An `error`
-vector's `category` is `resolver`.
+directive's argument alone. Nothing is fetched or resolved. The directive is `!!id`, a document's own name,
+or `!!import`, a reference to another, and the two are read alike: as a schema reference, in any spelling of
+its identity. A `valid` vector's `identity` is the canonical identity: host plus path, with no scheme or
+query. The runner compares it byte for byte with the one it computed. An `error` vector's `category` is
+`resolver`: the parser takes a directive's argument as any single-line quoted token, and whether it is a
+schema reference is judged where the reference is read.
 
 ### 4. Do not assert position
 

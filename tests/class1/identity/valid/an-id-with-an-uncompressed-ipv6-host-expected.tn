@@ -1,0 +1,11 @@
+!!id:"https://tson.io/test-suite/class1/identity/valid/an-id-with-an-uncompressed-ipv6-host-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/identity-sidecar.tn"
+{
+  spec: "§2.2.1"
+  description: """
+    A document's own name is read as a reference is: an uncompressed IPv6 host names its RFC 5952 text
+    """
+  valid: {
+    identity: "[2001:db8::1]/x.tn"
+  }
+}

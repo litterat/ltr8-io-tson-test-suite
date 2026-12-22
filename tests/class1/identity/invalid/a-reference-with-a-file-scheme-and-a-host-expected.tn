@@ -1,0 +1,11 @@
+!!id:"https://tson.io/test-suite/class1/identity/invalid/a-reference-with-a-file-scheme-and-a-host-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/identity-sidecar.tn"
+{
+  spec: "§2.2.1"
+  description: """
+    A file: reference names a local document by its absolute path alone, with an empty authority or none
+    """
+  error: {
+    category: resolver
+  }
+}

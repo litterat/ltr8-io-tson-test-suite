@@ -1,0 +1,11 @@
+!!id:"https://tson.io/test-suite/class1/identity/invalid/a-network-path-reference-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/identity-sidecar.tn"
+{
+  spec: "§2.2.1"
+  description: """
+    A hosted reference writes its scheme: a network-path reference is refused
+    """
+  error: {
+    category: resolver
+  }
+}

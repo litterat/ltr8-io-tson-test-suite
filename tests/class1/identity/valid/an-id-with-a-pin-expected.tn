@@ -1,0 +1,11 @@
+!!id:"https://tson.io/test-suite/class1/identity/valid/an-id-with-a-pin-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/identity-sidecar.tn"
+{
+  spec: "§2.2.1"
+  description: """
+    A document's own name may carry a pin, which is no part of its identity
+    """
+  valid: {
+    identity: "example.com/x.tn"
+  }
+}

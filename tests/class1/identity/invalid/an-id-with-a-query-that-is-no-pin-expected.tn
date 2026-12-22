@@ -1,0 +1,11 @@
+!!id:"https://tson.io/test-suite/class1/identity/invalid/an-id-with-a-query-that-is-no-pin-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/identity-sidecar.tn"
+{
+  spec: "§2.2.1"
+  description: """
+    A document's own name is read as a reference is: a query that is no pin is refused
+    """
+  error: {
+    category: resolver
+  }
+}

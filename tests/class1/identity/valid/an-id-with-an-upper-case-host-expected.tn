@@ -1,0 +1,11 @@
+!!id:"https://tson.io/test-suite/class1/identity/valid/an-id-with-an-upper-case-host-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/identity-sidecar.tn"
+{
+  spec: "§2.2.1"
+  description: """
+    A document's own name is read as a reference is: a host in upper case names the lowercase identity
+    """
+  valid: {
+    identity: "example.com/x.tn"
+  }
+}

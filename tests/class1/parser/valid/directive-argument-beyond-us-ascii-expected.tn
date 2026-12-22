@@ -2,7 +2,7 @@
 !!import:"https://tson.io/test-suite/schemas/parser-sidecar.tn"
 {
   spec: "§3.3"
-  description: "A directive argument is an IRI-reference (RFC 3987), so a name beyond US-ASCII is written as itself rather than percent-encoded"
+  description: "A directive argument is a single-line quoted token, so a schema reference beyond US-ASCII is written as itself rather than percent-encoded"
   valid: {
     document: {
       id: "https://example.com/données/1042.tn"

@@ -1,0 +1,11 @@
+!!id:"https://tson.io/test-suite/class1/identity/invalid/a-reference-with-a-query-that-is-no-pin-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/identity-sidecar.tn"
+{
+  spec: "§2.2.1"
+  description: """
+    The one query a schema reference takes is its content-hash pin, judged when the reference is read
+    """
+  error: {
+    category: resolver
+  }
+}
