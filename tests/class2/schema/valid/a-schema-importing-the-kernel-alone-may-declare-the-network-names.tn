@@ -1,0 +1,6 @@
+!!id:"https://tson.io/test-suite/class2/schema/valid/a-schema-importing-the-kernel-alone-may-declare-the-network-names.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
+!schema {
+  net => { host: text }
+  iri => { scheme: text  rest: text }
+}

@@ -1,0 +1,5 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/the-iri-constructor-is-no-member-of-the-kernel.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
+!schema {
+  web => !net.iri_type { schemes: [https] }
+}

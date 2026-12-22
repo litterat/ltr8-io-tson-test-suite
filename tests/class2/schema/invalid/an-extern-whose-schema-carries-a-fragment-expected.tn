@@ -1,0 +1,12 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/an-extern-whose-schema-carries-a-fragment-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.13"
+  description: """
+    An extern's schema is a `meta.schema_reference`, which names a document and nothing inside it: a fragment
+    refuses the schema declaring the extern. The entry is named by `type`.
+    """
+  error: {
+    category: resolver
+  }
+}

@@ -1,0 +1,17 @@
+!!id:"https://tson.io/test-suite/class2/schema/valid/an-extern-schema-is-read-to-its-canonical-reference-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.13, [TSON-DATA] §2.2.1"
+  description: """
+    An extern's schema is a `meta.schema_reference`, whose value is the identity and the pin: the scheme and the
+    host's spelling are not part of it. `http://TSON.io/…` is the value whose canonical text is
+    `https://tson.io/…`, so resolved output states the extern by that text, and reading it back gives the one value.
+    """
+  valid: {
+    resolved: """
+      !schema {
+        order_v1 => !meta.extern { schema: "https://tson.io/test-suite/schemas/fixtures/extern-order-1.tn"  type: order }
+      }
+      """
+  }
+}

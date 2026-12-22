@@ -1,0 +1,22 @@
+!!id:"https://tson.io/test-suite/class2/schema/valid/a-schema-importing-the-kernel-alone-may-declare-the-network-names-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §2.2.3, [TSON-SCHEMA] §9"
+  description: """
+    The kernel declares neither a schema map `net` nor a root `iri`, so a schema whose closure holds the kernel
+    alone may declare either name; a schema importing net.tn or core.tn may not.
+    """
+  valid: {
+    resolved: """
+      !schema {
+        net => !meta.record { fields: {
+          host => !meta.record_field { type: text }
+        } }
+        iri => !meta.record { fields: {
+          scheme => !meta.record_field { type: text }
+          rest   => !meta.record_field { type: text }
+        } }
+      }
+      """
+  }
+}

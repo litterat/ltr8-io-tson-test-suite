@@ -1,0 +1,12 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/the-iri-constructor-is-no-member-of-the-kernel-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §3.3.1, [TSON-SCHEMA] §9"
+  description: """
+    The kernel declares no schema map `net`: `net.iri_type`, with `net.scheme_set` and `net.scheme_name`, is a
+    member of net.tn's, so a schema importing the kernel alone names no IRI constructor.
+    """
+  error: {
+    category: resolver
+  }
+}

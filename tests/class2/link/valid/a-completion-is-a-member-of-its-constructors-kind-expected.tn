@@ -12,7 +12,7 @@
     binds: [texts plain post]
     members: [
       { name: arrays
-        members: [meta.enum_set net.scheme_set numeric.integer_member_set unicode.text_member_set plain texts] }
+        members: [meta.enum_set numeric.integer_member_set unicode.text_member_set plain texts] }
     ]
   }
 }

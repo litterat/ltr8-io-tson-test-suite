@@ -1,0 +1,22 @@
+!!id:"https://tson.io/test-suite/class2/schema/valid/a-specification-address-is-any-text-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §4.1, [TSON-SCHEMA] §5.8"
+  description: """
+    `atom.specification`'s `spec` is `text`: where a constructor's specification is published, for a reader, and
+    never retrieved. A constructor composing it may pin any text there, a citation that is no IRI included.
+    """
+  valid: {
+    resolved: """
+      !schema {
+        iso_week_type => !meta.record {
+          chain: { supertypes: [meta.atom atom.specification meta.top meta.type] }
+          fields: {
+            chain => !meta.record_field { type: meta.type_chain  optional: true }
+            spec  => !meta.record_field { type: text  optional: true  role: FIXED  value: "ISO 8601-1:2019, 5.2.4" }
+          }
+        }
+      }
+      """
+  }
+}
