@@ -1,0 +1,12 @@
+!!id:"https://tson.io/test-suite/class2/validate/invalid/a-count-below-its-refined-minimum-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/validate-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.5"
+  description: """
+    `positive` is `!meta.count ^ { min: 1 }`, and 0 is below it: a range violation at the field.
+    """
+  error: {
+    category: validation
+    path: "/positive"
+  }
+}

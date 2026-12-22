@@ -1,0 +1,12 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/a-size-sugar-written-with-a-digit-separator-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.3, [TSON-SCHEMA] §5.5"
+  description: """
+    `[text; 1_000]` is the construction `!meta.array { element_type: text min_items: 1_000 max_items: 1_000 }`, and
+    both bounds are `meta.count`s, which take no digit separator, so the schema does not load.
+    """
+  error: {
+    category: resolver
+  }
+}

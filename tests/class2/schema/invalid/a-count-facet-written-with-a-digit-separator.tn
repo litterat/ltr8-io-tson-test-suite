@@ -1,0 +1,6 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/a-count-facet-written-with-a-digit-separator.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
+!schema {
+
+  short => !unicode.text_type { length: 1_000 }
+}

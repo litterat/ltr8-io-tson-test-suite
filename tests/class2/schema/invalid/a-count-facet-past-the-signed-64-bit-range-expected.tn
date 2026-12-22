@@ -3,7 +3,7 @@
 {
   spec: "[TSON-SCHEMA] §5.5"
   description: """
-    A count facet is a `numeric.count`, whose range stops at 2^63-1, so `max_length: 2^63` is outside the
+    A count facet is a `meta.count`, whose range stops at 2^63-1, so `max_length: 2^63` is outside the
     facet's type and the schema does not load. An implementation reading counts as unbounded integers would
     accept it; the fixed range is what lets every implementation hold a count in a native type.
     """

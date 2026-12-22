@@ -1,0 +1,29 @@
+!!id:"https://tson.io/test-suite/class2/schema/valid/a-kernel-only-schema-declares-and-refines-meta-count-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.5, [TSON-SCHEMA] §5.7"
+  description: """
+    `meta.count` is the kernel's type of a count, 0 to 2^63-1, and a family of its own: its constructor
+    `meta.count_type` takes inclusive `min` and `max`, each a count, and nothing else. A schema importing the kernel
+    alone writes it and refines it as it would any atom, a refinement of a refinement narrowing further, and a range
+    of one value is a range. Nothing here needs numeric.tn.
+    """
+  valid: {
+    resolved: """
+      !schema {
+        size => !meta.count_type { chain: { supertypes: [meta.count] }  max: 10 }
+
+        positive => !meta.count_type { chain: { supertypes: [meta.count]  subtypes: [capped] }  min: 1 }
+
+        capped => !meta.count_type { chain: { supertypes: [meta.count positive] }  min: 1  max: 10 }
+
+        pinned => !meta.count_type { chain: { supertypes: [meta.count] }  min: 3  max: 3 }
+
+        shelf => !meta.record { fields: {
+          items => !meta.record_field { type: size }
+          spare => !meta.record_field { type: meta.count  optional: true }
+        } }
+      }
+      """
+  }
+}

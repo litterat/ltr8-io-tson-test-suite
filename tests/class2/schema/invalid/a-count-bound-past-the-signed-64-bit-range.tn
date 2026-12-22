@@ -1,0 +1,6 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/a-count-bound-past-the-signed-64-bit-range.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
+!schema {
+
+  vast => !meta.count ^ { max: 9223372036854775808 }
+}

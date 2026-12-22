@@ -1,0 +1,12 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/numeric-count-is-no-name-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §3.3.2, [TSON-SCHEMA] §9"
+  description: """
+    The kernel's count is `meta.count`, and nothing declares `numeric.count`, in the kernel or in any bundled
+    document: the name is an unresolved reference.
+    """
+  error: {
+    category: resolver
+  }
+}

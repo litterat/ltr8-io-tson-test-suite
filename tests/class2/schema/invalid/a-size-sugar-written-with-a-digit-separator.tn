@@ -1,0 +1,6 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/a-size-sugar-written-with-a-digit-separator.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
+!schema {
+
+  some => [text; 1_000]
+}

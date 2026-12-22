@@ -1,0 +1,12 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/a-count-bound-past-the-signed-64-bit-range-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.5"
+  description: """
+    A `meta.count` bound is itself a count, 0 to 2^63-1, so `max: 2^63` is outside the bound's type and the schema
+    does not load.
+    """
+  error: {
+    category: resolver
+  }
+}

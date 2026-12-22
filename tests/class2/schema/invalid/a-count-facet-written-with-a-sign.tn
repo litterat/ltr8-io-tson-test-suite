@@ -1,0 +1,6 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/a-count-facet-written-with-a-sign.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
+!schema {
+
+  short => !unicode.text_type { min_length: +5 }
+}

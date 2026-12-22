@@ -1,0 +1,10 @@
+!!id:"https://tson.io/test-suite/class2/schema/valid/a-kernel-only-schema-declares-and-refines-meta-count.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
+!schema {
+
+  size     => !meta.count ^ { max: 10 }
+  positive => !meta.count ^ { min: 1 }
+  capped   => !positive ^ { max: 10 }
+  pinned   => !meta.count ^ { min: 3  max: 3 }
+  shelf    => { items: size  spare?: meta.count }
+}

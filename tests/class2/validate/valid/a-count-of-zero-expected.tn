@@ -1,0 +1,9 @@
+!!id:"https://tson.io/test-suite/class2/validate/valid/a-count-of-zero-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/validate-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.5"
+  description: """
+    A count is a number of things, and 0 is one: `size`, `!meta.count ^ { max: 10 }`, admits it.
+    """
+  valid: _
+}

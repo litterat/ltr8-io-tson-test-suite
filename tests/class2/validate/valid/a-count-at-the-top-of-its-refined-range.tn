@@ -1,0 +1,3 @@
+!!id:"https://tson.io/test-suite/class2/validate/valid/a-count-at-the-top-of-its-refined-range.tn"
+!!import:"https://tson.io/test-suite/schemas/fixtures/validate-meta-count.tn"
+!tally { size: 10  positive: 1  any: 9223372036854775807 }

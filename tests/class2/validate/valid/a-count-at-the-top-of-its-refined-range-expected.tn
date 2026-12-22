@@ -1,0 +1,10 @@
+!!id:"https://tson.io/test-suite/class2/validate/valid/a-count-at-the-top-of-its-refined-range-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/validate-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.5"
+  description: """
+    `size` is `!meta.count ^ { max: 10 }` and admits 10, `positive` is `!meta.count ^ { min: 1 }` and admits 1, and
+    an unrefined `meta.count` admits 2^63-1, under the kernel alone.
+    """
+  valid: _
+}

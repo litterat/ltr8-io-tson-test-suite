@@ -1,0 +1,6 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/a-size-sugar-written-in-hexadecimal.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
+!schema {
+
+  some => [text; 0x2..]
+}

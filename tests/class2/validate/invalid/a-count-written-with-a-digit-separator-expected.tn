@@ -1,0 +1,13 @@
+!!id:"https://tson.io/test-suite/class2/validate/invalid/a-count-written-with-a-digit-separator-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/validate-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.5, [TSON-DATA] §8.1"
+  description: """
+    A count has one spelling, decimal digits with no separator, so `1_000` is outside the count's grammar: a
+    resolver error.
+    """
+  error: {
+    category: resolver
+    path: "/any"
+  }
+}
