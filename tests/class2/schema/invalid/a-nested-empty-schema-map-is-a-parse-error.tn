@@ -1,0 +1,5 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/a-nested-empty-schema-map-is-a-parse-error.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
+!schema {
+  geo => !schema {}
+}

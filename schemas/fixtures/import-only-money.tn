@@ -1,0 +1,7 @@
+!!id:"https://tson.io/test-suite/schemas/fixtures/import-only-money.tn"
+!!import:"https://tson.io/test-suite/schemas/fixtures/link-money.tn"
+@doc:"""
+  A fixture schema declaring nothing: its root schema map is empty, so its namespace is its one import's
+  closure. A data document importing it reads link-money.tn's `money` through it.
+  """
+!schema {}

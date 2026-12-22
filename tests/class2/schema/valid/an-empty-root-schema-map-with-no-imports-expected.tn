@@ -1,0 +1,14 @@
+!!id:"https://tson.io/test-suite/class2/schema/valid/an-empty-root-schema-map-with-no-imports-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §2.1, [TSON-SCHEMA] §12.1"
+  description: """
+    An empty root schema map with no imports is a schema with an empty namespace. Its root tag still names the
+    pre-loaded kernel's `schema`, so the document is a schema document; it simply declares and imports nothing.
+    """
+  valid: {
+    resolved: """
+      !schema {}
+      """
+  }
+}

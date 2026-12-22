@@ -1,0 +1,12 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/a-nested-empty-schema-map-is-a-parse-error-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §2.1, [TSON-SCHEMA] §12.1"
+  description: """
+    Only the root schema map may be empty. A map nested as an entry declares at least one member: its entry is a
+    namespace keyed by its members' names, so `geo => !schema {}` would declare a name holding nothing.
+    """
+  error: {
+    category: resolver
+  }
+}
