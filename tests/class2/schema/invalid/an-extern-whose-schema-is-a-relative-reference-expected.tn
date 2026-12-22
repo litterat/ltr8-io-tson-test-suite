@@ -1,0 +1,13 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/an-extern-whose-schema-is-a-relative-reference-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.13"
+  description: """
+    An extern's schema is a `meta.schema_reference`: a hosted reference, or a library entry's absolute path. A
+    relative path is no schema reference, so the extern's value is refused where it is read and the schema
+    declaring it does not load; nothing resolves the path against the declaring schema's identity.
+    """
+  error: {
+    category: resolver
+  }
+}

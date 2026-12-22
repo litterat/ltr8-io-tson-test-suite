@@ -1,0 +1,5 @@
+!!id:"https://tson.io/test-suite/class2/schema/valid/a-pinned-extern-keeps-its-pin.tn"
+!!import:"https://tson.io/2027/41/m/core.tn"
+!schema {
+  order_v1 => !meta.extern { schema: "https://tson.io/test-suite/schemas/fixtures/extern-order-1.tn?sha256=fdd9b264d70e39e8fafc17925079dba90f2a17594f0bf8a244e34a8daf4a2d58"  type: order }
+}
