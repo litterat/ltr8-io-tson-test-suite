@@ -1,0 +1,11 @@
+!!id:"https://tson.io/test-suite/class1/identity/invalid/an-id-that-is-no-iri-reference-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/identity-sidecar.tn"
+{
+  spec: "§2.2.1"
+  description: """
+    A schema reference is an IRI reference, and an unescaped space is not valid anywhere in one
+    """
+  error: {
+    category: resolver
+  }
+}

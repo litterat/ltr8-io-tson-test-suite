@@ -1,0 +1,11 @@
+!!id:"https://tson.io/test-suite/class1/identity/invalid/a-reference-with-a-relative-path-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/identity-sidecar.tn"
+{
+  spec: "§2.2.1"
+  description: """
+    A reference with no host has an absolute path; it is never resolved against a base
+    """
+  error: {
+    category: resolver
+  }
+}

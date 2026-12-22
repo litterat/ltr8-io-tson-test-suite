@@ -1,0 +1,11 @@
+!!id:"https://tson.io/test-suite/class1/identity/invalid/a-reference-with-a-pin-and-a-trailing-ampersand-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/identity-sidecar.tn"
+{
+  spec: "§2.2.1"
+  description: """
+    A pin is sha256= and 64 lowercase hex digits, and nothing after them
+    """
+  error: {
+    category: resolver
+  }
+}

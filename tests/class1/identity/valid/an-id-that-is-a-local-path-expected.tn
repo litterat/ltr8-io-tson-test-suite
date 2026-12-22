@@ -1,0 +1,11 @@
+!!id:"https://tson.io/test-suite/class1/identity/valid/an-id-that-is-a-local-path-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/identity-sidecar.tn"
+{
+  spec: "§2.2.1"
+  description: """
+    A document's own name with no host is its absolute path, written bare or after file:
+    """
+  valid: {
+    identity: "/local/orders.tn"
+  }
+}

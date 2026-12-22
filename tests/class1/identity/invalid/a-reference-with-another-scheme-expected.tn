@@ -1,0 +1,11 @@
+!!id:"https://tson.io/test-suite/class1/identity/invalid/a-reference-with-another-scheme-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/identity-sidecar.tn"
+{
+  spec: "§2.2.1"
+  description: """
+    A schema reference is written with http, https or file, or with no scheme; any other scheme is refused
+    """
+  error: {
+    category: resolver
+  }
+}

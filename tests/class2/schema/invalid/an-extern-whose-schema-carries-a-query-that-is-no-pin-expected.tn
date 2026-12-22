@@ -1,0 +1,10 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/an-extern-whose-schema-carries-a-query-that-is-no-pin-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §5.13"
+  description: """
+    An extern's schema is a schema reference, read as an import's is: a query that is no content-hash pin refuses
+    the schema declaring the extern.
+    """
+  error: { category: resolver }
+}

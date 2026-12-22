@@ -1,0 +1,22 @@
+!!id:"https://tson.io/test-suite/class1/parser/valid/directive-argument-any-single-line-token-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/parser-sidecar.tn"
+{
+  spec: "§3.3"
+  description: """
+    A directive's argument is a single-line quoted token; whether it is a schema reference is asked where the
+    reference is read, which is resolution (§2.2.1)
+    """
+  valid: {
+    document: {
+      id: "not a uri"
+      imports: []
+      root: {
+        annotations: []
+        type-ref: _
+        core: {
+          token: { form: unquoted  text: "Alice" }
+        }
+      }
+    }
+  }
+}

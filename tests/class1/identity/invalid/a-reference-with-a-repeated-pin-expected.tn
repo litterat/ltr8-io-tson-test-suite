@@ -1,0 +1,11 @@
+!!id:"https://tson.io/test-suite/class1/identity/invalid/a-reference-with-a-repeated-pin-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/identity-sidecar.tn"
+{
+  spec: "§2.2.1"
+  description: """
+    A pin is one sha256= parameter; a second is refused, not resolved by taking the last
+    """
+  error: {
+    category: resolver
+  }
+}
