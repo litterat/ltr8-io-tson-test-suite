@@ -1,0 +1,6 @@
+!!id:"https://tson.io/test-suite/class2/link/valid/core-tn-brings-docs-tn.tn"
+!!import:"https://tson.io/2027/41/m/core.tn"
+!schema {
+  @title:"Message" @comment:"Replaces the v1 envelope."
+  message => { @deprecated @examples:["9f1c8e2a-4b7d-4e6f-9a3b-2c5d8e7f1a09"] id: uuid }
+}

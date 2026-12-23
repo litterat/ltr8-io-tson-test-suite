@@ -1,0 +1,9 @@
+!!id:"https://tson.io/test-suite/class2/schema/valid/a-schema-importing-docs-tn-alone-writes-its-annotations.tn"
+!!import:"https://tson.io/2027/41/m/docs.tn"
+!schema {
+  @title:"Order" @comment:"Kept for the 2026 importers."
+  order => { sku: sku }
+
+  @deprecated @examples:["A-100" "B-205"]
+  sku => !text ^ { min_length: 1 }
+}

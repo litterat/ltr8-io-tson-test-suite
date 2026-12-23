@@ -1,0 +1,12 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/a-schema-importing-the-kernel-alone-has-no-title-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §3.3.3, [TSON-SCHEMA] §6, [TSON-SCHEMA] §9"
+  description: """
+    `title` is docs.tn's root, not the kernel's, so in a schema whose closure holds the kernel alone
+    `@title` names no type. It imports docs.tn, or core.tn, which imports it.
+    """
+  error: {
+    category: resolver
+  }
+}

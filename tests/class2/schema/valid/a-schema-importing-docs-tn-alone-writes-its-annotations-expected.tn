@@ -1,0 +1,21 @@
+!!id:"https://tson.io/test-suite/class2/schema/valid/a-schema-importing-docs-tn-alone-writes-its-annotations-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §6, [TSON-SCHEMA] §9"
+  description: """
+    `deprecated`, `title`, `comment` and `examples` are docs.tn's roots, so a schema importing docs.tn alone
+    writes each as an annotation; through docs.tn its closure holds the kernel too. None of them changes what
+    a type admits, and each stays on the key it annotates.
+    """
+  valid: {
+    resolved: """
+      !schema {
+        @title:"Order" @comment:"Kept for the 2026 importers."
+        order => !meta.record { fields: { sku => !meta.record_field { type: sku } } }
+
+        @deprecated @examples:["A-100" "B-205"]
+        sku => !unicode.text_type { chain: { supertypes: [text] }  min_length: 1 }
+      }
+      """
+  }
+}

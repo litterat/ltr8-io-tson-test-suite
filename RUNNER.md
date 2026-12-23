@@ -154,8 +154,8 @@ the subject as an import is. A reference reaching the subject's own `!!id`, from
 the subject itself, whose resolution is in progress: it is a reference cycle ([TSON-SCHEMA] §2.2.3), never served.
 
 **A runner's processor holds every bundled schema, the six data-format libraries included**: numeric.tn,
-binary.tn, temporal.tn, net.tn, uuid.tn and http.tn, beside the kernel, core.tn and policy.tn. A `class1/` subject
-reads its type annotations (`!int32`, `!bytes`, `!date`, `!uuid`) by the built-in names of the libraries its
+binary.tn, temporal.tn, net.tn, uuid.tn and http.tn, beside the kernel, docs.tn, core.tn and policy.tn. A `class1/`
+subject reads its type annotations (`!int32`, `!bytes`, `!date`, `!uuid`) by the built-in names of the libraries its
 processor holds, and its imports are never fetched, so a processor composed with fewer reads those vectors as naming
 unknown types; a `class2/` subject importing a bundled schema its processor does not hold, policy.tn included, fails
 on an import it cannot obtain.
