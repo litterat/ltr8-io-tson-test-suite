@@ -13,11 +13,11 @@
       !schema {
         base => !meta.record { chain: { subtypes: [row] }  fields: {
           zeta  => !meta.record_field { type: text }
-          alpha => !meta.record_field { type: int32 }
+          alpha => !meta.record_field { type: meta.count }
         } }
         row => !meta.record { chain: { supertypes: [base] }  fields: {
           zeta  => !meta.record_field { type: text }
-          alpha => !meta.record_field { type: int32 }
+          alpha => !meta.record_field { type: meta.count }
           mid   => !meta.record_field { type: text  optional: true }
           beta  => !meta.record_field { type: text }
         } }

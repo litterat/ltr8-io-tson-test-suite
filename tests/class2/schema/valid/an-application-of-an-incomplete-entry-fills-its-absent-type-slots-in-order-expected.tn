@@ -10,9 +10,9 @@
     resolved: """
       !schema {
         @meta.completion:{ of: [keyed] }
-        counts => !meta.map { key_type: text  value_type: int32 }
+        counts => !meta.map { key_type: text  value_type: meta.count }
         @meta.completion:{ of: [open] }
-        pairs  => !meta.map { key_type: text  value_type: uuid  voidable: true }
+        pairs  => !meta.map { key_type: text  value_type: boolean  voidable: true }
       }
       """
   }

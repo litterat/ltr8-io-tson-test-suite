@@ -11,7 +11,7 @@
   valid: {
     resolved: """
       !schema {
-        circle => !meta.record { fields: { r => !meta.record_field { type: int32 } } }
+        circle => !meta.record { fields: { r => !meta.record_field { type: meta.count } } }
 
         shape => !meta.record {
           parameters: [ !meta.param { name: T } ]

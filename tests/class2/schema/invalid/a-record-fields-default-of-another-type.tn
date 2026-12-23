@@ -1,8 +1,7 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/a-record-fields-default-of-another-type.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
   config => !meta.record { fields: {
-    port => !meta.record_field { type: int32  optional: true  role: DEFAULT  value: "nope" }
+    port => !meta.record_field { type: meta.count  optional: true  role: DEFAULT  value: "nope" }
   } }
 }

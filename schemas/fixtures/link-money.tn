@@ -1,6 +1,5 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/link-money.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 @doc:"""
   A fixture schema for the class2/link layer, declaring one type the vectors import.
 
@@ -10,7 +9,7 @@
   """
 !schema {
   money => {
-    amount: int64
+    amount: meta.count
     currency: text
   }
 }

@@ -1,6 +1,5 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/validate-same-document-incomplete-entry.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 @doc:"""
   An incomplete entry and its completions in one document, each completion written before the entry it
   completes: `counted`, an array left open whose completions are unordered, and `counts` and `tags`
@@ -8,7 +7,7 @@
   schema loads, and data is read against a completion as against any type.
   """
 !schema {
-  counts  => !counted { element_type: int32  max_items: 3 }
+  counts  => !counted { element_type: meta.count  max_items: 3 }
   tags    => !counted { element_type: tag }
   tag     => @kind_note:"a short name" !text ^ { max_length: 8 }
   counted => !meta.array ^ { ordered: false }

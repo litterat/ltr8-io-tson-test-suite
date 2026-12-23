@@ -1,8 +1,7 @@
 !!id:"https://tson.io/test-suite/class2/schema/valid/choice-sugar-at-a-field-is-written-in-place.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
   post => {
-    either: ( text | int32 )
+    either: ( text | meta.count )
   }
 }

@@ -1,8 +1,6 @@
 !!id:"https://tson.io/test-suite/class2/link/invalid/a-composition-restating-a-field-as-an-unrelated-type.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
-!!import:"https://tson.io/2027/41/m/temporal.tn"
 !schema {
   reading => { value: text }
-  sample  => reading & { value: int32  taken: datetime }
+  sample  => reading & { value: meta.count  taken: text }
 }

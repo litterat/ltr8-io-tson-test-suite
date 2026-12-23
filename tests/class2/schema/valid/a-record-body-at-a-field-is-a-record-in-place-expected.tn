@@ -11,8 +11,8 @@
       !schema {
         order => !meta.record { fields: {
           at => !meta.record_field { type: { of: !meta.record { fields: {
-            x => !meta.record_field { type: int32 }
-            y => !meta.record_field { type: int32  optional: true }
+            x => !meta.record_field { type: meta.count }
+            y => !meta.record_field { type: meta.count  optional: true }
           } } } }
         } }
       }

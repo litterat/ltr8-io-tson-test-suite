@@ -5,7 +5,7 @@
   description: """
     A record written in place is judged as a declared record is: its field names are values of its name type, the
     identifier by default, so `unit price` in the record in place an array's element holds is a resolver error at
-    `order`, as it is in `r => { "unit price": int32 }`.
+    `order`, as it is in `r => { "unit price": meta.count }`.
     """
   error: {
     category: resolver

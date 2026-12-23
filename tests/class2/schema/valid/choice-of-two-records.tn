@@ -1,13 +1,12 @@
 !!id:"https://tson.io/test-suite/class2/schema/valid/choice-of-two-records.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
   circle => {
-    radius: int32
+    radius: meta.count
   }
 
   square => {
-    side: int32
+    side: meta.count
   }
 
   shape => ( circle | square )

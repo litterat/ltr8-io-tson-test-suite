@@ -1,13 +1,12 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/link-api-orders.tn"
 !!import:"https://tson.io/test-suite/schemas/fixtures/meta-api.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 @doc:"""
   A fixture schema for the class2 link and schema layers, importing meta-api.tn: two types, an entry built with the
   namespace type `api` holding two methods, one untagged and read as the value type and one tagged with it, and an
   entry built with `router` whose route names a method of the first by a qualified name.
   """
 !schema {
-  order      => { sku: text  quantity: int32 }
+  order      => { sku: text  quantity: meta.count }
   order_list => [order]
   myapi      => !api {
     get_orders  => { response: order_list }

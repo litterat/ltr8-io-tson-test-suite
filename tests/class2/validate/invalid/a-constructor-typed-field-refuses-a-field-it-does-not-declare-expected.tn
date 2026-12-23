@@ -2,7 +2,7 @@
 !!import:"https://tson.io/test-suite/schemas/validate-sidecar.tn"
 {
   spec: "[TSON-SCHEMA] §4.1, [TSON-SCHEMA] §7.2"
-  description: "A declaration read as data is a record of its constructor's fields, closed under its type: `uuid_type` declares no `nope`."
+  description: "A declaration read as data is a record of its constructor's fields, closed under its type: `unicode.text_type` declares no `nope`."
   error: {
     category: validation
   }

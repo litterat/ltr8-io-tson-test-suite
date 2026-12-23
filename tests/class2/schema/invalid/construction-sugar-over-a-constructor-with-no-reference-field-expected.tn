@@ -4,7 +4,7 @@
   spec: "[TSON-SCHEMA] §5.3"
   description: """
     `meta.tuple`'s one required field, `elements`, is a list of records and no reference, so the constructor has no
-    field construction sugar fills and takes no arguments: `meta.tuple<uuid>` is refused. The arguments are not
+    field construction sugar fills and takes no arguments: `meta.tuple<text>` is refused. The arguments are not
     read as the list's elements.
     """
   error: {

@@ -3,9 +3,9 @@
 {
   spec: "[TSON-SCHEMA] §5.3, [TSON-SCHEMA] §8.3"
   description: """
-    An application's head is read past its alias hops (§8.3), so `list<uuid>` over `list => meta.array` is
+    An application's head is read past its alias hops (§8.3), so `list<text>` over `list => meta.array` is
     construction sugar over `meta.array`: written at a field it resolves in place to
-    `!meta.array { element_type: uuid }` in the wrapper, the same construction `[uuid]` resolves to. The alias is a
+    `!meta.array { element_type: text }` in the wrapper, the same construction `[text]` resolves to. The alias is a
     hop and keeps its own entry.
     """
   valid: {
@@ -14,8 +14,8 @@
         list => !meta.alias { target: meta.array }
 
         post => !meta.record { fields: {
-          a => !meta.record_field { type: { of: !meta.array { element_type: uuid } } }
-          b => !meta.record_field { type: { of: !meta.array { element_type: uuid } } }
+          a => !meta.record_field { type: { of: !meta.array { element_type: text } } }
+          b => !meta.record_field { type: { of: !meta.array { element_type: text } } }
         } }
       }
       """

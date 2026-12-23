@@ -1,9 +1,8 @@
 !!id:"https://tson.io/test-suite/class2/link/valid/an-application-is-a-subtype-of-its-heads-parent-and-not-of-its-head.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
   base => abstract { name: text }
   box  => <T> base & { v: T }
-  bt   => box<int32>
+  bt   => box<meta.count>
   dog  => box<text> & { bark: boolean }
 }

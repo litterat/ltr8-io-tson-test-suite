@@ -11,7 +11,7 @@
       !schema {
         texts => !meta.array { element_type: text }
 
-        ints => !meta.array { element_type: int32 }
+        ints => !meta.array { element_type: meta.count }
 
         lists => !meta.choice { variants: [texts ints]  disjoint: false }
       }

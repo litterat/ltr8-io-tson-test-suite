@@ -3,8 +3,8 @@
 {
   spec: "[TSON-SCHEMA] §5.4"
   description: """
-    A choice written in place at a field is judged as a declared one is: `( [text] | [int32] )` is not disjoint, its
-    variants sharing the bracket class, and a variant written in place has no name for a tag, so it is refused.
+    A choice written in place at a field is judged as a declared one is: `( [text] | [meta.count] )` is not disjoint,
+    its variants sharing the bracket class, and a variant written in place has no name for a tag, so it is refused.
     """
   error: {
     category: resolver

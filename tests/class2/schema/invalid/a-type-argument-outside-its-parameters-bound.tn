@@ -1,7 +1,6 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/a-type-argument-outside-its-parameters-bound.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
   boxed  => <T: text> { a: T }
-  holder => { b: boxed<int32> }
+  holder => { b: boxed<meta.count> }
 }

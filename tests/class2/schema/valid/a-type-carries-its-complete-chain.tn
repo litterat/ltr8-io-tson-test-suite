@@ -1,10 +1,9 @@
 !!id:"https://tson.io/test-suite/class2/schema/valid/a-type-carries-its-complete-chain.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
   named => { name: text }
 
-  person => named & { age: int32 }
+  person => named & { age: meta.count }
 
   employee => person & { staff_id: text }
 }

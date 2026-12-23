@@ -6,8 +6,8 @@
   valid: {
     resolved: """
       !schema {
-        steps => !meta.map { key_type: text  value_type: integer  ordered: true }
-        lookup => !meta.map { key_type: text  value_type: integer }
+        steps => !meta.map { key_type: text  value_type: meta.count  ordered: true }
+        lookup => !meta.map { key_type: text  value_type: meta.count }
         tags => !meta.array { element_type: text  ordered: false }
       }
       """

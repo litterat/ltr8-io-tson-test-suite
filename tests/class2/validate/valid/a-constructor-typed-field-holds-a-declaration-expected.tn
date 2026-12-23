@@ -2,6 +2,6 @@
 !!import:"https://tson.io/test-suite/schemas/validate-sidecar.tn"
 {
   spec: "[TSON-SCHEMA] §4.1, [TSON-SCHEMA] §4.2"
-  description: "`spec` is typed by the constructor `uuid_type`, whose value is a record, so `spec` holds a value of that record: a declaration's body, `{ version: 4 }`, read as data."
+  description: "`spec` is typed by the constructor `unicode.text_type`, whose value is a record, so `spec` holds a value of that record: a declaration's body, `{ max_length: 4 }`, read as data."
   valid: _
 }

@@ -5,7 +5,7 @@
   description: """
     A restatement in a parametric record is judged with each application's arguments wherever the
     application closes, at a field's type as at a declaration. `wrap<text>` closes in place at `w` to a
-    record restating `box<text>`'s `v: text` as `int32`, which is neither `text` nor IS-A it, so the schema
+    record restating `box<text>`'s `v: text` as `meta.count`, which is neither `text` nor IS-A it, so the schema
     does not load.
     """
   error: {

@@ -1,8 +1,7 @@
 !!id:"https://tson.io/test-suite/class2/link/valid/a-choice-variant-that-is-a-disjoint-choice-has-no-class.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
-  narrow => ( int32 | text )
+  narrow => ( meta.count | text )
 
   outer => ( boolean | narrow )
 }

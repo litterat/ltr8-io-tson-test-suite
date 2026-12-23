@@ -4,8 +4,8 @@
   spec: "[TSON-SCHEMA] §5.8, [TSON-SCHEMA] §8.2"
   description: """
     Two records in place are one type when their bodies are equal, whichever parametric records produced them:
-    `box<int32>` and `crate<int32>` close to one field list, so restating an inherited `f: box<int32>` as `f:
-    crate<int32>` restates the inherited type and is accepted.
+    `box<meta.count>` and `crate<meta.count>` close to one field list, so restating an inherited `f: box<meta.count>` as
+    `f: crate<meta.count>` restates the inherited type and is accepted.
     """
   valid: {
     binds: [sub]

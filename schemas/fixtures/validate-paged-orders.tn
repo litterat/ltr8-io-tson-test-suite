@@ -1,8 +1,6 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/validate-paged-orders.tn"
 !!import:"https://tson.io/test-suite/schemas/fixtures/link-http.tn"
 !!import:"https://tson.io/test-suite/schemas/fixtures/link-order.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
-!!import:"https://tson.io/2027/41/m/net.tn"
 @doc:"""
   An API description's own types for a data document to name: a parametric page record closed over `order`, and
   `paged_get`, an endpoint shape composing the imported record type `operation` with its method pinned, so a value of
@@ -10,7 +8,7 @@
   subject holds values of the records `operation` and `response`.
   """
 !schema {
-  page        => <T> { items: [T]  next?: uri  total: int32 }
+  page        => <T> { items: [T]  next?: text  total: meta.count }
   order_page  => page<order>
   paged_get   => operation & { method?: = GET }
   list_orders => !paged_get { path: "/orders"  responses: [ { status: 200  body: order_page } ] }

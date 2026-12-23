@@ -16,7 +16,7 @@
           parameters: [ !meta.param { name: T } ]
           fields: { meta => !meta.record_field { type: { of: !meta.record { fields: {
             cursor => !meta.record_field { type: T }
-            total  => !meta.record_field { type: int32 }
+            total  => !meta.record_field { type: meta.count }
           } } } } }
         }
 
@@ -24,7 +24,7 @@
         order_page => !meta.record { fields: {
           meta => !meta.record_field { type: { of: !meta.record { fields: {
             cursor => !meta.record_field { type: order }
-            total  => !meta.record_field { type: int32 }
+            total  => !meta.record_field { type: meta.count }
           } } } }
         } }
 
@@ -32,7 +32,7 @@
           p => !meta.record_field { type: { of: !meta.record { fields: {
             meta => !meta.record_field { type: { of: !meta.record { fields: {
               cursor => !meta.record_field { type: order }
-              total  => !meta.record_field { type: int32 }
+              total  => !meta.record_field { type: meta.count }
             } } } }
           } } } }
         } }

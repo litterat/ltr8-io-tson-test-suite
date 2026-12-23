@@ -1,9 +1,8 @@
 !!id:"https://tson.io/test-suite/class2/schema/valid/construction-sugar-over-map-is-the-sugar-forms-construction.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
   post => {
-    a: meta.map<text int32>
-    b: {text => int32}
+    a: meta.map<text meta.count>
+    b: {text => meta.count}
   }
 }

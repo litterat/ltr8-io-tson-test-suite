@@ -2,6 +2,6 @@
 !!import:"https://tson.io/test-suite/schemas/validate-sidecar.tn"
 {
   spec: "[TSON-SCHEMA] §5.2"
-  description: "`timeout?: int32? ~ 30` gives omission, `_` and a value three meanings: left out it is 30, written `_` it is cleared, written it is the value. Writing `_` conforms because the type is voidable."
+  description: "`timeout?: meta.count? ~ 30` gives omission, `_` and a value three meanings: left out it is 30, written `_` it is cleared, written it is the value. Writing `_` conforms because the type is voidable."
   valid: _
 }

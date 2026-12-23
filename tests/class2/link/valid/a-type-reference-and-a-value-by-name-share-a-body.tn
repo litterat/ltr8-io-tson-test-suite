@@ -1,8 +1,6 @@
 !!id:"https://tson.io/test-suite/class2/link/valid/a-type-reference-and-a-value-by-name-share-a-body.tn"
 !!import:"https://tson.io/test-suite/schemas/fixtures/meta-service.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
-!!import:"https://tson.io/2027/41/m/uuid.tn"
 !schema {
-  place_order_request => { quantity: int32 }
-  api => !interface { m => { request: place_order_request  response: uuid } }
+  place_order_request => { quantity: meta.count }
+  api => !interface { m => { request: place_order_request  response: text } }
 }

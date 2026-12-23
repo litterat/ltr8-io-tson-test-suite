@@ -1,6 +1,6 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/a-bracketed-completion-of-an-entry-leaving-two-fields-absent.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
 !schema {
   open  => !meta.map ^ { voidable: true }
-  pairs => !open [text int32]
+  pairs => !open [text meta.count]
 }

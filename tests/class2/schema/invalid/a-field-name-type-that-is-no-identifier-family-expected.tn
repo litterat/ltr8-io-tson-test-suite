@@ -2,7 +2,7 @@
 !!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
 {
   spec: "[TSON-SCHEMA] §5.2"
-  description: "A record's name_type names an identifier family, as an enum's does; int32 is not one."
+  description: "A record's name_type names an identifier family, as an enum's does; meta.count is not one."
   error: {
     category: resolver
   }

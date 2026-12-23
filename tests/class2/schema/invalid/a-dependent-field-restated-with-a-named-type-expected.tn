@@ -3,9 +3,9 @@
 {
   spec: "[TSON-SCHEMA] §5.2, [TSON-SCHEMA] §5.8"
   description: """
-    A dependent field may be restated only as itself. `int_cell` pins `kind` to `int32`, which already makes every
-    `int_cell`'s `v` an `int32`, and restating `v` as `int32` besides is refused: the field stays `kind!` on every
-    member of the family, and the pin is what fixes its type.
+    A dependent field may be restated only as itself. `int_cell` pins `kind` to `meta.count`, which already makes every
+    `int_cell`'s `v` a `meta.count`, and restating `v` as `meta.count` besides is refused: the field stays `kind!` on
+    every member of the family, and the pin is what fixes its type.
     """
   error: {
     category: resolver

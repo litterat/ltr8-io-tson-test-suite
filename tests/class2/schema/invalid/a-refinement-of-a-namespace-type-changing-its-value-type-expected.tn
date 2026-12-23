@@ -3,7 +3,7 @@
 {
   spec: "[TSON-SCHEMA] §5.7"
   description: """
-    `value_type` is a type slot of `meta.map`, fixed at construction and restated only: `int32` is not `api`'s
+    `value_type` is a type slot of `meta.map`, fixed at construction and restated only: `meta.count` is not `api`'s
     `text`.
     """
   error: {

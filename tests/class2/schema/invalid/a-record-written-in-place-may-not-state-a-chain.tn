@@ -1,12 +1,11 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/a-record-written-in-place-may-not-state-a-chain.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
-  base  => { y: int32 }
+  base  => { y: meta.count }
   order => !meta.record { fields: {
     at => !meta.record_field { type: { of: !meta.record {
       chain: { supertypes: [base] }
-      fields: { x => !meta.record_field { type: int32 } }
+      fields: { x => !meta.record_field { type: meta.count } }
     } } }
   } }
 }

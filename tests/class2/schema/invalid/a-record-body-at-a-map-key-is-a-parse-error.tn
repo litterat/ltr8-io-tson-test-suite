@@ -1,6 +1,5 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/a-record-body-at-a-map-key-is-a-parse-error.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
-  index => { m: { { x: int32 } => text } }
+  index => { m: { { x: meta.count } => text } }
 }

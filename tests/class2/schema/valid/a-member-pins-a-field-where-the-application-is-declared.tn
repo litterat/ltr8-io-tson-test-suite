@@ -1,8 +1,7 @@
 !!id:"https://tson.io/test-suite/class2/schema/valid/a-member-pins-a-field-where-the-application-is-declared.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
   order    => { id: text }
-  response => <T> { status: int32  body: T }
+  response => <T> { status: meta.count  body: T }
   created  => response<order> & { status?: = 201 }
 }

@@ -4,7 +4,7 @@
   spec: "[TSON-SCHEMA] §5.2"
   description: """
     A sibling must be typed by a reference that names types -- `meta.type_ref`, a `meta.ref<C>`, or a refinement of
-    either -- so that every value it holds names a type to read the dependent field against. An `int32` names none.
+    either -- so that every value it holds names a type to read the dependent field against. A `meta.count` names none.
     """
   error: {
     category: resolver

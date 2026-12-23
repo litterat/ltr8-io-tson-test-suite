@@ -11,7 +11,7 @@
       !schema {
         order => !meta.record { fields: {
           at => !meta.record_field { type: { of: !meta.record {
-            fields: { kind => !meta.record_field { type: text }  x => !meta.record_field { type: int32 } }
+            fields: { kind => !meta.record_field { type: text }  x => !meta.record_field { type: meta.count } }
             extension: ABSTRACT
             discriminators: [kind]
           } }  optional: true }

@@ -3,15 +3,15 @@
 {
   spec: "[TSON-SCHEMA] §5.3, [TSON-SCHEMA] §5.4"
   description: """
-    The choice sugar `( text | int32 )` at a field resolves in place to the choice construction, carrying the
-    disjointness §5.4 derives for it wherever it is written: text is string-class and int32 number-class, so it is
+    The choice sugar `( text | meta.count )` at a field resolves in place to the choice construction, carrying the
+    disjointness §5.4 derives for it wherever it is written: text is string-class and meta.count number-class, so it is
     disjoint.
     """
   valid: {
     resolved: """
       !schema {
         post => !meta.record { fields: {
-          either => !meta.record_field { type: { of: !meta.choice { variants: [text int32]  disjoint: true } } }
+          either => !meta.record_field { type: { of: !meta.choice { variants: [text meta.count]  disjoint: true } } }
         } }
       }
       """

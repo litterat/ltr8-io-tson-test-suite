@@ -1,12 +1,11 @@
 !!id:"https://tson.io/test-suite/class2/schema/valid/a-qualified-application-head-substitutes-into-its-maps-member.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
   geo => !schema {
     box  => <T> { item: T }
     base => { id: text }
   }
   boxed => geo.box<text>
-  held  => { b: geo.box<int32> }
+  held  => { b: geo.box<meta.count> }
   bases => meta.ref<geo.base>
 }

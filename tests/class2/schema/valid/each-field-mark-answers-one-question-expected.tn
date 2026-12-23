@@ -9,9 +9,9 @@
         entry => !meta.record { fields: {
           name     => !meta.record_field { type: text }
           nickname => !meta.record_field { type: text   optional: true }
-          from     => !meta.record_field { type: int32  voidable: true }
+          from     => !meta.record_field { type: meta.count  voidable: true }
           note     => !meta.record_field { type: text   optional: true  voidable: true }
-          timeout  => !meta.record_field { type: int32  optional: true  voidable: true  role: DEFAULT  value: 30 }
+          timeout  => !meta.record_field { type: meta.count  optional: true  voidable: true  role: DEFAULT  value: 30 }
           version  => !meta.record_field { type: text   role: FIXED  value: "2.0" }
           kind     => !meta.record_field { type: text   optional: true  role: FIXED  value: "entry" }
         } }

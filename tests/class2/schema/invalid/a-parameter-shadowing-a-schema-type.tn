@@ -1,7 +1,6 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/a-parameter-shadowing-a-schema-type.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
-  T  => { q: int32 }
+  T  => { q: meta.count }
   ts => <T> { items: [T] }
 }

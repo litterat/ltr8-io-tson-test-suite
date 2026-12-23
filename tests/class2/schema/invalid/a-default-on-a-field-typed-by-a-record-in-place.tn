@@ -1,6 +1,5 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/a-default-on-a-field-typed-by-a-record-in-place.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
-  order => { at?: { x: int32 } ~ origin }
+  order => { at?: { x: meta.count } ~ origin }
 }

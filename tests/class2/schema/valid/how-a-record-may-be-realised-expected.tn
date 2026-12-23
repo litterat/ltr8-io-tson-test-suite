@@ -17,7 +17,7 @@
         } }
 
         shape => !meta.record { fields: {
-          area => !meta.record_field { type: int32 }
+          area => !meta.record_field { type: meta.count }
         }  extension: ABSTRACT }
 
         reading => !meta.record { fields: {

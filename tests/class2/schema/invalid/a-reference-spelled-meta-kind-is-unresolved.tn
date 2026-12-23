@@ -1,6 +1,5 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/a-reference-spelled-meta-kind-is-unresolved.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/uuid.tn"
 !schema {
-  ids => meta.kind<uuid_type>
+  ids => meta.kind<unicode.text_type>
 }

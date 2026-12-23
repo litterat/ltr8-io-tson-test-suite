@@ -5,7 +5,7 @@
   description: """
     The pair is held in place as at a declaration: a `!meta.record` written at a field's type that states
     `discriminators` and no `extension` is OPEN by the field's default, which is not ABSTRACT, so the schema is a
-    resolver error. The sugar `{ kind: text =?  x: int32 }` is the record that loads, lowering to `extension:
+    resolver error. The sugar `{ kind: text =?  x: meta.count }` is the record that loads, lowering to `extension:
     ABSTRACT` beside `discriminators: [kind]`.
     """
   error: {

@@ -1,9 +1,8 @@
 !!id:"https://tson.io/test-suite/class2/schema/valid/an-application-of-an-incomplete-entry-fills-its-absent-type-slots-in-order.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
-!!import:"https://tson.io/2027/41/m/uuid.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
 !schema {
   keyed  => !meta.map ^ { key_type: text }
-  counts => keyed<int32>
+  counts => keyed<meta.count>
   open   => !meta.map ^ { voidable: true }
-  pairs  => open<text uuid>
+  pairs  => open<text boolean>
 }

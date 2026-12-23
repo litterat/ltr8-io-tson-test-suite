@@ -11,7 +11,7 @@
       !schema {
         post => !meta.record { fields: {
           title => !meta.record_field { type: text }
-          ids   => !meta.record_field { type: { of: !meta.array { element_type: uuid } } }
+          ids   => !meta.record_field { type: { of: !meta.array { element_type: text } } }
         } }
       }
       """

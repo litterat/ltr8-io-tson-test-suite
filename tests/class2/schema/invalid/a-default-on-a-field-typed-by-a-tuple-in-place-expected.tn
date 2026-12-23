@@ -3,9 +3,8 @@
 {
   spec: "[TSON-SCHEMA] §5.2"
   description: """
-    A value modifier is admitted on a field typed by an atom, an enum or a reference, and on nothing else: a field
-    typed by a tuple written in place, `pair?: [text, int32] ~ red`, is refused as one typed by a declared container
-    is.
+    A value modifier is admitted on a field typed by an atom, an enum or a reference, and on nothing else: a field typed
+    by a tuple written in place, `pair?: [text, meta.count] ~ red`, is refused as one typed by a declared container is.
     """
   error: {
     category: resolver

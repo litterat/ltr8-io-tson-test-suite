@@ -1,6 +1,5 @@
 !!id:"https://tson.io/test-suite/class2/schema/valid/how-a-record-may-be-realised.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
   pet => abstract {
     pet_type: text =?
@@ -12,7 +11,7 @@
   }
 
   shape => abstract {
-    area: int32
+    area: meta.count
   }
 
   reading => final {

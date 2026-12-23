@@ -15,8 +15,8 @@
         }
 
         order => !meta.record { fields: {
-          at     => !meta.record_field { type: { of: !meta.record { fields: { x => !meta.record_field { type: int32 }  y => !meta.record_field { type: int32 } } } } }
-          closed => !meta.record_field { type: { of: !meta.record { fields: { x => !meta.record_field { type: int32 }  y => !meta.record_field { type: int32 } } } } }
+          at     => !meta.record_field { type: { of: !meta.record { fields: { x => !meta.record_field { type: meta.count }  y => !meta.record_field { type: meta.count } } } } }
+          closed => !meta.record_field { type: { of: !meta.record { fields: { x => !meta.record_field { type: meta.count }  y => !meta.record_field { type: meta.count } } } } }
         } }
       }
       """

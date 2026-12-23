@@ -1,8 +1,7 @@
 !!id:"https://tson.io/test-suite/class2/schema/valid/a-declared-construction-sugar-is-the-construction.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/uuid.tn"
 !schema {
-  uuid_list  => meta.array<uuid>
-  uuid_index => meta.map<text uuid>
-  written    => !meta.array { element_type: uuid }
+  flag_list  => meta.array<boolean>
+  flag_index => meta.map<text boolean>
+  written    => !meta.array { element_type: boolean }
 }

@@ -1,6 +1,5 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/validate-core-containers.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 @doc:"""
   Fields typed by the kernel's container constructors the way an author writes them. `set<text>` constructs
   through the root's `set`, an alias of `meta.set_type` ([TSON-SCHEMA] §5.3): a set with no bound of its
@@ -10,7 +9,7 @@
   """
 !schema {
   one_text  => !meta.tuple [{ element_type: text }]
-  maybe_int => !meta.tuple [{ element_type: int32  voidable: true }]
+  maybe_int => !meta.tuple [{ element_type: meta.count  voidable: true }]
   tagged    => { tags: set<text> }
   pinned    => { only: one_text }
   slot      => { maybe: maybe_int }

@@ -2,7 +2,7 @@
 !!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
 {
   spec: "[TSON-SCHEMA] §5.10"
-  description: "The bound holds wherever the application is written. `held` names `boxed<int32>` itself, so it is the entry that application denotes -- and `int32` does not IS-A `text` there any more than at a field."
+  description: "The bound holds wherever the application is written. `held` names `boxed<meta.count>` itself, so it is the entry that application denotes -- and `meta.count` does not IS-A `text` there any more than at a field."
   error: {
     category: resolver
   }
