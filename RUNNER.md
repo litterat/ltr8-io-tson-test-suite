@@ -141,28 +141,26 @@ skip is how a corpus stops measuring anything.
 ## Every subject is a complete document
 
 A subject carries its own header: an optional `!!id`, then an `!!import` for each schema it needs, each named
-by its full, unpinned identity (`https://tson.io/2027/41/m/numeric.tn`). A runner adds nothing to it and feeds it
-as it is on disk (rule 1). The bundled schemas' identities carry the spec revision, so a revision bump rewrites
-them in every subject, as it rewrites them in the fixtures; nothing else in the corpus moves with the revision.
+by its full, unpinned identity (`https://tson.io/2027/41/m/meta.tn`). A runner adds nothing to it and feeds it
+as it is on disk (rule 1). The kernel's identity carries the spec revision, so a revision bump rewrites it in every
+subject, as it rewrites it in the fixtures; nothing else in the corpus moves with the revision.
 
 A schema document, subject or fixture, names the kernel's names alone and imports meta.tn, the kernel: what a
-data-format library or docs.tn declares, and what its constructors admit, is that library's to test (README). The
-exceptions are the vectors about core.tn and policy.tn themselves, which import the one they are about. core.tn imports
-numeric.tn, binary.tn, net.tn, uuid.tn, http.tn and docs.tn and declares nothing, so those vectors write the names its
-closure reaches.
+library a processor is composed with declares, and what its constructors admit, is that library's to test (README).
 
 **The corpus's own schemas are named by their path under `schemas/`**: `fixtures/link-money.tn` is
 `https://tson.io/test-suite/schemas/fixtures/link-money.tn`, which a runner serves from its checkout. That is a
 *rule*, not a table, so a runner needs no edit when the corpus grows a fixture. Any other identity a Class 2
-subject imports is one of the bundled schemas, which a processor already holds; a Class 1 subject's imports are
+subject imports is the kernel's, which a processor already holds; a Class 1 subject's imports are
 never fetched. The schema an extern names ([TSON-SCHEMA] §5.13) is served by the same rule, being a dependency of
 the subject as an import is. A reference reaching the subject's own `!!id`, from the subject or from a fixture, names
 the subject itself, whose resolution is in progress: it is a reference cycle ([TSON-SCHEMA] §2.2.3), never served.
 
-**A runner's processor holds the kernel, and core.tn and policy.tn with their closures**: core.tn's six imports
-and policy.tn, for the vectors about those two documents; no vector needs temporal.tn. A `class1/` subject's type
-annotations name the kernel's types, and its imports are never fetched; a `class2/` subject importing a bundled schema
-its processor does not hold fails on an import it cannot obtain.
+**A runner's processor holds the kernel alone**, for both classes. No vector names a library's type or imports a
+bundled schema beyond meta.tn, and a processor holding nothing more is what shows it: a vector reaching past the
+kernel fails there, on a name the processor does not hold or an import it cannot obtain, where a processor composed
+with more libraries would pass it and hide the dependency. A `class1/` subject's type annotations name the kernel's
+types, and its imports are never fetched.
 
 A subject is a schema document exactly when its root is tagged `!schema`, after any root annotations; any other
 root is data. So a `class2/schema/` or `class2/link/` subject is tagged, a `class2/validate/` subject names its
@@ -188,9 +186,9 @@ the records involved, and the declaration is the whole of the shape — nothing 
 normative.
 
 A `class2/schema/` vector's expected resolved output is read under the subject's own imports, and under the
-pre-loaded kernel alone when the subject has none. For a subject importing `meta.tn`, a library or `core.tn` that is
-the ordinary reading; a fixture that declares types of its own imports what it builds on and adds them, and a value of
-one of them is typed there and nowhere else.
+pre-loaded kernel alone when the subject has none. For a subject importing `meta.tn` that is the ordinary reading; a
+fixture that declares types of its own imports what it builds on and adds them, and a value of one of them is typed
+there and nowhere else.
 
 An expected resolved form lists complete entries only: an incomplete entry ([TSON-SCHEMA] §5.5), and an alias whose
 chain ends at one, appears in the subject and never in its resolved form. What a declared completion closed is stated

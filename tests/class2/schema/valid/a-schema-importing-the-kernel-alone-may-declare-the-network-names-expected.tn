@@ -4,7 +4,7 @@
   spec: "[TSON-SCHEMA] §2.2.3, [TSON-SCHEMA] §9"
   description: """
     The kernel declares neither a schema map `net` nor a root `iri`, so a schema whose closure holds the kernel
-    alone may declare either name; a schema importing net.tn or core.tn may not.
+    alone may declare either name; a schema importing net.tn may not.
     """
   valid: {
     resolved: """

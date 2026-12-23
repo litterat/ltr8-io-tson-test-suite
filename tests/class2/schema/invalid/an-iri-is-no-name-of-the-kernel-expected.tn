@@ -4,7 +4,7 @@
   spec: "[TSON-SCHEMA] §3.3.1, [TSON-SCHEMA] §9"
   description: """
     The IRI family is net.tn's, not the kernel's: `iri` and `iri_reference` are roots of net.tn, so a schema
-    whose closure holds the kernel alone names nothing by `iri`. It imports net.tn, or core.tn, which imports it.
+    whose closure holds the kernel alone names nothing by `iri`. It imports net.tn to write one.
     """
   error: {
     category: resolver

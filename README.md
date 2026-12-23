@@ -137,13 +137,13 @@ written.
 §2.2.3's import closure binds, what §5.4 derives for a choice, what §8.2's `subtypes` index holds,
 which type names a reference over a constructor admits, derived at link and never written.
 Linking derives a handful of things and merges a namespace, and a vector exercising one of them should
-not have to write out every entry of the libraries it imports to say so.
+not have to write out every entry of the schemas it imports to say so.
 
 **A Class 2 vector needs the kernel alone.** What a data-format library declares, which facet values its
 constructors find coherent, which way a facet may move under refinement and what a facet makes its reader refuse are
 that library's own rules, tested where the library is implemented, as its value forms are (the vocabulary layer). The
 mechanisms those rules ride on, import closures, field groups, member sets, folded names and choice disjointness, are
-stated here over the kernel's own types. The exceptions are the vectors about core.tn and policy.tn themselves.
+stated here over the kernel's own types, and a runner's processor holds the kernel alone (RUNNER.md).
 
 **`validate/` is where §8.1's `validation` category finally has vectors** — it is "reserved for data
 checked against a successfully loaded schema", which is exactly what a subject here is. The expected side
@@ -229,27 +229,15 @@ classified by its own root: tagged `!schema`, it is a schema document; otherwise
 spliced in by a runner and nothing in a sidecar names a schema for the subject, so what a processor reads is
 exactly what is on disk — the same reason the subject is a standalone file at all.
 
-The cost is that the bundled schemas' identities carry the spec revision, so a revision bump rewrites them in every
-subject that imports one, as it rewrites them in the fixtures. meta.tn is the kernel; numeric.tn, binary.tn,
-temporal.tn, net.tn, uuid.tn and http.tn are the data-format libraries and docs.tn the documentation annotations,
-each importing the kernel alone; and core.tn imports all of them but temporal.tn and declares nothing. A schema
-document names the kernel's names alone and imports meta.tn, so what a vector depends on is in its own header; only
-the vectors about core.tn and policy.tn import a bundled schema beyond it (RUNNER.md states the rule). Each bundled
-schema keeps its root to the vocabulary an author writes and its machinery under a nested map of its own name, `meta`
-(open), `numeric`, `binary`, `temporal`, `net` or `http`, but uuid.tn, which declares no map, its constructor being
-at its root beside `uuid`, and docs.tn, which has no machinery:
+The cost is that the kernel's identity carries the spec revision, so a revision bump rewrites it in every subject
+that imports it, as it rewrites it in the fixtures. meta.tn, the kernel, is the one bundled schema the corpus names: a
+schema document names the kernel's names alone and imports meta.tn, so what a vector depends on is in its own header
+(RUNNER.md states the rule). The kernel keeps its root to the vocabulary an author writes and its machinery under the
+nested maps `meta` (open), `atom` and `unicode`:
 
-| Bundled schema | Current identity                        |
-|----------------|-----------------------------------------|
-| `meta.tn`      | `https://tson.io/2027/41/m/meta.tn`     |
-| `numeric.tn`   | `https://tson.io/2027/41/m/numeric.tn`  |
-| `binary.tn`    | `https://tson.io/2027/41/m/binary.tn`   |
-| `temporal.tn`  | `https://tson.io/2027/41/m/temporal.tn` |
-| `net.tn`       | `https://tson.io/2027/41/m/net.tn`      |
-| `uuid.tn`      | `https://tson.io/2027/41/m/uuid.tn`     |
-| `http.tn`      | `https://tson.io/2027/41/m/http.tn`     |
-| `docs.tn`      | `https://tson.io/2027/41/m/docs.tn`     |
-| `core.tn`      | `https://tson.io/2027/41/m/core.tn`     |
+| Bundled schema | Current identity                    |
+|----------------|-------------------------------------|
+| `meta.tn`      | `https://tson.io/2027/41/m/meta.tn` |
 
 The corpus's own schemas are named by their path under `schemas/` — so `fixtures/link-money.tn` is
 `https://tson.io/test-suite/schemas/fixtures/link-money.tn` — which is what lets the corpus grow a fixture
