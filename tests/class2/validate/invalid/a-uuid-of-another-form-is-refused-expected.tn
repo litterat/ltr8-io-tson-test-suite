@@ -1,9 +1,0 @@
-!!id:"https://tson.io/test-suite/class2/validate/invalid/a-uuid-of-another-form-is-refused-expected.tn"
-!!import:"https://tson.io/test-suite/schemas/validate-sidecar.tn"
-{
-  spec: "[TSON-DATA] §5.5, [TSON-SCHEMA] §9"
-  description: "RFC 9562's one text form groups the hex digits 8-4-4-4-12, so 32 digits with no hyphen are outside `uuid`'s grammar."
-  error: {
-    category: resolver
-  }
-}

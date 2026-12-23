@@ -1,3 +1,0 @@
-!!id:"https://tson.io/test-suite/class2/validate/valid/bytes-read-against-binary-alone.tn"
-!!import:"https://tson.io/test-suite/schemas/fixtures/validate-binary-alone.tn"
-!stamp { sum: "AQIDBA==" id: "0a0b" }

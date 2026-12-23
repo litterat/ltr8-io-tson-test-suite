@@ -1,5 +1,0 @@
-!!id:"https://tson.io/test-suite/class2/schema/invalid/a-schema-importing-numeric-may-not-declare-integer.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
-!schema {
-  integer => !numeric.integer_type { min: 0 }
-}

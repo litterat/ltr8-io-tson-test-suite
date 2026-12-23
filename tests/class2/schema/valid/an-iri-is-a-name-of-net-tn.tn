@@ -1,5 +1,0 @@
-!!id:"https://tson.io/test-suite/class2/schema/valid/an-iri-is-a-name-of-net-tn.tn"
-!!import:"https://tson.io/2027/41/m/net.tn"
-!schema {
-  page => { href: iri  rel?: iri_reference }
-}

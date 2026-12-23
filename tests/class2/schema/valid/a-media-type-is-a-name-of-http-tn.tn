@@ -1,6 +1,0 @@
-!!id:"https://tson.io/test-suite/class2/schema/valid/a-media-type-is-a-name-of-http-tn.tn"
-!!import:"https://tson.io/2027/41/m/http.tn"
-!schema {
-  message => { content_type: media_type }
-  json_type => !http.media_type_type { suffixes: [json] }
-}

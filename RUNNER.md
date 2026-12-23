@@ -145,12 +145,11 @@ by its full, unpinned identity (`https://tson.io/2027/41/m/numeric.tn`). A runne
 as it is on disk (rule 1). The bundled schemas' identities carry the spec revision, so a revision bump rewrites
 them in every subject, as it rewrites them in the fixtures; nothing else in the corpus moves with the revision.
 
-A schema document, subject or fixture, imports each bundled library whose names it writes, one `!!import` apiece, in
-the order numeric.tn, binary.tn, temporal.tn, net.tn, uuid.tn, http.tn, docs.tn; one naming only the kernel's names
-imports meta.tn alone. A name a document writes never reaches it only through another document's imports. A data
-document importing a single schema imports the library its data names, or a fixture importing it. core.tn, which imports
-numeric.tn, binary.tn, net.tn, uuid.tn, http.tn and docs.tn and declares nothing, is imported only by the vectors
-about core.tn itself.
+A schema document, subject or fixture, names the kernel's names alone and imports meta.tn, the kernel: what a
+data-format library or docs.tn declares, and what its constructors admit, is that library's to test (README). The
+exceptions are the vectors about core.tn and policy.tn themselves, which import the one they are about. core.tn imports
+numeric.tn, binary.tn, net.tn, uuid.tn, http.tn and docs.tn and declares nothing, so those vectors write the names its
+closure reaches.
 
 **The corpus's own schemas are named by their path under `schemas/`**: `fixtures/link-money.tn` is
 `https://tson.io/test-suite/schemas/fixtures/link-money.tn`, which a runner serves from its checkout. That is a
@@ -160,12 +159,10 @@ never fetched. The schema an extern names ([TSON-SCHEMA] §5.13) is served by th
 the subject as an import is. A reference reaching the subject's own `!!id`, from the subject or from a fixture, names
 the subject itself, whose resolution is in progress: it is a reference cycle ([TSON-SCHEMA] §2.2.3), never served.
 
-**A runner's processor holds every bundled schema, the six data-format libraries included**: numeric.tn,
-binary.tn, temporal.tn, net.tn, uuid.tn and http.tn, beside the kernel, docs.tn, core.tn and policy.tn. A `class1/`
-subject reads its type annotations (`!int32`, `!bytes`, `!date`, `!uuid`) by the built-in names of the libraries its
-processor holds, and its imports are never fetched, so a processor composed with fewer reads those vectors as naming
-unknown types; a `class2/` subject importing a bundled schema its processor does not hold, policy.tn included, fails
-on an import it cannot obtain.
+**A runner's processor holds the kernel, and core.tn and policy.tn with their closures**: core.tn's six imports
+and policy.tn, for the vectors about those two documents; no vector needs temporal.tn. A `class1/` subject's type
+annotations name the kernel's types, and its imports are never fetched; a `class2/` subject importing a bundled schema
+its processor does not hold fails on an import it cannot obtain.
 
 A subject is a schema document exactly when its root is tagged `!schema`, after any root annotations; any other
 root is data. So a `class2/schema/` or `class2/link/` subject is tagged, a `class2/validate/` subject names its

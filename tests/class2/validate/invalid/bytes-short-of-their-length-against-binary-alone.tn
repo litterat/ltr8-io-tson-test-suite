@@ -1,3 +1,0 @@
-!!id:"https://tson.io/test-suite/class2/validate/invalid/bytes-short-of-their-length-against-binary-alone.tn"
-!!import:"https://tson.io/test-suite/schemas/fixtures/validate-binary-alone.tn"
-!stamp { sum: "AQID" }

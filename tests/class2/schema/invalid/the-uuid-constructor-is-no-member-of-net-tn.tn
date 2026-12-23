@@ -1,5 +1,0 @@
-!!id:"https://tson.io/test-suite/class2/schema/invalid/the-uuid-constructor-is-no-member-of-net-tn.tn"
-!!import:"https://tson.io/2027/41/m/net.tn"
-!schema {
-  v4 => !net.uuid_type { version: 4 }
-}
