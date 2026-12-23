@@ -4,8 +4,8 @@
   spec: "[TSON-SCHEMA] §3.3.2, [TSON-SCHEMA] §9"
   description: """
     `bytes` is binary.tn's, and the kernel declares no octet sequence. A schema importing meta.tn alone and
-    declaring no `bytes` names nothing by it: the field's type is an unresolved reference. It imports binary.tn or
-    core.tn to write one.
+    declaring no `bytes` names nothing by it: the field's type is an unresolved reference. It imports binary.tn to
+    write one.
     """
   error: {
     category: resolver

@@ -4,7 +4,7 @@
   spec: "[TSON-SCHEMA] §3.3.3, [TSON-SCHEMA] §6, [TSON-SCHEMA] §9"
   description: """
     `title` is docs.tn's root, not the kernel's, so in a schema whose closure holds the kernel alone
-    `@title` names no type. It imports docs.tn, or core.tn, which imports it.
+    `@title` names no type. It imports docs.tn to write it.
     """
   error: {
     category: resolver

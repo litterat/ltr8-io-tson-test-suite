@@ -5,7 +5,7 @@
   description: """
     `integer` is numeric.tn's, and the kernel declares no number but `meta.count`. A schema importing meta.tn alone
     and declaring no `integer` names nothing by it: the field's type is an unresolved reference. It imports
-    numeric.tn or core.tn to write one.
+    numeric.tn to write one.
     """
   error: {
     category: resolver
