@@ -1,5 +1,0 @@
-!!id:"https://tson.io/test-suite/class2/schema/invalid/a-schema-importing-binary-may-not-declare-bytes.tn"
-!!import:"https://tson.io/2027/41/m/binary.tn"
-!schema {
-  bytes => !text ^ { max_length: 64 }
-}

@@ -1,7 +1,0 @@
-!!id:"https://tson.io/test-suite/class2/schema/valid/a-schema-importing-net-alone-may-declare-uuid-and-media-type.tn"
-!!import:"https://tson.io/2027/41/m/net.tn"
-!schema {
-  uuid       => { hex: text }
-  media_type => { type: text  subtype: text }
-  http       => { host: host }
-}

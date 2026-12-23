@@ -139,6 +139,12 @@ which type names a reference over a constructor admits, derived at link and neve
 Linking derives a handful of things and merges a namespace, and a vector exercising one of them should
 not have to write out every entry of the libraries it imports to say so.
 
+**A Class 2 vector needs the kernel alone.** What a data-format library declares, which facet values its
+constructors find coherent, which way a facet may move under refinement and what a facet makes its reader refuse are
+that library's own rules, tested where the library is implemented, as its value forms are (the vocabulary layer). The
+mechanisms those rules ride on, import closures, field groups, member sets, folded names and choice disjointness, are
+stated here over the kernel's own types. The exceptions are the vectors about core.tn and policy.tn themselves.
+
 **`validate/` is where §8.1's `validation` category finally has vectors** — it is "reserved for data
 checked against a successfully loaded schema", which is exactly what a subject here is. The expected side
 of a failure is the neutral half of a diagnostic and only that: the category, and the RFC 6901 pointer
@@ -223,15 +229,15 @@ classified by its own root: tagged `!schema`, it is a schema document; otherwise
 spliced in by a runner and nothing in a sidecar names a schema for the subject, so what a processor reads is
 exactly what is on disk — the same reason the subject is a standalone file at all.
 
-The cost is that the bundled schemas' identities carry the spec revision, so a revision bump rewrites them
-in every subject that imports one, as it rewrites them in the fixtures. meta.tn is the kernel; numeric.tn,
-binary.tn, temporal.tn, net.tn, uuid.tn and http.tn are the data-format libraries and docs.tn the documentation
-annotations, each importing the kernel alone; and core.tn imports all of them but temporal.tn and declares nothing. A
-schema document imports each library whose names it writes, on a line of its own, and one naming only the kernel's
-imports meta.tn alone, so what a vector depends on is in its own header; only the vectors about core.tn import it
-(RUNNER.md states the rule). Each bundled schema keeps its root to the vocabulary an author writes and
-its machinery under a nested map of its own name, `meta` (open), `numeric`, `binary`, `temporal`, `net` or `http`, but
-uuid.tn, which declares no map, its constructor being at its root beside `uuid`, and docs.tn, which has no machinery:
+The cost is that the bundled schemas' identities carry the spec revision, so a revision bump rewrites them in every
+subject that imports one, as it rewrites them in the fixtures. meta.tn is the kernel; numeric.tn, binary.tn,
+temporal.tn, net.tn, uuid.tn and http.tn are the data-format libraries and docs.tn the documentation annotations,
+each importing the kernel alone; and core.tn imports all of them but temporal.tn and declares nothing. A schema
+document names the kernel's names alone and imports meta.tn, so what a vector depends on is in its own header; only
+the vectors about core.tn and policy.tn import a bundled schema beyond it (RUNNER.md states the rule). Each bundled
+schema keeps its root to the vocabulary an author writes and its machinery under a nested map of its own name, `meta`
+(open), `numeric`, `binary`, `temporal`, `net` or `http`, but uuid.tn, which declares no map, its constructor being
+at its root beside `uuid`, and docs.tn, which has no machinery:
 
 | Bundled schema | Current identity                        |
 |----------------|-----------------------------------------|

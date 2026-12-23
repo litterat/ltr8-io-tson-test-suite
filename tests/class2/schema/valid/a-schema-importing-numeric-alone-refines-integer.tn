@@ -1,7 +1,0 @@
-!!id:"https://tson.io/test-suite/class2/schema/valid/a-schema-importing-numeric-alone-refines-integer.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
-!schema {
-  age     => !integer ^ { min: 0  max: 150 }
-  serial  => !int64 ^ { min: 1 }
-  percent => !numeric.integer_type { min: 0  max: 100 }
-}

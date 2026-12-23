@@ -1,3 +1,0 @@
-!!id:"https://tson.io/test-suite/class2/validate/valid/a-json-suffix-admits-its-base-type.tn"
-!!import:"https://tson.io/test-suite/schemas/fixtures/validate-http-media.tn"
-!document { type: "application/json" }

@@ -1,9 +1,0 @@
-!!id:"https://tson.io/test-suite/class2/validate/invalid/a-uuid-of-another-version-is-refused-expected.tn"
-!!import:"https://tson.io/test-suite/schemas/validate-sidecar.tn"
-{
-  spec: "[TSON-SCHEMA] §5.5, [TSON-SCHEMA] §9"
-  description: "`token` is a `v4`, `uuid` refined to version 4, and a version 7 UUID is a UUID of another version."
-  error: {
-    category: validation
-  }
-}

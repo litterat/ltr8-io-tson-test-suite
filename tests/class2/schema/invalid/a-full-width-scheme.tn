@@ -1,6 +1,0 @@
-!!id:"https://tson.io/test-suite/class2/schema/invalid/a-full-width-scheme.tn"
-!!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/net.tn"
-!schema {
-  web => !uri ^ { schemes: ["\u{FF28}\u{FF34}\u{FF34}\u{FF30}"] }
-}

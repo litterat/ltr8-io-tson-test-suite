@@ -1,6 +1,0 @@
-!!id:"https://tson.io/test-suite/class2/schema/invalid/a-media-type-refinement-that-grants-parameters.tn"
-!!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/http.tn"
-!schema {
-  with_parameters => !media_type ^ { allow_parameters: true }
-}

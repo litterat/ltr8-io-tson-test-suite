@@ -1,5 +1,0 @@
-!!id:"https://tson.io/test-suite/class2/schema/invalid/a-media-type-is-no-name-of-net-tn.tn"
-!!import:"https://tson.io/2027/41/m/net.tn"
-!schema {
-  message => { content_type: media_type }
-}

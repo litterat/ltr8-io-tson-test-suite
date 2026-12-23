@@ -1,6 +1,0 @@
-!!id:"https://tson.io/test-suite/class2/schema/invalid/an-email-is-never-normalized.tn"
-!!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/net.tn"
-!schema {
-  folded => !net.email_type { normalization: NFKC_CASEFOLD }
-}

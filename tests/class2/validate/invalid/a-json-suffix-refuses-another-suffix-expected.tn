@@ -1,9 +1,0 @@
-!!id:"https://tson.io/test-suite/class2/validate/invalid/a-json-suffix-refuses-another-suffix-expected.tn"
-!!import:"https://tson.io/test-suite/schemas/validate-sidecar.tn"
-{
-  spec: "[TSON-SCHEMA] §9"
-  description: "suffixes [json] refuses a subtype that is neither json nor ends +json."
-  error: {
-    category: validation
-  }
-}

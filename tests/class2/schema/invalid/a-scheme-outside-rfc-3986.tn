@@ -1,6 +1,0 @@
-!!id:"https://tson.io/test-suite/class2/schema/invalid/a-scheme-outside-rfc-3986.tn"
-!!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/net.tn"
-!schema {
-  web => !uri ^ { schemes: ["ht tp"] }
-}

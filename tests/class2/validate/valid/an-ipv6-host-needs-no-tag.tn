@@ -1,3 +1,0 @@
-!!id:"https://tson.io/test-suite/class2/validate/valid/an-ipv6-host-needs-no-tag.tn"
-!!import:"https://tson.io/test-suite/schemas/fixtures/validate-net-host.tn"
-!server { host: "::1" }
