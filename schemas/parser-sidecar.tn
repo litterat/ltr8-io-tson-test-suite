@@ -1,6 +1,5 @@
 !!id:"https://tson.io/test-suite/schemas/parser-sidecar.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
 !!import:"https://tson.io/test-suite/schemas/sidecar-common.tn"
 @doc:"""
   Formal shape of a parser-layer sidecar (tests/class1/parser/**/*-expected.tn) -- see README.md's
@@ -76,7 +75,7 @@
 
   @doc:"""
     One annotation (§3.1) -- a name and an optional value, itself a full data-value. Named
-    sidecar_annotation rather than annotation because the closure of core.tn, which this imports, already binds
+    sidecar_annotation rather than annotation because the closure of meta.tn, which this imports, already binds
     that name (the kernel's `meta.annotation`), and an import may not shadow one.
     """
   sidecar_annotation => {

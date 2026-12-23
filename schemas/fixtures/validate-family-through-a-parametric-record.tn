@@ -1,6 +1,5 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/validate-family-through-a-parametric-record.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
 @doc:"""
   A family whose members compose an application and pin the selector there ([TSON-SCHEMA] §5.2, §5.8, §5.10). No
   position names a parametric record, so a family is declared with records, and an application's IS-A edges are

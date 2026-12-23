@@ -1,6 +1,6 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/a-field-name-outside-the-name-type-in-a-record-in-place.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
+!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
   order => { lines: [{ "unit price": int32 }] }
 }

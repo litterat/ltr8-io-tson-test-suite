@@ -1,5 +1,5 @@
 !!id:"https://tson.io/test-suite/class2/link/valid/an-annotation-named-through-an-extern-is-read-against-its-target.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
 !!import:"https://tson.io/test-suite/schemas/fixtures/extern-holder.tn"
 !schema {
   @label_x:"hello" y => { a: text }

@@ -1,6 +1,5 @@
 !!id:"https://tson.io/test-suite/class2/link/invalid/an-application-in-place-restated-as-its-declaration-is-refused.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
 !schema {
   order      => { id: text }
   page       => <T> { items: [T] }

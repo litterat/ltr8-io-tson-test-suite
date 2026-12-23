@@ -1,6 +1,6 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/an-enum-over-a-family-that-is-no-identifier-family.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
+!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
   ports => !meta.enum_type { name_type: integer  members: ["80" "443"] }
 }

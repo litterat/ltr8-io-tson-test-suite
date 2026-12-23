@@ -3,7 +3,7 @@
 {
   spec: "[TSON-SCHEMA] §2.2.3, [TSON-SCHEMA] §4.2"
   description: """
-    `meta.ref` is the kernel's one reference constructor, in the closure of every schema reaching core.tn, so
+    `meta.ref` is the kernel's one reference constructor, in the closure of every schema reaching meta.tn, so
     `meta.ref<order>` in an ordinary schema is a reference to values of `order`, declared as anywhere else.
     """
   valid: {

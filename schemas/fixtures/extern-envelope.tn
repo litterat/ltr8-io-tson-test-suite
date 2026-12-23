@@ -1,5 +1,5 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/extern-envelope.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
 @doc:"""
   A fixture schema declaring two externs ([TSON-SCHEMA] §5.13), `order_v1` and `order_v2`, each naming the
   `order` of one of two schemas, and a record using them. A schema importing it has the extern names and none

@@ -1,5 +1,5 @@
 !!id:"https://tson.io/test-suite/class2/link/invalid/an-incomplete-entry-holding-a-name-that-reaches-nothing.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
 !schema {
   keyed => !meta.map ^ { key_type: no_such_type }
 }

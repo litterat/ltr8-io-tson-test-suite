@@ -1,6 +1,6 @@
 !!id:"https://tson.io/test-suite/class2/schema/valid/a-record-body-at-an-array-element-is-a-record-in-place.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
+!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
   order => { lines: [{ sku: text  qty: int32 }] }
 }

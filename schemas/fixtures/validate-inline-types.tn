@@ -1,6 +1,6 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/validate-inline-types.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
+!!import:"https://tson.io/2027/41/m/numeric.tn"
 @doc:"""
   Types written in place at a field ([TSON-SCHEMA] §4.2, §5.3): an array, a map nesting an array, a tuple, and a
   choice disjoint by form, a record variant being brace-class, a list bracket-class and an integer number-class

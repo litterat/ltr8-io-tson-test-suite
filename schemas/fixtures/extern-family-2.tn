@@ -1,5 +1,5 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/extern-family-2.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
 @doc:"""
   The second of two fixture schemas that both declare the families `order`, `parcel` and `ticket` ([TSON-SCHEMA]
   §5.13), with the same names and bases as extern-family-1.tn and subtypes of other fields: `rush` carries `lane`

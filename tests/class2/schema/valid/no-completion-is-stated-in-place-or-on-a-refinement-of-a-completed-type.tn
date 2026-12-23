@@ -1,5 +1,5 @@
 !!id:"https://tson.io/test-suite/class2/schema/valid/no-completion-is-stated-in-place-or-on-a-refinement-of-a-completed-type.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
 !schema {
   nonempty => !meta.array ^ { min_items: 1 }
   holder   => { a: nonempty<text> }

@@ -1,6 +1,5 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/a-mark-before-a-parametric-records-explicit-form.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
 !schema {
   box => abstract <T> !meta.record {
     fields: { v => !meta.record_field { type: T } }

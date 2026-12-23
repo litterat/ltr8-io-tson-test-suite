@@ -1,6 +1,6 @@
 !!id:"https://tson.io/test-suite/class2/link/valid/a-kind-names-a-record-type-its-meta-layer-declares.tn"
 !!import:"https://tson.io/test-suite/schemas/fixtures/meta-picks.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
 !schema {
   os    => !orders { o1 => { id: "abc" } }
   shape => { a: text }

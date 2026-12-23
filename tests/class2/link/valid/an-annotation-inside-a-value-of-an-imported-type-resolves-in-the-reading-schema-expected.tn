@@ -5,8 +5,8 @@
   description: """
     An annotation in a value is resolved in the namespace of the schema that writes it, whatever schema declared the
     value's type. `bookmark` is declared by a fixture importing meta.tn alone, whose closure holds no `title`; this
-    schema imports core.tn, whose closure holds docs.tn, which declares it, so `@title` on the bookmark's `url` names
-    a type and its value is read against it.
+    schema imports docs.tn, which declares it, so `@title` on the bookmark's `url` names a type and its value is
+    read against it.
     """
   valid: {
     binds: [home title]

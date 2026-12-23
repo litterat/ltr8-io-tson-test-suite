@@ -1,6 +1,5 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/validate-fraction-digits.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
 !!import:"https://tson.io/2027/41/m/temporal.tn"
 @doc:"""
   `fraction_digits` on the three temporal families that carry it ([TSON-SCHEMA] §5.5). temporal.tn's own

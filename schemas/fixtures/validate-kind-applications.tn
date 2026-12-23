@@ -1,6 +1,7 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/validate-kind-applications.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
+!!import:"https://tson.io/2027/41/m/numeric.tn"
+!!import:"https://tson.io/2027/41/m/uuid.tn"
 @doc:"""
   A kind-typed field naming a declared application. `names` is the entry `set<text>` denotes, a declaration whose
   body is the application; `paired` is `pair<boxed int32>`, an application whose argument names the declaration

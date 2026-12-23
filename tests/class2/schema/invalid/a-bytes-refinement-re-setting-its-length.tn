@@ -1,6 +1,6 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/a-bytes-refinement-re-setting-its-length.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
+!!import:"https://tson.io/2027/41/m/binary.tn"
 !schema {
   digest      => !bytes ^ { length: 32 }
   half_digest => !digest ^ { length: 16 }

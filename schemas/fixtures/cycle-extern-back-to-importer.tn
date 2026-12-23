@@ -1,5 +1,5 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/cycle-extern-back-to-importer.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
 @doc:"""
   On a reference cycle by design ([TSON-SCHEMA] §5.13): imported by
   class2/link/invalid/an-import-one-way-and-an-extern-the-other, it names that subject back by an extern, so it
