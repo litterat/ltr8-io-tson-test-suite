@@ -1,0 +1,13 @@
+!!id:"https://tson.io/test-suite/class2/schema/invalid/read-only-is-no-name-of-core-tn-expected.tn"
+!!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
+{
+  spec: "[TSON-SCHEMA] §3.3.3, [TSON-SCHEMA] §6, [TSON-SCHEMA] §9"
+  description: """
+    No bundled document declares `read_only` or `write_only`: core.tn declares nothing, and docs.tn holds
+    the documentation annotations alone. So in a schema importing core.tn `@read_only` names no type; a
+    schema wanting the mark declares it.
+    """
+  error: {
+    category: resolver
+  }
+}
