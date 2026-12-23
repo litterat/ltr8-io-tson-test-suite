@@ -1,8 +1,7 @@
 !!id:"https://tson.io/test-suite/class2/schema/valid/a-family-may-discriminate-on-a-dependent-fields-sibling.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
   cell      => abstract { kind: meta.type_ref =?  v?: kind! }
-  int_cell  => cell & { kind?: = int32 }
+  int_cell  => cell & { kind?: = meta.count }
   text_cell => cell & { kind?: = text }
 }

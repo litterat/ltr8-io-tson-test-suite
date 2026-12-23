@@ -19,7 +19,7 @@
         endpoint => !meta.record {
           fields: {
             host   => !meta.record_field { type: text   optional: true }
-            port   => !meta.record_field { type: int32  optional: true }
+            port   => !meta.record_field { type: meta.count  optional: true }
             socket => !meta.record_field { type: text   optional: true }
           }
           groups: [

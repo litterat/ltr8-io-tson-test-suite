@@ -1,6 +1,5 @@
 !!id:"https://tson.io/test-suite/class2/link/valid/a-parametric-subtype-closes-to-an-is-a-edge.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
   result => <T> {
     payload: T
@@ -18,6 +17,6 @@
   ok_of_text     => ok<text>
   err_of_text    => err<text>
 
-  result_of_int  => result<int32>
-  ok_of_int      => ok<int32>
+  result_of_int  => result<meta.count>
+  ok_of_int      => ok<meta.count>
 }

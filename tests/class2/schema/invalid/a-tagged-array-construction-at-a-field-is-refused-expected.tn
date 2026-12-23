@@ -4,9 +4,9 @@
   spec: "[TSON-SCHEMA] §5.2, [TSON-SCHEMA] §5.3"
   description: """
     An author's `!` construction is not admitted at a field position, whatever its constructor: only a sugar form or
-    an application of a constructor writes a type in place. `!meta.array { element_type: uuid }` at `ids` is
-    refused, though `[uuid]` and `meta.array<uuid>` there resolve to that construction; declared, `ids_list =>
-    !meta.array { element_type: uuid }`, it is an entry like any other.
+    an application of a constructor writes a type in place. `!meta.array { element_type: text }` at `ids` is
+    refused, though `[text]` and `meta.array<text>` there resolve to that construction; declared, `ids_list =>
+    !meta.array { element_type: text }`, it is an entry like any other.
     """
   error: {
     category: resolver

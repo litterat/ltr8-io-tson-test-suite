@@ -3,19 +3,20 @@
 {
   spec: "[TSON-SCHEMA] §4.2, [TSON-SCHEMA] §5.3, [TSON-SCHEMA] §8.1"
   description: """
-    `meta.ref` is the kernel's one reference constructor, so `meta.ref<uuid_type>` is construction sugar for `!meta.ref { of: uuid_type }`, and a declaration whose
-    body is the application is that construction under its author's name. A construction substitutes nothing, so it
-    carries no `@meta.application`: its value states its constructor and its arguments. The resolved form of either
-    spelling is its facets alone: what each admits is judged when the schema links.
+    `meta.ref` is the kernel's one reference constructor, so `meta.ref<unicode.text_type>` is construction sugar for
+    `!meta.ref { of: unicode.text_type }`, and a declaration whose body is the application is that construction under
+    its author's name. A construction substitutes nothing, so it carries no `@meta.application`: its value states its
+    constructor and its arguments. The resolved form of either spelling is its facets alone: what each admits is judged
+    when the schema links.
     """
   valid: {
     resolved: """
       !schema {
-        stock_id => !uuid_type {}
+        stock_id => !unicode.text_type {}
 
         words => !unicode.identifier_type { continue_add: "-"  medial: " " }
 
-        ids => !meta.ref { of: uuid_type }
+        ids => !meta.ref { of: unicode.text_type }
 
         names => !meta.ref { of: unicode.identifier_type }
       }

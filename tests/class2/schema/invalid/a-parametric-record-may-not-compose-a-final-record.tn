@@ -1,8 +1,7 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/a-parametric-record-may-not-compose-a-final-record.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
-  c => final { x: int32 }
+  c => final { x: meta.count }
 
   t => <T> c & { v: T }
 }

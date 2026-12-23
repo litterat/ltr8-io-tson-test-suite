@@ -9,7 +9,7 @@
   valid: {
     resolved: """
       !schema {
-        index => !meta.map { key_type: text  value_type: { of: !meta.record { fields: { n => !meta.record_field { type: int32 } } } } }
+        index => !meta.map { key_type: text  value_type: { of: !meta.record { fields: { n => !meta.record_field { type: meta.count } } } } }
       }
       """
   }

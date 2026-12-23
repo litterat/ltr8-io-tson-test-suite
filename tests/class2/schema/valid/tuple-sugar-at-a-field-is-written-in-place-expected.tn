@@ -3,7 +3,7 @@
 {
   spec: "[TSON-SCHEMA] §5.3"
   description: """
-    The tuple sugar `[text, int32]` at a field resolves in place to the tuple construction it denotes, one
+    The tuple sugar `[text, meta.count]` at a field resolves in place to the tuple construction it denotes, one
     `meta.tuple_element` per position, held in the wrapper; no entry is added.
     """
   valid: {
@@ -12,7 +12,7 @@
         post => !meta.record { fields: {
           pair => !meta.record_field { type: { of: !meta.tuple { elements: [
             { element_type: text }
-            { element_type: int32 }
+            { element_type: meta.count }
           ] } } }
         } }
       }

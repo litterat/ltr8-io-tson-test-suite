@@ -1,6 +1,5 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/a-record-body-as-a-parameters-bound-is-refused.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
-  labelled => <T: { x: int32 }> { v: T }
+  labelled => <T: { x: meta.count }> { v: T }
 }

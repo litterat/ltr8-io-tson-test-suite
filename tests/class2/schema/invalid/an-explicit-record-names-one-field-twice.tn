@@ -1,6 +1,5 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/an-explicit-record-names-one-field-twice.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
-  point => !meta.record { fields: { x => { type: int32 }  x => { type: text } } }
+  point => !meta.record { fields: { x => { type: meta.count }  x => { type: text } } }
 }

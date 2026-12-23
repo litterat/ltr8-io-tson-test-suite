@@ -1,8 +1,7 @@
 !!id:"https://tson.io/test-suite/class2/link/valid/an-annotation-in-a-construction-payload-names-the-schemas-own-type.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
-  before => !meta.record { fields: { a => @note:"hi" { type: int32 } } }
+  before => !meta.record { fields: { a => @note:"hi" { type: meta.count } } }
   note   => text
-  after  => !meta.record { fields: { a => @note:"hi" { type: int32 } } }
+  after  => !meta.record { fields: { a => @note:"hi" { type: meta.count } } }
 }

@@ -1,10 +1,9 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/a-required-field-typed-by-an-abstract-record-in-place-is-unsatisfiable.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
   order => !meta.record { fields: {
     at => !meta.record_field { type: { of: !meta.record {
-      fields: { x => !meta.record_field { type: int32 } }
+      fields: { x => !meta.record_field { type: meta.count } }
       extension: ABSTRACT
     } } }
   } }

@@ -4,8 +4,8 @@
   spec: "[TSON-SCHEMA] §5.4, [TSON-SCHEMA] §5.10, [TSON-SCHEMA] §8.2"
   description: """
     A choice's variant is a type slot, so an application of a parametric record there closes in place: `( box<text> |
-    int32 )` holds the record `box<text>` closes to as its first variant, with no name and no entry. A record is
-    brace-class and `int32` number-class, so the choice is disjoint and its record variant is read untagged.
+    meta.count )` holds the record `box<text>` closes to as its first variant, with no name and no entry. A record is
+    brace-class and `meta.count` number-class, so the choice is disjoint and its record variant is read untagged.
     """
   valid: {
     resolved: """
@@ -15,7 +15,7 @@
           fields: { v => !meta.record_field { type: T } }
         }
 
-        either => !meta.choice { variants: [ { of: !meta.record { fields: { v => !meta.record_field { type: text } } } } int32 ]  disjoint: true }
+        either => !meta.choice { variants: [ { of: !meta.record { fields: { v => !meta.record_field { type: text } } } } meta.count ]  disjoint: true }
       }
       """
   }

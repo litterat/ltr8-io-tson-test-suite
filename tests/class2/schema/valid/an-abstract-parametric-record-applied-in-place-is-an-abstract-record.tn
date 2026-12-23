@@ -1,8 +1,7 @@
 !!id:"https://tson.io/test-suite/class2/schema/valid/an-abstract-parametric-record-applied-in-place-is-an-abstract-record.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
-  circle => { r: int32 }
+  circle => { r: meta.count }
   shape  => <T> { kind: text =?  data: T }
   plot   => { s?: shape<circle> }
 }

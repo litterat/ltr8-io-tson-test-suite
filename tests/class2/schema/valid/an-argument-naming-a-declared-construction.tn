@@ -1,9 +1,8 @@
 !!id:"https://tson.io/test-suite/class2/schema/valid/an-argument-naming-a-declared-construction.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
   order       => { id: text }
   orders      => [order]
-  page        => <T> { items: T  total: int32 }
+  page        => <T> { items: T  total: meta.count }
   orders_page => page<orders>
 }

@@ -4,7 +4,7 @@
   spec: "[TSON-SCHEMA] §4.2, [TSON-SCHEMA] §5.3"
   description: """
     A sugar form nested in another resolves in place at the slot that holds it, all the way down: `{text =>
-    [int32]}` is a map construction whose `value_type` holds the array construction, and `[[text]]` an array whose
+    [meta.count]}` is a map construction whose `value_type` holds the array construction, and `[[text]]` an array whose
     `element_type` holds another. Each inner slot is a type slot too, so each holds the wrapper; a map's `key_type`
     is a name.
     """
@@ -14,7 +14,7 @@
         post => !meta.record { fields: {
           prices => !meta.record_field { type: { of: !meta.map {
             key_type: text
-            value_type: { of: !meta.array { element_type: int32 } }
+            value_type: { of: !meta.array { element_type: meta.count } }
           } } }
           grid => !meta.record_field { type: { of: !meta.array {
             element_type: { of: !meta.array { element_type: text } }

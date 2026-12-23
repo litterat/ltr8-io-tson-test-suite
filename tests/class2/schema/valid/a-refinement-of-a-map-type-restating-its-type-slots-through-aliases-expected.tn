@@ -4,16 +4,16 @@
   spec: "[TSON-SCHEMA] §5.7, [TSON-SCHEMA] §8.3"
   description: """
     A map's `key_type` and `value_type` are fixed at construction and each restated as the type it holds: `word`
-    is `text` and `tally` is `int32` under other names, so both slots are restated and `small` IS-A `index`. The
+    is `text` and `tally` is `meta.count` under other names, so both slots are restated and `small` IS-A `index`. The
     resolved value states each slot as the source wrote it.
     """
   valid: {
     resolved: """
       !schema {
         word  => !meta.alias { target: text }
-        tally => !meta.alias { target: int32 }
-        index => !meta.map { chain: { subtypes: [small] }  key_type: text  value_type: int32 }
-        small => !meta.map { chain: { supertypes: [index] }  key_type: text  value_type: int32  max_items: 3 }
+        tally => !meta.alias { target: meta.count }
+        index => !meta.map { chain: { subtypes: [small] }  key_type: text  value_type: meta.count }
+        small => !meta.map { chain: { supertypes: [index] }  key_type: text  value_type: meta.count  max_items: 3 }
       }
       """
   }

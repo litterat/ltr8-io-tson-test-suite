@@ -7,11 +7,11 @@
     resolved: """
       !schema {
         circle => !meta.record { fields: {
-          radius => !meta.record_field { type: int32 }
+          radius => !meta.record_field { type: meta.count }
         } }
 
         square => !meta.record { fields: {
-          side => !meta.record_field { type: int32 }
+          side => !meta.record_field { type: meta.count }
         } }
 
         shape => !meta.choice { variants: [circle square]  disjoint: false }

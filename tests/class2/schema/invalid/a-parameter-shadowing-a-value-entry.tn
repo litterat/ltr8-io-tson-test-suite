@@ -1,8 +1,7 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/a-parameter-shadowing-a-value-entry.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
-  point  => { x: int32  y: int32 }
+  point  => { x: meta.count  y: meta.count }
   origin => !point { x: 0  y: 0 }
   boxed  => <origin> { v: origin }
 }

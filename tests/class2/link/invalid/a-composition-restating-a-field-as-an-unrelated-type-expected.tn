@@ -4,7 +4,7 @@
   spec: "[TSON-SCHEMA] §5.8"
   description: """
     A composition body's field that names an inherited field is a restated field and follows §5.8's
-    rules for one, its type among them: `int32` is neither `text` nor IS-A it, so `sample`, which IS-A
+    rules for one, its type among them: `meta.count` is neither `text` nor IS-A it, so `sample`, which IS-A
     `reading`, cannot restate `value` with it. The new field `taken` is admitted; the restatement is not.
     """
   error: {

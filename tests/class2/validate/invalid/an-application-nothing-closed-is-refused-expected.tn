@@ -3,7 +3,7 @@
 {
   spec: "[TSON-SCHEMA] §4.2, [TSON-DATA] §7.2.5"
   description: """
-    In a data document a reference is a name, so `set<int32>` does not parse at the kind-typed slot, an argument
+    In a data document a reference is a name, so `set<meta.count>` does not parse at the kind-typed slot, an argument
     list being no data grammar. That nothing in the closure applies it changes nothing: data never names an
     application, closed or not.
     """

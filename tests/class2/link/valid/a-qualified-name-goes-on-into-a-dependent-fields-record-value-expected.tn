@@ -5,7 +5,7 @@
   description: """
     A qualified name goes on through a dependent field into the value it holds. `web`'s `kind` names `server`, so
     `web.value` is a value of `server`, the record `{ port: 8080  host: example }`, and `web.value.port` is its
-    `port`, a value of `int32`, filling a slot typed `meta.ref<int32>`.
+    `port`, a value of `meta.count`, filling a slot typed `meta.ref<meta.count>`.
     """
   valid: {
     binds: [web chosen]

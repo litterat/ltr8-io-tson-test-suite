@@ -18,14 +18,14 @@
           parameters: [ !meta.param { name: T } ]
           fields: {
             items => !meta.record_field { type: T }
-            total => !meta.record_field { type: int32 }
+            total => !meta.record_field { type: meta.count }
           }
         }
 
         @meta.application:{ head: page  arguments: [orders] }
         orders_page => !meta.record { fields: {
           items => !meta.record_field { type: orders }
-          total => !meta.record_field { type: int32 }
+          total => !meta.record_field { type: meta.count }
         } }
       }
       """

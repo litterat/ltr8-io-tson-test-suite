@@ -7,8 +7,8 @@
     resolved: """
       !schema {
         point => !meta.record { fields: {
-          x     => !meta.record_field { type: int32 }
-          y     => !meta.record_field { type: int32 }
+          x     => !meta.record_field { type: meta.count }
+          y     => !meta.record_field { type: meta.count }
           label => !meta.record_field { type: text   optional: true  voidable: true }
         } }
       }

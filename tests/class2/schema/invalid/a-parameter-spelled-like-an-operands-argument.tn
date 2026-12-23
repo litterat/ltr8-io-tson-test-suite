@@ -1,8 +1,7 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/a-parameter-spelled-like-an-operands-argument.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
-  T    => { q: int32 }
+  T    => { q: meta.count }
   two  => <A, M> { a: A  m: M }
   pair => <V> { z: two<V, T> }
   t3   => <T> pair<T> & { x: T }

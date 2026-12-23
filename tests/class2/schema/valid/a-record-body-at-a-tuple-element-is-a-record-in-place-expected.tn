@@ -9,7 +9,7 @@
     resolved: """
       !schema {
         pair => !meta.tuple { elements: [
-          !meta.tuple_element { element_type: { of: !meta.record { fields: { a => !meta.record_field { type: int32 } } } } }
+          !meta.tuple_element { element_type: { of: !meta.record { fields: { a => !meta.record_field { type: meta.count } } } } }
           !meta.tuple_element { element_type: text }
         ] }
       }

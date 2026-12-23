@@ -1,6 +1,5 @@
 !!id:"https://tson.io/test-suite/class2/schema/refused/two-field-names-that-read-alike-in-a-record-in-place.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
-  order => { at: { comer: int32  corner: int32 } }
+  order => { at: { comer: meta.count  corner: meta.count } }
 }

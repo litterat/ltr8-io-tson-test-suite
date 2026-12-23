@@ -1,13 +1,12 @@
 !!id:"https://tson.io/test-suite/class2/schema/valid/a-record-in-place-holds-what-a-declared-body-holds.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
   setting => { at: {
     kind:   meta.type_ref
     value?: kind!
     note?:  text? ~ "none"
-    level:  int32 = 3
+    level:  meta.count = 3
     inner:  { deep: { leaf: text } }
-    ( a: int32 | b: text )?
+    ( a: meta.count | b: text )?
   } }
 }

@@ -1,5 +1,5 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/link-http.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
 @doc:"""
   An HTTP vocabulary written as an ordinary schema, standing in for the http project's http.tn: no meta layer, so a
   schema importing it declares its own endpoint shapes beside its operations. An `operation` is a record whose
@@ -12,7 +12,7 @@
   http_verb     => !enum [GET POST PUT DELETE]
   path_template => text
   status_name   => meta.identifier
-  response      => { status: int32  body?: meta.type_ref }
+  response      => { status: meta.count  body?: meta.type_ref }
   operation     => { method: http_verb  path: path_template  request?: meta.ref<meta.record>  responses: [response] }
   method        => { request?: meta.ref<meta.record>  response?: meta.type_ref  errors?: [meta.ref<meta.record>]  replies?: {status_name => meta.ref<meta.record>} }
   api           => !meta.namespace { key_type: meta.identifier  value_type: method }

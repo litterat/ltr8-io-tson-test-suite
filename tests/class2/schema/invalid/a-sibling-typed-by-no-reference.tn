@@ -1,6 +1,5 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/a-sibling-typed-by-no-reference.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
-  cell => { n: int32  v?: n! }
+  cell => { n: meta.count  v?: n! }
 }

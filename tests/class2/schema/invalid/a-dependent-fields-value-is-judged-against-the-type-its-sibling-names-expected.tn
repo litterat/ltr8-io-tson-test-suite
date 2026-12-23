@@ -3,8 +3,8 @@
 {
   spec: "[TSON-SCHEMA] §5.2, [TSON-DATA] §8.1"
   description: """
-    A value entry's dependent field is read against the type its sibling names, as in a data document. `limit`'s
-    `kind` names `int32`, and `abc` is no value of `int32`, so the schema does not load: a resolver error, the value
+    A value entry's dependent field is read against the type its sibling names, as in a data document. `limit`'s `kind`
+    names `meta.count`, and `abc` is no value of `meta.count`, so the schema does not load: a resolver error, the value
     being judged while the schema is resolved.
     """
   error: {

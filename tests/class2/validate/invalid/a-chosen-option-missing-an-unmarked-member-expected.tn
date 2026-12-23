@@ -2,7 +2,7 @@
 !!import:"https://tson.io/test-suite/schemas/validate-sidecar.tn"
 {
   spec: "[TSON-SCHEMA] §5.11"
-  description: "Writing `port` chooses the option `host: text  port: int32`, and a chosen option must contain every member not marked `?`, so `host` is missing."
+  description: "Writing `port` chooses the option `host: text  port: meta.count`, and a chosen option must contain every member not marked `?`, so `host` is missing."
   error: {
     category: validation
   }

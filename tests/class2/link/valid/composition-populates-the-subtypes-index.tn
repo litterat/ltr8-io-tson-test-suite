@@ -1,13 +1,12 @@
 !!id:"https://tson.io/test-suite/class2/link/valid/composition-populates-the-subtypes-index.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
   named => {
     name: text
   }
 
   employee => named & {
-    payroll: int32
+    payroll: meta.count
   }
 
   contractor => named & {

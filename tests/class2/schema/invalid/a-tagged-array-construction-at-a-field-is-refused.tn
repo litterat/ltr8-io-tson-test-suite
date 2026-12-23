@@ -1,8 +1,7 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/a-tagged-array-construction-at-a-field-is-refused.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/uuid.tn"
 !schema {
   post => {
-    ids: !meta.array { element_type: uuid }
+    ids: !meta.array { element_type: text }
   }
 }

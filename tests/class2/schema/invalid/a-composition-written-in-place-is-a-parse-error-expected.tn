@@ -3,8 +3,8 @@
 {
   spec: "[TSON-SCHEMA] §5.2, [TSON-SCHEMA] §12.2"
   description: """
-    Composition is declared, never written in place: `point & { z: int32 }` at a field's type is a parse error, and
-    the form to write is `point_3d => point & { z: int32 }`, then `at: point_3d`.
+    Composition is declared, never written in place: `point & { z: meta.count }` at a field's type is a parse error, and
+    the form to write is `point_3d => point & { z: meta.count }`, then `at: point_3d`.
     """
   error: {
     category: resolver

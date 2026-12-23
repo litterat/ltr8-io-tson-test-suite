@@ -2,7 +2,7 @@
 !!import:"https://tson.io/test-suite/schemas/link-sidecar.tn"
 {
   spec: "[TSON-SCHEMA] §5.6, [TSON-SCHEMA] §7.2, [TSON-SCHEMA] §5.12"
-  description: "The alias hop is followed and reaches uuid, whose body is built by uuid_type: no record, so the name is refused where a record is wanted, with no bound written anywhere."
+  description: "The alias hop is followed and reaches text, whose body is built by unicode.text_type: no record, so the name is refused where a record is wanted, with no bound written anywhere."
   error: {
     category: resolver
   }

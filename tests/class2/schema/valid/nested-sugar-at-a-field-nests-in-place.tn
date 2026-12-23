@@ -1,9 +1,8 @@
 !!id:"https://tson.io/test-suite/class2/schema/valid/nested-sugar-at-a-field-nests-in-place.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
   post => {
-    prices: {text => [int32]}
+    prices: {text => [meta.count]}
     grid:   [[text]]
   }
 }

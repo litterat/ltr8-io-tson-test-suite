@@ -1,8 +1,7 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/an-applied-constructor-as-an-argument-is-refused.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
   order => { id: text }
-  page  => <T> { items: T  total: int32 }
+  page  => <T> { items: T  total: meta.count }
   orders_page => page<meta.array<order>>
 }

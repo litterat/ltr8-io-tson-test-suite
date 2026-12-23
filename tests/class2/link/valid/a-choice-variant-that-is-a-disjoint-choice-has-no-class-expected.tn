@@ -3,7 +3,7 @@
 {
   spec: "[TSON-SCHEMA] §5.4"
   description: """
-    A variant that is a choice loads when it is disjoint: `narrow`, int32 beside text, is. A nested choice has no
+    A variant that is a choice loads when it is disjoint: `narrow`, meta.count beside text, is. A nested choice has no
     class, so `( boolean | narrow )` is not disjoint although no other variant is number- or string-class, and a
     value of `narrow` carries the tag naming it.
     """

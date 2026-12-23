@@ -17,7 +17,7 @@
 
         response => !meta.record {
           fields: {
-            status => !meta.record_field { type: int32 }
+            status => !meta.record_field { type: meta.count }
             body   => !meta.record_field { type: T }
           }
           parameters: [ !meta.param { name: T } ]
@@ -25,7 +25,7 @@
 
         created => !meta.record {
           fields: {
-            status => !meta.record_field { type: int32  optional: true  role: FIXED  value: 201 }
+            status => !meta.record_field { type: meta.count  optional: true  role: FIXED  value: 201 }
             body   => !meta.record_field { type: order }
           }
         }

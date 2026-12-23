@@ -4,7 +4,7 @@
   spec: "[TSON-SCHEMA] §5.3"
   description: """
     A map's key is a name, so a key over a constructed type is declared and named: `method_ref => meta.ref<method>`
-    and `labels => set<text>` are entries, and `{method_ref => int32}` holds `key_type: method_ref`. The map itself
+    and `labels => set<text>` are entries, and `{method_ref => meta.count}` holds `key_type: method_ref`. The map itself
     is written in place at its field.
     """
   valid: {
@@ -18,8 +18,8 @@
         labels => !meta.array { element_type: text  ordered: false  unique_items: true }
 
         post => !meta.record { fields: {
-          by_method => !meta.record_field { type: { of: !meta.map { key_type: method_ref  value_type: int32 } } }
-          by_labels => !meta.record_field { type: { of: !meta.map { key_type: labels  value_type: int32 } } }
+          by_method => !meta.record_field { type: { of: !meta.map { key_type: method_ref  value_type: meta.count } } }
+          by_labels => !meta.record_field { type: { of: !meta.map { key_type: labels  value_type: meta.count } } }
         } }
       }
       """

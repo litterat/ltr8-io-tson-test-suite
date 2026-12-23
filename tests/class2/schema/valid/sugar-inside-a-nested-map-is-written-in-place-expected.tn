@@ -3,7 +3,7 @@
 {
   spec: "[TSON-SCHEMA] §5.3, [TSON-SCHEMA] §8.1"
   description: """
-    A sugar form written inside a nested map resolves in place as it does at the root: `[uuid]` in `geo.tagged` and
+    A sugar form written inside a nested map resolves in place as it does at the root: `[text]` in `geo.tagged` and
     in `other` is each the construction at its own field, and nothing is added at the root or in the nested map.
     """
   valid: {
@@ -11,12 +11,12 @@
       !schema {
         geo => !meta.schema {
           tagged => !meta.record { fields: {
-            ids => !meta.record_field { type: { of: !meta.array { element_type: uuid } } }
+            ids => !meta.record_field { type: { of: !meta.array { element_type: text } } }
           } }
         }
 
         other => !meta.record { fields: {
-          ids => !meta.record_field { type: { of: !meta.array { element_type: uuid } } }
+          ids => !meta.record_field { type: { of: !meta.array { element_type: text } } }
         } }
       }
       """

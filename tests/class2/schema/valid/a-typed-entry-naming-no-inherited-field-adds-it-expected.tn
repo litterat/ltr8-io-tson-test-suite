@@ -11,12 +11,12 @@
     resolved: """
       !schema {
         person => !meta.record { chain: { subtypes: [adult] }  fields: {
-          age => !meta.record_field { type: int32 }
+          age => !meta.record_field { type: meta.count }
         } }
 
         adult => !meta.record { chain: { supertypes: [person] }  fields: {
-          age  => !meta.record_field { type: int32 }
-          agee => !meta.record_field { type: int32 }
+          age  => !meta.record_field { type: meta.count }
+          agee => !meta.record_field { type: meta.count }
         } }
       }
       """

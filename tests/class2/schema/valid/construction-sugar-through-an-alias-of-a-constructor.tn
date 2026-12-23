@@ -1,11 +1,10 @@
 !!id:"https://tson.io/test-suite/class2/schema/valid/construction-sugar-through-an-alias-of-a-constructor.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/uuid.tn"
 !schema {
   list => meta.array
 
   post => {
-    a: list<uuid>
-    b: [uuid]
+    a: list<text>
+    b: [text]
   }
 }

@@ -2,7 +2,7 @@
 !!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
 {
   spec: "[TSON-SCHEMA] §5.10"
-  description: "A composition operand is an application like any other, though its fields are absorbed by value and it denotes no entry: `int32` does not IS-A `text`, the bound `boxed` declares for `T`."
+  description: "A composition operand is an application like any other, though its fields are absorbed by value and it denotes no entry: `meta.count` does not IS-A `text`, the bound `boxed` declares for `T`."
   error: {
     category: resolver
   }

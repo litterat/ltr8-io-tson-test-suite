@@ -4,7 +4,7 @@
   spec: "[TSON-SCHEMA] §5.2"
   description: """
     A value modifier is admitted on a field typed by an atom, an enum or a reference, and on nothing else: a field
-    typed by a choice written in place, `either?: ( text | int32 ) ~ 3`, is refused as one typed by a declared
+    typed by a choice written in place, `either?: ( text | meta.count ) ~ 3`, is refused as one typed by a declared
     container is.
     """
   error: {

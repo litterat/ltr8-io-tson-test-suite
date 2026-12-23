@@ -1,7 +1,6 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/a-choice-over-a-parameter-whose-variants-collide-where-applied-is-refused.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
-  pick => <T> { v: ( T | int32 ) }
-  p    => pick<int32>
+  pick => <T> { v: ( T | meta.count ) }
+  p    => pick<meta.count>
 }

@@ -1,8 +1,7 @@
 !!id:"https://tson.io/test-suite/class2/link/valid/a-parametric-records-restatement-admitted-for-an-application-it-narrows.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
   box        => <T> { v: T }
-  wrap       => <T> box<T> & { v: int32 }
-  wrap_int32 => wrap<int32>
+  wrap       => <T> box<T> & { v: meta.count }
+  wrap_count => wrap<meta.count>
 }

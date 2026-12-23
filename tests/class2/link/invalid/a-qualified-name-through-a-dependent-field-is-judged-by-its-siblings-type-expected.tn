@@ -4,7 +4,7 @@
   spec: "[TSON-SCHEMA] §5.2, [TSON-SCHEMA] §5.12"
   description: """
     A dependent field's value is of the type its sibling names in the same record value, and a name reaching
-    it is judged by that type. `port`'s `kind` names `int32`, so `port.value` is a value of `int32`, which is
+    it is judged by that type. `port`'s `kind` names `meta.count`, so `port.value` is a value of `meta.count`, which is
     no `text`, at a slot typed `meta.ref<text>`.
     """
   error: {

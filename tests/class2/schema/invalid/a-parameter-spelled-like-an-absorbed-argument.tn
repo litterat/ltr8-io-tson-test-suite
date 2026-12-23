@@ -1,8 +1,7 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/a-parameter-spelled-like-an-absorbed-argument.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
-  T    => { q: int32 }
+  T    => { q: meta.count }
   pick => <M> { m: M }
   base => { f: pick<T> }
   t2   => <T> base & { x: T }

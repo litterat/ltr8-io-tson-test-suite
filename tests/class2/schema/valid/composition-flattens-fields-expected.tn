@@ -12,7 +12,7 @@
       
         person => !meta.record { chain: { supertypes: [named] }  fields: {
           name => !meta.record_field { type: text }
-          age  => !meta.record_field { type: int32 }
+          age  => !meta.record_field { type: meta.count }
         } }
       }
       """

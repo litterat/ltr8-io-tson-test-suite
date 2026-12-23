@@ -1,10 +1,9 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/a-record-in-place-stating-discriminators-without-abstract.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
   order => !meta.record { fields: {
     at => !meta.record_field { type: { of: !meta.record {
-      fields: { kind => !meta.record_field { type: text }  x => !meta.record_field { type: int32 } }
+      fields: { kind => !meta.record_field { type: text }  x => !meta.record_field { type: meta.count } }
       discriminators: [kind]
     } }  optional: true }
   } }

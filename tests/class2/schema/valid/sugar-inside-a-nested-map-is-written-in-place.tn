@@ -1,9 +1,8 @@
 !!id:"https://tson.io/test-suite/class2/schema/valid/sugar-inside-a-nested-map-is-written-in-place.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/uuid.tn"
 !schema {
   geo => !schema {
-    tagged => { ids: [uuid] }
+    tagged => { ids: [text] }
   }
-  other => { ids: [uuid] }
+  other => { ids: [text] }
 }

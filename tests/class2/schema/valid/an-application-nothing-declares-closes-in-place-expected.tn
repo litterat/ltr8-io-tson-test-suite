@@ -3,9 +3,9 @@
 {
   spec: "[TSON-SCHEMA] §5.10, [TSON-SCHEMA] §8.2"
   description: """
-    An application of a parametric record written at a type slot closes in place: `a: box<int32>` holds the
+    An application of a parametric record written at a type slot closes in place: `a: box<meta.count>` holds the
     substituted record in the wrapper, `{ of: !meta.record { … } }`, with no name, no chain and no
-    `@meta.application`, and nothing is added to the schema for it. `box<int32>` and `crate<int32>`, over two
+    `@meta.application`, and nothing is added to the schema for it. `box<meta.count>` and `crate<meta.count>`, over two
     parametric records with one field list, close to equal records, one type by §8.2's structural identity.
     """
   valid: {
@@ -22,8 +22,8 @@
         }
 
         holder => !meta.record { fields: {
-          a => !meta.record_field { type: { of: !meta.record { fields: { v => !meta.record_field { type: int32 } } } } }
-          b => !meta.record_field { type: { of: !meta.record { fields: { v => !meta.record_field { type: int32 } } } } }
+          a => !meta.record_field { type: { of: !meta.record { fields: { v => !meta.record_field { type: meta.count } } } } }
+          b => !meta.record_field { type: { of: !meta.record { fields: { v => !meta.record_field { type: meta.count } } } } }
         } }
       }
       """

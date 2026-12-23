@@ -3,17 +3,17 @@
 {
   spec: "[TSON-SCHEMA] §5.3, [TSON-SCHEMA] §12.1"
   description: """
-    An application in schema source is read as its parsed form and never its text, so whitespace and a separating
-    comma inside an argument list are free: `meta.map< text, int32 >` at an element type is the construction
-    `!meta.map { key_type: text  value_type: int32 }`, the one `{text => int32}` writes, and each closes in place
-    in the wrapper.
+    An application in schema source is read as its parsed form and never its text, so whitespace and a separating comma
+    inside an argument list are free: `meta.map< text, meta.count >` at an element type is the construction `!meta.map {
+    key_type: text  value_type: meta.count }`, the one `{text => meta.count}` writes, and each closes in place in the
+    wrapper.
     """
   valid: {
     resolved: """
       !schema {
-        spelled => !meta.array { element_type: { of: !meta.map { key_type: text  value_type: int32 } } }
+        spelled => !meta.array { element_type: { of: !meta.map { key_type: text  value_type: meta.count } } }
 
-        written => !meta.array { element_type: { of: !meta.map { key_type: text  value_type: int32 } } }
+        written => !meta.array { element_type: { of: !meta.map { key_type: text  value_type: meta.count } } }
       }
       """
   }

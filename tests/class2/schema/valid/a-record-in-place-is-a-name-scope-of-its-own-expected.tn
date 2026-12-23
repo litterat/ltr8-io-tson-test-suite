@@ -11,8 +11,8 @@
     resolved: """
       !schema {
         order => !meta.record { fields: {
-          comer => !meta.record_field { type: int32 }
-          at    => !meta.record_field { type: { of: !meta.record { fields: { corner => !meta.record_field { type: int32 } } } } }
+          comer => !meta.record_field { type: meta.count }
+          at    => !meta.record_field { type: { of: !meta.record { fields: { corner => !meta.record_field { type: meta.count } } } } }
         } }
       }
       """

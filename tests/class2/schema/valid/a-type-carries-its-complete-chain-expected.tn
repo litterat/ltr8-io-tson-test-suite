@@ -16,12 +16,12 @@
 
         person => !meta.record { chain: { supertypes: [named]  subtypes: [employee] }  fields: {
           name => !meta.record_field { type: text }
-          age  => !meta.record_field { type: int32 }
+          age  => !meta.record_field { type: meta.count }
         } }
 
         employee => !meta.record { chain: { supertypes: [named person] }  fields: {
           name     => !meta.record_field { type: text }
-          age      => !meta.record_field { type: int32 }
+          age      => !meta.record_field { type: meta.count }
           staff_id => !meta.record_field { type: text }
         } }
       }

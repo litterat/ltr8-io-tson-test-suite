@@ -1,6 +1,5 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/a-parameter-at-a-fields-fixed-value.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
-  response => <T, S> { status: int32 = S  body: T }
+  response => <T, S> { status: meta.count = S  body: T }
 }

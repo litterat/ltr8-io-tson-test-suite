@@ -1,15 +1,14 @@
 !!id:"https://tson.io/test-suite/class2/link/valid/a-compound-keyed-map-has-no-class.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
   point => {
-    x: int32
-    y: int32
+    x: meta.count
+    y: meta.count
   }
 
   by_point => { point => text }
   by_name  => { text => text }
 
-  keyed_choice => ( by_point | int32 )
-  named_choice => ( by_name | int32 )
+  keyed_choice => ( by_point | meta.count )
+  named_choice => ( by_name | meta.count )
 }

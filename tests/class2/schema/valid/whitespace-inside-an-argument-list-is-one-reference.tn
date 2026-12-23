@@ -1,7 +1,6 @@
 !!id:"https://tson.io/test-suite/class2/schema/valid/whitespace-inside-an-argument-list-is-one-reference.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
-  spelled => [meta.map< text, int32 >]
-  written => [{text => int32}]
+  spelled => [meta.map< text, meta.count >]
+  written => [{text => meta.count}]
 }

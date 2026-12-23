@@ -3,9 +3,9 @@
 {
   spec: "[TSON-SCHEMA] §5.4"
   description: """
-    A choice that is not disjoint is read by its tag, and a tag names a variant by its name: `[text]` and `[int32]`
+    A choice that is not disjoint is read by its tag, and a tag names a variant by its name: `[text]` and `[meta.count]`
     share the bracket class, so the choice is not disjoint, and a variant written in place has no name to tag. It is
-    a resolver error at the declaration; declared, `texts => [text]` and `ints => [int32]`, the choice `( texts |
+    a resolver error at the declaration; declared, `texts => [text]` and `ints => [meta.count]`, the choice `( texts |
     ints )` is valid and read tagged.
     """
   error: {

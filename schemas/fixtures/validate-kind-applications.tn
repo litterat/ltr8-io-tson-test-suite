@@ -1,12 +1,10 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/validate-kind-applications.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
-!!import:"https://tson.io/2027/41/m/uuid.tn"
 @doc:"""
   A kind-typed field naming a declared application. `names` is the entry `set<text>` denotes, a declaration whose
-  body is the application; `paired` is `pair<boxed int32>`, an application whose argument names the declaration
+  body is the application; `paired` is `pair<boxed meta.count>`, an application whose argument names the declaration
   `boxed => box<text>`, an argument being a name and never an application.
-  `holder.t` holds the name of any type, and `holder.u` the name of a type built with `uuid_type`.
+  `holder.t` holds the name of any type, and `holder.u` the name of a type built with `unicode.text_type`.
   In data a reference is a name: data names `names`, and an application written there, `set<text>`, does not parse.
   """
 !schema {
@@ -14,7 +12,7 @@
   box      => <T> { v: T }
   pair     => <A, B> { a: A  b: B }
   boxed    => box<text>
-  paired   => pair<boxed int32>
-  holder   => { t: meta.type_ref  u?: meta.ref<uuid_type> }
+  paired   => pair<boxed meta.count>
+  holder   => { t: meta.type_ref  u?: meta.ref<unicode.text_type> }
   labelled => { n: text }
 }

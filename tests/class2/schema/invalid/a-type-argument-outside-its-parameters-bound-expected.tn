@@ -2,7 +2,7 @@
 !!import:"https://tson.io/test-suite/schemas/schema-sidecar.tn"
 {
   spec: "[TSON-SCHEMA] §5.10"
-  description: "`boxed` bounds `T` by `text`, and `int32` does not IS-A `text`. The application is refused at the argument, where the bound is checked, rather than inside the body it would be substituted into -- where `a: int32` is an ordinary field and nothing would object."
+  description: "`boxed` bounds `T` by `text`, and `meta.count` does not IS-A `text`. The application is refused at the argument, where the bound is checked, rather than inside the body it would be substituted into -- where `a: meta.count` is an ordinary field and nothing would object."
   error: {
     category: resolver
   }

@@ -1,11 +1,10 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/validate-constructor-typed.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/uuid.tn"
 @doc:"""
-  A field typed by a constructor. A constructor whose declaration is a record, `uuid_type => atom & { ... }`,
-  is a record type whose instances are declarations, so `spec` holds one as data: a record of `uuid_type`'s
+  A field typed by a constructor. A constructor whose declaration is a record, `text_type => meta.atom & { ... }`,
+  is a record type whose instances are declarations, so `spec` holds one as data: a record of `unicode.text_type`'s
   fields, read and judged as any record is.
   """
 !schema {
-  holder => { spec: uuid_type }
+  holder => { spec: unicode.text_type }
 }

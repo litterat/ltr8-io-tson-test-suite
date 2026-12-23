@@ -1,9 +1,8 @@
 !!id:"https://tson.io/test-suite/class2/link/valid/a-value-of-an-imported-type-selects-the-documents-own-subtype-and-member.tn"
 !!import:"https://tson.io/test-suite/schemas/fixtures/link-handler-api.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
   orders     => !api { h: !my_handler { name: orders  queue: 4 } }
   posts      => !routed { r: { kind: post  path: "/posts" } }
-  my_handler => handler & { queue: int32 }
+  my_handler => handler & { queue: meta.count }
   post       => route & { kind?: = "post" }
 }

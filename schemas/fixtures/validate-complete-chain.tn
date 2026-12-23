@@ -1,6 +1,5 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/validate-complete-chain.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 @doc:"""
   A chain is complete: an entry IS-A every entry its supertypes are IS-A ([TSON-SCHEMA] §5.8), including the
   edges an applied parent reaches. `okt` is the declared application `ok<text>`, and `ok` composes
@@ -21,7 +20,7 @@
   rt => result<text>
 
   great => okt & {
-    extra: int32
+    extra: meta.count
   }
 
   h => {

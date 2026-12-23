@@ -4,7 +4,7 @@
   spec: "[TSON-SCHEMA] §5.3, [TSON-SCHEMA] §5.10"
   description: """
     An argument of a parametric record's application is a name, so an application of another parametric record
-    is declared before it is passed: `inner => box<text>`, then `pair<inner int32>`. Each declaration's
+    is declared before it is passed: `inner => box<text>`, then `pair<inner meta.count>`. Each declaration's
     `@meta.application` states its application as written, and the substituted field names the declaration:
     `outer.a` is `inner`.
     """
@@ -30,11 +30,11 @@
         @meta.application:{ head: box  arguments: [text] }
         inner => !meta.record { fields: { v => !meta.record_field { type: text } } }
 
-        @meta.application:{ head: pair  arguments: [inner int32] }
+        @meta.application:{ head: pair  arguments: [inner meta.count] }
         outer => !meta.record {
           fields: {
             a => !meta.record_field { type: inner }
-            b => !meta.record_field { type: int32 }
+            b => !meta.record_field { type: meta.count }
           }
         }
       }

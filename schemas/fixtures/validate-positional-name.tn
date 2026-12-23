@@ -1,6 +1,5 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/validate-positional-name.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 @doc:"""
   A fixture schema for the class2/validate layer: records with one field each, so a data document fills that field
   positionally. `cell`'s one field is an atom; `slot`'s is `type`, a `meta.ref<record>` through the kernel's own `meta.ref`,
@@ -9,7 +8,7 @@
   of the schema the document imports, where a data document's kind values resolve.
   """
 !schema {
-  cell   => { value: integer }
+  cell   => { value: meta.count }
   slot   => { type: meta.ref<meta.record> }
   holder => { c?: cell  s?: slot }
 }

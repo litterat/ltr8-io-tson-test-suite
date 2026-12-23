@@ -16,7 +16,7 @@
         }  extension: ABSTRACT  discriminators: [kind] }
 
         int_cell => !meta.record { chain: { supertypes: [cell] }  fields: {
-          kind => !meta.record_field { type: meta.type_ref  optional: true  role: FIXED  value: int32 }
+          kind => !meta.record_field { type: meta.type_ref  optional: true  role: FIXED  value: meta.count }
           v    => !meta.record_field { type: { of: !meta.dependent { on: kind } }  optional: true }
         } }
 

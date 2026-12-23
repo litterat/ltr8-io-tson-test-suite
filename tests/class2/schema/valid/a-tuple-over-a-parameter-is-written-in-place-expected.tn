@@ -17,10 +17,10 @@
           ] } } } }
         }
 
-        @meta.application:{ head: slot  arguments: [int32] }
+        @meta.application:{ head: slot  arguments: [meta.count] }
         int_slot => !meta.record { fields: {
           at => !meta.record_field { type: { of: !meta.tuple { elements: [
-            { element_type: int32 }
+            { element_type: meta.count }
             { element_type: text }
           ] } } }
         } }

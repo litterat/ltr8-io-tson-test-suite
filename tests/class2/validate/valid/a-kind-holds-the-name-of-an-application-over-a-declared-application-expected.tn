@@ -4,7 +4,7 @@
   spec: "[TSON-SCHEMA] §4.2, [TSON-SCHEMA] §5.10"
   description: """
     An application whose argument names another declared application closes in the schema, and data names the
-    result by its declaration: `paired => pair<boxed int32>`, over `boxed => box<text>`, is a record type, so
+    result by its declaration: `paired => pair<boxed meta.count>`, over `boxed => box<text>`, is a record type, so
     `paired` is a member of `meta.type_ref`.
     """
   valid: _

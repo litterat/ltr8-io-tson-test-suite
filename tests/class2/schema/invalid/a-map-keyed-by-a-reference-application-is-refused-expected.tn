@@ -4,8 +4,8 @@
   spec: "[TSON-SCHEMA] §5.3"
   description: """
     A map's `key_type` holds a name, never a type written in place, so an application of a constructor at a key is
-    refused: `{meta.ref<method> => int32}` is written `{method_ref => int32}` over the declaration `method_ref =>
-    meta.ref<method>`.
+    refused: `{meta.ref<method> => meta.count}` is written `{method_ref => meta.count}` over the declaration `method_ref
+    => meta.ref<method>`.
     """
   error: {
     category: resolver

@@ -4,7 +4,7 @@
   spec: "[TSON-SCHEMA] §5.4, [TSON-SCHEMA] §5.13"
   description: """
     A variant that is an extern of a choice loads when the choice it reaches is disjoint: extern-choices.tn's
-    `narrow`, int32 beside text, is. An extern is classified at its target and a choice has no class, so
+    `narrow`, meta.count beside text, is. An extern is classified at its target and a choice has no class, so
     `( boolean | narrow_x )` is not disjoint, and a value of the variant carries the tag naming `narrow_x`.
     """
   valid: {
