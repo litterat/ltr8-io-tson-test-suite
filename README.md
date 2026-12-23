@@ -40,7 +40,7 @@ tests/
     lexer/{valid,invalid}/                 §7.1, §7.2, §7.3
     parser/{valid,invalid,schema-document}/  §2, §3, §7.4, §7.5
     resolver/valid/                        §4
-    vocabulary/{valid,invalid}/            §5
+    vocabulary/valid/                      §5.5
     reader/{valid,invalid}/                §2.5, §2.6, §2.8, §2.9
     identity/{valid,invalid}/              §2.2.1
   class2/                      the schema-aware processor ([TSON-SCHEMA] §1.3)
@@ -54,12 +54,22 @@ know which layers happen to be Part 2.
 
 Below that, grouping is by **processing layer**. The layers are *not* [TSON-DATA] §8.1's four error
 categories, and an earlier revision of this file wrongly said they were. §8.1's categories are
-`lexer`/`parser`/`resolver`/`validation`; the layers are stages of a pipeline. They cross: the
-vocabulary layer raises `resolver` and `validation` errors and never a "vocabulary" one. That is why
-every error vector writes its category out rather than leaving it to be inferred from a directory.
+`lexer`/`parser`/`resolver`/`validation`; the layers are stages of a pipeline. They cross: the reader
+and identity layers raise `resolver` errors, and `class2/validate` raises `parser`, `resolver` and
+`validation` ones. That is why every error vector writes its category out rather than leaving it to be
+inferred from a directory.
 
 `resolver` has no `invalid/` bucket: base type resolution (§4) never rejects a token, it always
 resolves to *something* — worst case, string.
+
+### The vocabulary layer
+
+A built-in annotation names the type a library declares under that name (§5.1): the kernel's, or a data-format
+library's. The corpus states the kernel's names and none of the libraries': the value forms of
+`!uuid`, `!date`, `!hostname`, `!int32` and the rest are each library's own rules, tested where the format is
+implemented, and so is how each implementation's module adapts that library to TSON. What the layer holds is
+the kernel's own names, which belong to no library: today `!text`, which reads a token as its text whatever
+base type resolution would make of it.
 
 ### The reader layer
 
@@ -245,29 +255,13 @@ without every runner editing a constant to keep up.
 four number-grammar forms a token matched, and its components — never a bound host numeric type. §4.3
 leaves that binding an implementation concern. The vocabulary layer's `value` follows the same rule
 for the same reason (§5.2 requires the parsed value's information content to be preserved and leaves
-the concrete host type implementation-defined), and names which textual form it used:
-`decimal`/`hex`/`rational`/`text`/`complex`/`duration`. See
-[`schemas/vocabulary-sidecar.tn`](schemas/vocabulary-sidecar.tn) for which atoms use which.
+the concrete host type implementation-defined): it states the value's text, which is all a kernel
+atom's value is. See [`schemas/vocabulary-sidecar.tn`](schemas/vocabulary-sidecar.tn).
 
 **Error position.** Sidecars carry no line, column, or byte offset. Implementations legitimately fail
 at different points depending on how far they look ahead before giving up. What is normative is that
 an error of the stated category occurs; §8.1's MUST is that a processor *report* a position, not that
 two processors agree on one.
-
-### One category that is not settled
-
-§5.2 phrases a built-in atom rejecting a token's format as "is a parse error", and §8.1's
-canonical-phrasing table maps that phrase to the `parser` category. But §8.1's own `parser` description
-("structural mismatches: unclosed brackets, adjacency violations, unexpected tokens, missing
-separators…") does not describe an atom's value-format contract, and the check happens well after the
-structural parser has accepted the document — `!int32 twelve` is a syntactically complete data-value,
-and only interpreting `twelve` against `int32`'s contract fails. Every implementation this corpus knows
-of detects it during resolution, architecturally.
-
-Those vectors therefore state `category: resolver` as the more architecturally coherent reading, and
-say so in their own `description`. Treat only the `error` outcome as settled for them until the spec
-clarifies. Range and constraint violations are unambiguous: §8.1 assigns "range violations by the
-numeric atoms" to `validation` explicitly.
 
 ## Checking the corpus
 
