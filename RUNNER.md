@@ -55,8 +55,8 @@ An `error` outcome names one of [TSON-DATA] §8.1's four categories — `lexer`,
 that *something* was thrown passes a lexer that rejects a document for the wrong reason.
 
 The category is **not** derivable from the layer. The layers are processing stages; the categories
-are the spec's. The vocabulary layer raises `resolver` and `validation` errors and never a
-"vocabulary" one.
+are the spec's. The reader layer raises `resolver` errors and never a "reader" one, and
+`class2/validate` raises `parser`, `resolver` and `validation` errors alike.
 
 ### 3a. At the reader layer, check that the subject parses
 

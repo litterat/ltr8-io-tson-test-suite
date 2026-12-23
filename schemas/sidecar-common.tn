@@ -9,8 +9,8 @@
   @doc:"""
     One of the spec's own four §8.1 diagnostic categories. Written out on an error vector rather
     than inferred from the directory it lives in, so a vector stays self-describing if it moves --
-    and because the layer a vector exercises is a processing stage, not a category: the vocabulary
-    layer raises `resolver` and `validation` errors, never a `vocabulary` one.
+    and because the layer a vector exercises is a processing stage, not a category: the reader
+    layer raises `resolver` errors, never a `reader` one.
     """
   error_category => !enum [lexer parser resolver validation]
 

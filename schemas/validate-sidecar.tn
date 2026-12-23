@@ -24,11 +24,9 @@
     root value's own pointer *is* `""`, so the two are not interchangeable: a vector that writes it
     is claiming the failure is at the root, and one that omits it is claiming nothing.
 
-    No vector here turns on the one category README.md records as unsettled -- an atom rejecting a
-    token's *format*, which §5.2 phrases as a parse error while §8.1's own `parser` description
-    covers structural mismatches and the check happens well after the parser has accepted the
-    document. What §8.1 does settle is the neighbouring case: "range violations by the numeric atoms"
-    are `validation` explicitly, and that is what an atom vector here exercises.
+    An atom rejecting a token's *format* is a `resolver` error (§5.2, §8.1), the structural parser
+    having accepted the document before any atom contract is consulted; "range violations by the
+    numeric atoms" are `validation` (§8.1), and that is what an atom vector here exercises.
 
     A runner asserts that at least one reported diagnostic matches. A document may legitimately
     report more than one -- §8.1 asks a processor to continue after an error -- and a vector naming
