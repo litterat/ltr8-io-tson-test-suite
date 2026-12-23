@@ -3,7 +3,7 @@
 {
   spec: "[TSON-SCHEMA] §5.2"
   description: """
-    `kind` is omitted, so its default `int32` types `v`, and `3000000000` is outside `int32`'s range, a validation
+    `kind` is omitted, so its default `byte` types `v`, and `3000000000` is above `byte`'s maximum of 255, a validation
     error. A reader that left the default out would have nothing to judge `v` by.
     """
   error: {

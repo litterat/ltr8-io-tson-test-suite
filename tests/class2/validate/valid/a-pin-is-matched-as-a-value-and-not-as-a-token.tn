@@ -7,7 +7,7 @@
     breed:    corgi
   }
   f: {
-    opcode:  255
+    opcode:  ff
     payload: hi
     seq:     1
   }

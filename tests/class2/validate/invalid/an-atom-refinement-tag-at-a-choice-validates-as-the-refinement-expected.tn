@@ -3,8 +3,8 @@
 {
   spec: "[TSON-SCHEMA] §5.4, [TSON-SCHEMA] §5.5, [TSON-SCHEMA] §7.2"
   description: """
-    `!small` selects `int32` at `( int32 | text )`, and the value validates as a `small`: 11 is an `int32` and above
-    `small`'s `max` of 10, a range violation and a validation error at the field.
+    `!small` selects `meta.count` at `( meta.count | text )`, and the value validates as a `small`: 11 is a `meta.count`
+    and above `small`'s `max` of 10, a range violation and a validation error at the field.
     """
   error: {
     category: validation

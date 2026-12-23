@@ -1,0 +1,11 @@
+!!id:"https://tson.io/test-suite/schemas/fixtures/link-meta-code-list.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
+@doc:"""
+  A fixture schema contributing a member to the kernel's open map `meta`: `meta.code_list`, an array left open with
+  `max_items` written as 4, which an importer completes by its path.
+  """
+!schema {
+  meta => !schema {
+    code_list => !meta.array ^ { max_items: 4 }
+  }
+}

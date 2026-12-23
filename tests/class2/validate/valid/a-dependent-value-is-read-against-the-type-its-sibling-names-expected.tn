@@ -3,7 +3,7 @@
 {
   spec: "[TSON-SCHEMA] §5.2"
   description: """
-    Each instance's `v` is read against the type its own `kind` names -- an `int32`, a `point`, a `text` -- so one
+    Each instance's `v` is read against the type its own `kind` names -- a `meta.count`, a `point`, a `text` -- so one
     field of one record type holds values of three types across the elements of an array.
     """
   valid: _

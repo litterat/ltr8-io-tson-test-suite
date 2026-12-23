@@ -1,4 +1,4 @@
 !!id:"https://tson.io/test-suite/class2/link/valid/an-import-only-schema-binds-its-closure.tn"
 !!import:"https://tson.io/test-suite/schemas/fixtures/link-money.tn"
-!!import:"https://tson.io/2027/41/m/temporal.tn"
+!!import:"https://tson.io/test-suite/schemas/fixtures/link-geo.tn"
 !schema {}

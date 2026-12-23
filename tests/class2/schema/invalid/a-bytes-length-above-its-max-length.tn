@@ -1,6 +1,5 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/a-bytes-length-above-its-max-length.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/binary.tn"
 !schema {
-  long => !binary.bytes_type { length: 8  max_length: 4 }
+  long => !unicode.text_type { length: 8  max_length: 4 }
 }

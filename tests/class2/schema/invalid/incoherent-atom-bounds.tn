@@ -1,6 +1,5 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/incoherent-atom-bounds.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
-  impossible => !integer ^ { min: 10  max: 3 }
+  impossible => !meta.count ^ { min: 10  max: 3 }
 }

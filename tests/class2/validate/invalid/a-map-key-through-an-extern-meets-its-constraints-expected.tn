@@ -3,7 +3,7 @@
 {
   spec: "[TSON-SCHEMA] §7.9"
   description: """
-    The map's key type is an extern of `count`, whose minimum is 0.
+    The map's key type is an extern of `count`, whose minimum is 1.
     """
   error: {
     category: validation

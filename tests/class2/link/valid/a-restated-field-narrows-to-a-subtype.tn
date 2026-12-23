@@ -1,12 +1,11 @@
 !!id:"https://tson.io/test-suite/class2/link/valid/a-restated-field-narrows-to-a-subtype.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
   person   => { name: text }
   employee => person & { badge: text }
-  count    => !integer ^ { min: 0 }
+  count    => !meta.count ^ { min: 1 }
   label    => text
-  team     => { lead: person  size: integer  title: text }
+  team     => { lead: person  size: meta.count  title: text }
   staffed  => team & { lead: employee  title: label }
   counted  => team & { size: count  note: text }
 }

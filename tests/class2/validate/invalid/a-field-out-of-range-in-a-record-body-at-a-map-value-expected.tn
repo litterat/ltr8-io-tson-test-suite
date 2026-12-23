@@ -3,7 +3,7 @@
 {
   spec: "[TSON-SCHEMA] §5.2, [TSON-SCHEMA] §7.2"
   description: """
-    A map's value written as a record in place is read against it: `n` is `int32`.
+    A map's value written as a record in place is read against it: `n` is `byte`.
     """
   error: {
     category: validation

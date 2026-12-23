@@ -4,9 +4,9 @@
   spec: "[TSON-SCHEMA] §4.2, [TSON-SCHEMA] §5.2"
   description: """
     An atom is nominal and is declared and named; only a container, a tuple, a choice, a reference, a record or, at
-    a record field's type, a dependent type is written in place. `{ of: !numeric.integer_type { min: 0 } }` at
+    a record field's type, a dependent type is written in place. `{ of: !meta.count_type { min: 0 } }` at
     `count` is the canonical form of a refinement written inline, a resolver error at `order` stating that
-    rule: `count_type => !numeric.integer_type { min: 0 }`, then `count: count_type`.
+    rule: `tally => !meta.count_type { min: 0 }`, then `count: tally`.
     """
   error: {
     category: resolver

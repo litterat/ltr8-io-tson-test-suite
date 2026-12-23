@@ -1,8 +1,8 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/validate-kernel-paths.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
 @doc:"""
   Slots over the kernel's constructors, for validate vectors that name the kernel's entries in data: its types
-  stand at its root, `text`, and its constructors under `meta`, `numeric.integer_type`.
+  stand at its root, `text`, and its constructors under its maps, `meta.count_type`.
   """
 !schema {
   pick => { t: meta.ref<unicode.text_type>  c?: meta.ref<meta.record> }

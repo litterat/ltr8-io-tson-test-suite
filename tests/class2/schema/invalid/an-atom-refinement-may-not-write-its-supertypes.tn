@@ -1,6 +1,6 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/an-atom-refinement-may-not-write-its-supertypes.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
-  age => !int32 ^ { chain: { supertypes: [integer] }  min: 0 }
+  bounded => !meta.count ^ { max: 150 }
+  age     => !bounded ^ { chain: { supertypes: [meta.count] }  min: 1 }
 }

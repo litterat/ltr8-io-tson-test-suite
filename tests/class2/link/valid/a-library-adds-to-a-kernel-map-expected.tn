@@ -3,11 +3,11 @@
 {
   spec: "[TSON-SCHEMA] §2.2.3"
   description: """
-    The kernel declares `numeric.integer_type` under its map `numeric`, and numeric.tn adds its own constructors to
-    the same map, so a schema importing numeric.tn applies the kernel's `numeric.integer_type` and numeric.tn's
-    `numeric.decimal_type` through one `numeric`.
+    The kernel declares `meta.count_type` under its map `meta`, and link-meta-code-list.tn adds `meta.code_list` to
+    the same map, so a schema importing it applies the kernel's `meta.count_type` and the fixture's `meta.code_list`
+    through one `meta`.
     """
   valid: {
-    binds: [count price order]
+    binds: [count codes order]
   }
 }

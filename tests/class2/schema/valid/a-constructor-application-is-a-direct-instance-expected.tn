@@ -4,7 +4,7 @@
   spec: "[TSON-SCHEMA] §4.1, [TSON-SCHEMA] §5.5"
   description: """
     The base kinds are abstract, and the constructors beneath them are not: `!meta.record` and
-    `!numeric.integer_type` have direct instances, each an entry whose value is the construction, with an empty chain
+    `!meta.count_type` have direct instances, each an entry whose value is the construction, with an empty chain
     -- construction transfers kind, not IS-A.
     """
   valid: {
@@ -12,10 +12,10 @@
       !schema {
         pair => !meta.record { fields: {
           a => !meta.record_field { type: text }
-          b => !meta.record_field { type: int32 }
+          b => !meta.record_field { type: meta.count }
         } }
 
-        count => !numeric.integer_type { min: 0 }
+        count => !meta.count_type { min: 1 }
       }
       """
   }

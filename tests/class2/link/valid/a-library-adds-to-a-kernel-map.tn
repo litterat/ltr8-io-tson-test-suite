@@ -1,7 +1,8 @@
 !!id:"https://tson.io/test-suite/class2/link/valid/a-library-adds-to-a-kernel-map.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
+!!import:"https://tson.io/test-suite/schemas/fixtures/link-meta-code-list.tn"
 !schema {
-  count => !numeric.integer_type { min: 1 }
-  price => !numeric.decimal_type { fraction_digits: 2 }
-  order => { items: count  total: price }
+  count => !meta.count_type { min: 1 }
+  codes => !meta.code_list { element_type: text }
+  order => { items: count  codes: codes }
 }

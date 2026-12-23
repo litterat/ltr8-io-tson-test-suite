@@ -3,7 +3,7 @@
 {
   spec: "[TSON-SCHEMA] §5.2"
   description: """
-    `v` is typed per instance: `5` is an `int32` where the first cell's `kind` says so, and is no `point` where the
+    `v` is typed per instance: `5` is a `meta.count` where the first cell's `kind` says so, and is no `point` where the
     second's does.
     """
   error: {

@@ -3,8 +3,8 @@
 {
   spec: "[TSON-SCHEMA] §2.2.3"
   description: """
-    numeric.tn declares its constructors under `numeric`, a map the kernel also declares, so a schema importing it
-    has `numeric` in its namespace and cannot declare an entry of that name that is no schema map.
+    link-geo.tn declares `geo.address` under a map `geo`, so a schema importing it has `geo` in its namespace and
+    cannot declare an entry of that name that is no schema map.
     """
   error: { category: resolver }
 }

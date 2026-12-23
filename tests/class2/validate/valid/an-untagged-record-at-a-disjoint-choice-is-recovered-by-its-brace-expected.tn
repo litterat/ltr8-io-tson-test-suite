@@ -3,7 +3,7 @@
 {
   spec: "[TSON-SCHEMA] §5.4"
   description: """
-    `( order | [text] | int32 )` is disjoint by form, so a value at it may omit the tag and is recovered by the
+    `( order | [text] | meta.count )` is disjoint by form, so a value at it may omit the tag and is recovered by the
     encoding's form resolution plus the delimiter: an untagged brace is the record variant `order`. A reader that
     gives an untagged value to a scalar-class variant only refuses it.
     """

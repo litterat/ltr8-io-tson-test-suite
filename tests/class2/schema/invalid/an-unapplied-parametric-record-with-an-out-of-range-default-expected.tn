@@ -4,8 +4,8 @@
   spec: "[TSON-SCHEMA] §5.10, [TSON-SCHEMA] §5.2"
   description: """
     A literal value stands only under a type that names no parameter, so it is judged at the parametric record's
-    declaration as any record's is: `500` is no `int8`, and a field's default is a value of its declared type. Nothing
-    applies `t`, and it is a resolver error at `t`.
+    declaration as any record's is: `500` is no `byte`, a count of at most 255, and a field's default is a value of its
+    declared type. Nothing applies `t`, and it is a resolver error at `t`.
     """
   error: {
     category: resolver

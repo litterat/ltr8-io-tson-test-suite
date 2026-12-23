@@ -4,7 +4,7 @@
   spec: "[TSON-SCHEMA] §5.3, [TSON-SCHEMA] §7.2"
   description: """
     A value at a field typed by a tuple written in place is read position by position, `red` against `text` and `3`
-    against `int32`.
+    against `meta.count`.
     """
   valid: _
 }

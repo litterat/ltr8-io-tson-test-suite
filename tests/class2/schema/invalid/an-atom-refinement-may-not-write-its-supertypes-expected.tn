@@ -3,9 +3,9 @@
 {
   spec: "[TSON-SCHEMA] §4.1"
   description: """
-    An atom refinement's chain is the resolver's too: `!int32 ^ { ... }` already makes `age` IS-A
-    `int32`, and a binding naming the chain is a claim no refinement makes, refused as a binding of a
-    facet the constructor does not offer would be.
+    An atom refinement's chain is the resolver's too: `!bounded ^ { ... }` already makes `age` IS-A `bounded` and so
+    `meta.count`, and a binding naming the chain is a claim no refinement makes, refused as a binding of a facet the
+    constructor does not offer would be.
     """
   error: {
     category: resolver

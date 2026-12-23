@@ -3,7 +3,7 @@
 {
   spec: "[TSON-SCHEMA] §5.2, [TSON-SCHEMA] §7.2"
   description: """
-    A record written in place is closed under its type as any record is: `z` is no field of `{ x: int32  y: int32 }`.
+    A record written in place is closed under its type as any record is: `z` is no field of `{ x: byte  y: byte }`.
     """
   error: {
     category: validation

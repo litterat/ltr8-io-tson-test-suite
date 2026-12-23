@@ -3,7 +3,7 @@
 {
   spec: "[TSON-SCHEMA] §7.9"
   description: """
-    `count` is extern-foreign.tn's integer with a minimum of 0.
+    `count` is extern-foreign.tn's count with a minimum of 1.
     """
   error: {
     category: validation

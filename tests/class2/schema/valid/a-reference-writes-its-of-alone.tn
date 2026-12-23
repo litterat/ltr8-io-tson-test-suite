@@ -1,9 +1,8 @@
 !!id:"https://tson.io/test-suite/class2/schema/valid/a-reference-writes-its-of-alone.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
-!!import:"https://tson.io/2027/41/m/uuid.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
 !schema {
-  stock_id    => !uuid_type {}
-  customer_id => !uuid_type {}
-  count       => !numeric.integer_type {}
-  any_id      => !meta.ref { of: uuid_type }
+  stock_id    => !meta.count_type {}
+  customer_id => !meta.count_type {}
+  label       => !unicode.text_type {}
+  any_id      => !meta.ref { of: meta.count_type }
 }

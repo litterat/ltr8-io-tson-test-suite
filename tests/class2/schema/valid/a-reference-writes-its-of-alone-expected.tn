@@ -3,21 +3,21 @@
 {
   spec: "[TSON-SCHEMA] §4.2, [TSON-SCHEMA] §8.1"
   description: """
-    A reference's resolved form is its authored facets alone, here `of`. The names it admits -- the entries whose
-    value is of `uuid_type`, the two ids and not `count` -- are the linker's judgement over the closure of the
-    schema that links it, derived and never written, so nothing beside the facets is a fact of the body. A reference
-    is a set of names and carries no `disjoint`: that is a sum's fact.
+    A reference's resolved form is its authored facets alone, here `of`. The names it admits -- the entries whose value
+    is of `meta.count_type`, the two ids and the kernel's `meta.count`, and not `label` -- are the linker's judgement
+    over the closure of the schema that links it, derived and never written, so nothing beside the facets is a fact of
+    the body. A reference is a set of names and carries no `disjoint`: that is a sum's fact.
     """
   valid: {
     resolved: """
       !schema {
-        stock_id => !uuid_type {}
+        stock_id => !meta.count_type {}
 
-        customer_id => !uuid_type {}
+        customer_id => !meta.count_type {}
 
-        count => !numeric.integer_type {}
+        label => !unicode.text_type {}
 
-        any_id => !meta.ref { of: uuid_type }
+        any_id => !meta.ref { of: meta.count_type }
       }
       """
   }

@@ -3,7 +3,7 @@
 {
   spec: "[TSON-SCHEMA] §5.4"
   description: """
-    `( order | [text] | int32 )` is disjoint by form, so an untagged bracket is the list variant `[text]`, a type
+    `( order | [text] | meta.count )` is disjoint by form, so an untagged bracket is the list variant `[text]`, a type
     written in place inside a choice written in place.
     """
   valid: _

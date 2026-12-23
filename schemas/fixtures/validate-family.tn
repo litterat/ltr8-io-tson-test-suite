@@ -1,14 +1,11 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/validate-family.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 @doc:"""
   A subtype family, both ways a position typed by one is read ([TSON-SCHEMA] §5.2).
-
   `pet` dispatches on its members: it declares a selector (`=?`) and each member pins it, so a value at a `pet` position is
   placed by reading the member it already carries and needs no tag at all. `shape` is ABSTRACT: it declares
   no discriminator, so the tag is the only selector and is required. Both bases are abstract — neither has
   direct instances — and that is what makes a tag naming either of them select nothing.
-
   `outcome` is a **parametric record** marked ABSTRACT, and `abstract` on a parametric record is each application's
   `extension` ([TSON-SCHEMA] §5.10), so `outcome<text>` is an abstract record, declared as `outcome_of`. `won` composes
   `outcome<T>`, so `won<text>`, declared as `won_of`, IS-A the entry `outcome<text>` denotes and is its one
@@ -16,15 +13,16 @@
   the one name an application has: a tag naming `won_of` selects the member, and one naming `outcome_of`
   selects nothing. `final` is refused on a parametric record, and no vector states that here — it is a schema-layer
   refusal.
-
-  `frame` pins with `= 0xFF` where the documents write `255`, which is the case a processor comparing
-  tokens rather than values gets wrong while passing everything else here: §4.3 makes those one integer,
-  and the pin and the member's value are decoded by the same parser before either is compared.
-
+  `frame` pins with `= "FF"` where the documents write `ff`, which is the case a processor comparing
+  tokens rather than values gets wrong while passing everything else here: `opcode` is a text whose
+  normalization is ASCII_CASEFOLD, which makes those one value, and the pin and the member's value are put
+  into that form before either is compared.
   `holder` puts each family at a field position. A document's own root type-ref names the position's type,
   so reading a family at the root would be testing the root convention rather than the family.
   """
 !schema {
+  opcode => !unicode.text_type { normalization: ASCII_CASEFOLD }
+
   pet => abstract {
     pet_type: text =?
     name: text
@@ -41,21 +39,21 @@
   }
 
   shape => abstract {
-    area: int32
+    area: meta.count
   }
 
   square => shape & {
-    side: int32
+    side: meta.count
   }
 
   frame => abstract {
-    opcode: int32 =?
+    opcode: opcode =?
     payload: text
   }
 
   ping => frame & {
-    opcode?: = 0xFF
-    seq: int32
+    opcode?: = "FF"
+    seq: meta.count
   }
 
   outcome => abstract <T> {
