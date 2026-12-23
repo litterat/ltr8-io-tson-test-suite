@@ -1,12 +1,13 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/validate-recursive-application.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 @doc:"""
-  A recursive parametric record closed by a declaration ([TSON-SCHEMA] §5.10): the nested `node<int32>` that
+  A recursive parametric record closed by a declaration ([TSON-SCHEMA] §5.10): the nested `node<byte>` that
   substituting `next` leaves is the application `node_int` is closing, so `next` names `node_int` and a list of any
   length reads through the one declaration.
+  `byte` is a count of at most 255.
   """
 !schema {
+  byte     => !meta.count ^ { max: 255 }
   node     => <T> { value: T  next?: node<T> }
-  node_int => node<int32>
+  node_int => node<byte>
 }

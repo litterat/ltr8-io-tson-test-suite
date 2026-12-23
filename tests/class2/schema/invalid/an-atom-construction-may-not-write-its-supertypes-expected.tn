@@ -5,7 +5,7 @@
   description: """
     The chain is `type`'s, which every type constructor composes, so every type body has the slot, an atom family's
     instance included -- and no declaration writes it. Construction transfers kind, not IS-A, so `age` built with
-    `!integer_type` has an empty chain; one that IS-A `int32` is written `!int32 ^ { ... }`.
+    `!meta.count_type` has an empty chain; one that IS-A `meta.count` is written `!meta.count ^ { ... }`.
     """
   error: {
     category: resolver

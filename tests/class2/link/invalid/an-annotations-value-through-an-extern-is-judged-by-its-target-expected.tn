@@ -3,7 +3,7 @@
 {
   spec: "[TSON-SCHEMA] §6, [TSON-SCHEMA] §5.13"
   description: """
-    The value of `@count_x` is read against extern-foreign.tn's `count`, whose minimum is 0, so the schema does not
+    The value of `@count_x` is read against extern-foreign.tn's `count`, whose minimum is 1, so the schema does not
     load.
     """
   error: { category: resolver }

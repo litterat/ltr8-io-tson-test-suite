@@ -7,6 +7,6 @@
     both, are bound in its namespace as they are in any importer's.
     """
   valid: {
-    binds: [money date temporal.date_type meta.record]
+    binds: [money geo.address meta.record]
   }
 }

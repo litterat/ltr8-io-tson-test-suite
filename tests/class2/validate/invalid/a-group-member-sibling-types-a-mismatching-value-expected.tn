@@ -3,7 +3,7 @@
 {
   spec: "[TSON-SCHEMA] §5.2, [TSON-SCHEMA] §5.11"
   description: """
-    Written first, a group member sibling types `v` as any sibling does: `300` is no `int8`.
+    Written first, a group member sibling types `v` as any sibling does: `300` is no `byte`.
     """
   error: {
     category: validation

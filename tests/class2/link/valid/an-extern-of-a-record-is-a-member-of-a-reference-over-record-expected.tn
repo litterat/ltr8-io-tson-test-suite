@@ -5,7 +5,7 @@
   description: """
     A reference over a constructor admits an extern where the foreign entry's constructor is that constructor or
     IS-A it, judged by identity: both schemas hold one kernel, so `meta.ref<meta.record>` admits an extern of a
-    record and `meta.ref<numeric.integer_type>` an extern of an integer refinement.
+    record and `meta.ref<meta.count_type>` an extern of a count refinement.
     """
   valid: {
     binds: [holder]

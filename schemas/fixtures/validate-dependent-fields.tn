@@ -1,25 +1,26 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/validate-dependent-fields.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 @doc:"""
   Dependent fields: `cell.v` is typed `kind!`, so each cell's `v` is read against the type its own `kind` names.
-  `defaulted.kind` defaults to `int32` and `int_cell` pins it, so either supplies the type when `kind` is absent.
-  `shaped.kind` is a `meta.ref<meta.record>`, which holds the names of the types built with `record`, such as
-  `point`, and of no other type. `box` is a parametric record, which no value is read against until it is
-  applied. `slot` is a family discriminated on its sibling `kind`, each member pinning it. `grouped.kind` is a field
-  group's member, absent when `name` is chosen, and `labelled.v` is a dependent field that is a group's member itself.
+  `defaulted.kind` defaults to `byte`, a count of at most 255, and `int_cell` pins it to `meta.count`, so either
+  supplies the type when `kind` is absent. `shaped.kind` is a `meta.ref<meta.record>`, which holds the names of the
+  types built with `record`, such as `point`, and of no other type. `box` is a parametric record, which no value is
+  read against until it is applied. `slot` is a family discriminated on its sibling `kind`, each member pinning it.
+  `grouped.kind` is a field group's member, absent when `name` is chosen, and `labelled.v` is a dependent field that
+  is a group's member itself.
   """
 !schema {
-  point     => { x: int32  y: int32 }
+  byte      => !meta.count ^ { max: 255 }
+  point     => { x: meta.count  y: meta.count }
   records   => meta.ref<meta.record>
   cell      => { kind: meta.type_ref  v?: kind! }
-  int_cell  => cell & { kind?: = int32 }
-  defaulted => { kind?: meta.type_ref ~ int32  v?: kind! }
+  int_cell  => cell & { kind?: = meta.count }
+  defaulted => { kind?: meta.type_ref ~ byte  v?: kind! }
   shaped    => { kind: records  v?: kind! }
   sheet     => { cells: [cell] }
   box       => <T> { item: T }
   slot      => abstract { kind: meta.type_ref =?  v?: kind! }
-  int_slot  => slot & { kind?: = int32 }
+  int_slot  => slot & { kind?: = meta.count }
   text_slot => slot & { kind?: = text }
   rack      => { s: slot }
   grouped   => { ( kind: meta.type_ref | name: text )  v?: kind! }

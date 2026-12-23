@@ -3,7 +3,7 @@
 {
   spec: "[TSON-SCHEMA] §5.2, [TSON-SCHEMA] §5.3"
   description: """
-    An atom construction is nominal and is introduced by a named declaration: `!numeric.integer_type { min: 0 }` at
+    An atom construction is nominal and is introduced by a named declaration: `!meta.count_type { min: 0 }` at
     a field is refused, a `!` construction never being admitted at a field position.
     """
   error: {

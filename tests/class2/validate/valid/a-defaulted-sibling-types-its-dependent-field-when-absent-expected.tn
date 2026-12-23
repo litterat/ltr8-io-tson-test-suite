@@ -3,7 +3,7 @@
 {
   spec: "[TSON-SCHEMA] §5.2"
   description: """
-    An absent sibling's default applies before the dependent field is read: `kind` is omitted, so it is `int32`, and
+    An absent sibling's default applies before the dependent field is read: `kind` is omitted, so it is `byte`, and
     `v` reads `7` as one.
     """
   valid: _

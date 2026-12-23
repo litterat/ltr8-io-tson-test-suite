@@ -2,6 +2,6 @@
 !!import:"https://tson.io/test-suite/schemas/validate-sidecar.tn"
 {
   spec: "[TSON-SCHEMA] §4.2"
-  description: "A kind's members are every type in the schema's closure built with its constructor, and uuid.tn's `uuid => !uuid_type {}` is in that closure as much as the schema's own ids are: nobody lists it, and its name is a value of the kind."
+  description: "A kind's members are every type in the schema's closure built with its constructor, and the kernel's `meta.count => !meta.count_type {}` is in that closure as much as the schema's own ids are: nobody lists it, and its name is a value of the kind."
   valid: _
 }

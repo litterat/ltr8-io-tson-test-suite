@@ -4,7 +4,7 @@
   spec: "[TSON-SCHEMA] §5.3, [TSON-SCHEMA] §7.2"
   description: """
     An element at an array written in place, itself nested in a map written in place, is read against the element
-    type: `99999999999` is outside `int32`'s range, a validation error at that element.
+    type: `99999999999` is above `byte`'s maximum of 255, a validation error at that element.
     """
   error: {
     category: validation

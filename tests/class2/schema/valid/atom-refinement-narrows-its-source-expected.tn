@@ -5,12 +5,14 @@
   description: """
     An atom refinement merges with its source rather than replacing it: the resolved body carries every facet the source
     had settled, not only the ones the refinement restated. Its tag is the atom constructor family's, and its chain is
-    complete: the name it refined, and int32's own supertype integer.
+    complete: the name it refined, and bounded's own supertype meta.count.
     """
   valid: {
     resolved: """
       !schema {
-        small => !numeric.integer_type { chain: { supertypes: [int32 integer] }  size: { bits: 32  signed: true }  min: 0  max: 10 }
+        bounded => !meta.count_type { chain: { supertypes: [meta.count]  subtypes: [small] }  max: 10 }
+
+        small => !meta.count_type { chain: { supertypes: [bounded meta.count] }  min: 1  max: 10 }
       }
       """
   }

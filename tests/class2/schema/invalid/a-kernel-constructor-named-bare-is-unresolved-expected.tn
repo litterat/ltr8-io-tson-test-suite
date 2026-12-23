@@ -3,10 +3,10 @@
 {
   spec: "[TSON-SCHEMA] §3.3.1, [TSON-SCHEMA] §5.12"
   description: """
-    The kernel's constructors are members of its schema map `meta`, and no document of numeric.tn's closure
-    declares one at its root, so a bare `integer_type` in a schema importing numeric.tn names nothing: every name resolves
-    from the root, with no lexical scope to reach into `meta`. The constructor is applied by its path,
-    `!numeric.integer_type`.
+    The kernel's constructors are members of its schema maps, `meta.count_type` of `meta`, and no document of the
+    kernel's closure declares one at its root, so a bare `count_type` in a schema importing meta.tn names nothing:
+    every name resolves from the root, with no lexical scope to reach into `meta`. The constructor is applied by its
+    path, `!meta.count_type`.
     """
   error: {
     category: resolver

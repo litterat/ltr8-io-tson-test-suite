@@ -1,5 +1,5 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/extern-library.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
 !!import:"https://tson.io/test-suite/schemas/fixtures/extern-order-1.tn"
 @doc:"""
   A fixture schema holding one entry of each sort an extern ([TSON-SCHEMA] §5.13) may or may not name: types a
@@ -11,12 +11,12 @@
 !schema {
   rec       => { a: text }
   pet       => abstract { name: text }
-  count     => !integer ^ { min: 0 }
+  count     => !meta.count ^ { min: 1 }
   colour    => !enum [red green]
-  either    => (text | int32)
+  either    => (text | meta.count)
   names     => [text]
-  lookup    => { text => int32 }
-  pair      => [text, int32]
+  lookup    => { text => meta.count }
+  pair      => [text, meta.count]
   rec_alias => rec
   box       => <T> { v: T }
   text_box  => box<text>

@@ -1,17 +1,18 @@
 !!id:"https://tson.io/test-suite/class2/link/invalid/pins-that-differ-only-in-radix.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
+  code => !unicode.text_type { normalization: ASCII_CASEFOLD }
+
   frame => abstract {
-    opcode: int32 =?
+    opcode: code =?
     payload: text
   }
 
   ping => frame & {
-    opcode?: = 255
+    opcode?: = ff
   }
 
   pong => frame & {
-    opcode?: = 0xFF
+    opcode?: = "FF"
   }
 }

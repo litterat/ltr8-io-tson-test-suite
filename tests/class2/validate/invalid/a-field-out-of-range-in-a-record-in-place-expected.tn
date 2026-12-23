@@ -3,7 +3,7 @@
 {
   spec: "[TSON-SCHEMA] §5.10, [TSON-SCHEMA] §7.2"
   description: """
-    A field of a record in place is read against its type as in a declared record: `size` is an `int32`, so
+    A field of a record in place is read against its type as in a declared record: `size` is a `byte`, so
     4294967296 is a range violation located by its path, `/p/size`.
     """
   error: {

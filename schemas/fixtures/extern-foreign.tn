@@ -1,5 +1,5 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/extern-foreign.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
 @doc:"""
   A fixture schema whose entries extern-holder.tn names through externs ([TSON-SCHEMA] §5.13), one of each sort a
   value read through an extern can have: a record holding a record of its own, an abstract record selected by tag
@@ -13,14 +13,14 @@
   memo    => { note: text }
   pet     => abstract { name: text }
   dog     => pet & { barks: boolean }
-  shape   => abstract { kind: text =?  size: int32 }
+  shape   => abstract { kind: text =?  size: meta.count }
   circle  => shape & { kind?: = "circle" }
-  count   => !integer ^ { min: 0 }
+  count   => !meta.count ^ { min: 1 }
   colour  => !enum [red green]
-  either  => (text | int32)
+  either  => (text | meta.count)
   names   => [text]
-  lookup  => { text => int32 }
-  pair    => [text, int32]
+  lookup  => { text => meta.count }
+  pair    => [text, meta.count]
   holder  => { any: meta.declared }
   label   => text
 }

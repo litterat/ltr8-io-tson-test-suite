@@ -1,7 +1,7 @@
 !!id:"https://tson.io/test-suite/class2/validate/valid/a-pin-is-matched-as-a-value-and-not-as-a-token-expected.tn"
 !!import:"https://tson.io/test-suite/schemas/validate-sidecar.tn"
 {
-  spec: "[TSON-SCHEMA] §4.3"
-  description: "The schema pins `= 0xFF` and the document writes 255, which §4.3 makes one integer: the pin and the stated value are decoded by the same parser before either is compared. `seq` is a field only `ping` declares, so a processor comparing spellings finds no member and fails here while passing every other vector in this set."
+  spec: "[TSON-SCHEMA] §4.3, [TSON-SCHEMA] §5.5"
+  description: "The schema pins `= \"FF\"` and the document writes ff, which a text whose normalization is ASCII_CASEFOLD makes one value: the pin and the stated value are put into that form before either is compared. `seq` is a field only `ping` declares, so a processor comparing spellings finds no member and fails here while passing every other vector in this set."
   valid: _
 }

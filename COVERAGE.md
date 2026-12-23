@@ -69,7 +69,7 @@ A vector naming two sections counts under both, so this column sums to more than
 | [TSON-SCHEMA] §5.4 | 77 | link, schema, validate |
 | [TSON-DATA] §5.4 | 8 | validate |
 | §5.5 | 9 | schema, vocabulary |
-| [TSON-SCHEMA] §5.5 | 245 | link, schema, validate |
+| [TSON-SCHEMA] §5.5 | 247 | link, schema, validate |
 | [TSON-DATA] §5.5 | 2 | validate |
 | [TSON-SCHEMA] §5.6 | 67 | link, schema, validate |
 | [TSON-SCHEMA] §5.7 | 117 | link, schema, validate |

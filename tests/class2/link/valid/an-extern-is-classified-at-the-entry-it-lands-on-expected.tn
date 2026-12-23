@@ -4,7 +4,7 @@
   spec: "[TSON-SCHEMA] §5.13"
   description: """
     An extern is classified for disjointness at the foreign entry it lands on, in the namespace that declares
-    it: two foreign records share the brace class, and a foreign record beside a foreign integer is disjoint.
+    it: two foreign records share the brace class, and a foreign record beside a foreign count is disjoint.
     """
   valid: {
     binds: [order_v1 order_v2 count_x]

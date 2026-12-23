@@ -1,6 +1,5 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/an-atom-construction-may-not-write-its-supertypes.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
-  age => !numeric.integer_type { chain: { supertypes: [int32] }  min: 0 }
+  age => !meta.count_type { chain: { supertypes: [meta.count] }  max: 150 }
 }

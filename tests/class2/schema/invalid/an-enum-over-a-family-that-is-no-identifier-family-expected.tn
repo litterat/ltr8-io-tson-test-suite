@@ -5,9 +5,7 @@
   description: """
     An enum's members are names, equal only to themselves under their type's equality, and its
     `name_type` must be an identifier family -- an atom-family instance whose constructor IS-A
-    `identifier_type`. So `name_type: integer` is refused at schema load. A numeric value set is `integer`'s own `members` facet
-    (`!integer ^ { members: [80 443] }`), where `80` and `0x50` are one member; as labels they would
-    be two.
+    `identifier_type`. So `name_type: meta.count` is refused at schema load.
     """
   error: {
     category: resolver

@@ -1,5 +1,5 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/extern-holder.tn"
-!!import:"https://tson.io/2027/41/m/numeric.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
 @doc:"""
   A fixture schema reading values through externs ([TSON-SCHEMA] §5.13, §7.9): an extern of each entry of
   extern-foreign.tn, an extern of extern-nested-mid.tn's `holder`, an alias of an extern, and `all`, whose fields
@@ -24,13 +24,13 @@
   label_x  => !meta.extern { schema: "https://tson.io/test-suite/schemas/fixtures/extern-foreign.tn"  type: label }
   nest_x   => !meta.extern { schema: "https://tson.io/test-suite/schemas/fixtures/extern-nested-mid.tn"  type: holder }
   rec_alias => rec_x
-  memo      => { other: int32 }
+  memo      => { other: meta.count }
   page      => <T> { items: [T] }
   paged     => page<rec_x>
   all       => {
     r?: rec_x  p?: pet_x  d?: dog_x  s?: shape_x  c?: count_x  col?: colour_x  e?: either_x  n?: names_x
     l?: lookup_x  t?: pair_x  h?: holder_x  ra?: rec_alias  nest?: nest_x
     els?: [rec_x]  m?: { text => rec_x }  keys?: { count_x => text }  tup?: [rec_x, text]
-    dis?: (rec_x | int32)  any?: meta.declared  pg?: page<rec_x>  pd?: paged
+    dis?: (rec_x | meta.count)  any?: meta.declared  pg?: page<rec_x>  pd?: paged
   }
 }
