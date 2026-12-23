@@ -1,6 +1,5 @@
 !!id:"https://tson.io/test-suite/class2/schema/refused/a-restricted-character-in-a-parametric-records-fixed-value.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
 !schema {
   slug => !unicode.identifier_type { continue_add: "-" }
 

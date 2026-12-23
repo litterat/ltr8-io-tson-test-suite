@@ -1,8 +1,8 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/validate-core-containers.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
+!!import:"https://tson.io/2027/41/m/numeric.tn"
 @doc:"""
-  Fields typed by core's container constructors the way an author writes them. `set<text>` constructs
+  Fields typed by the kernel's container constructors the way an author writes them. `set<text>` constructs
   through the root's `set`, an alias of `meta.set_type` ([TSON-SCHEMA] §5.3): a set with no bound of its
   own, `set_type`'s bounds being `array`'s, so the empty set is a set. A one-position tuple is the one the
   bracket sugar cannot spell, `[T]` being an array, so it is declared with `meta.tuple` in its positional

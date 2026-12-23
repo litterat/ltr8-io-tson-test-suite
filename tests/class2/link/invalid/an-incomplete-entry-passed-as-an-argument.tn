@@ -1,5 +1,5 @@
 !!id:"https://tson.io/test-suite/class2/link/invalid/an-incomplete-entry-passed-as-an-argument.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
 !schema {
   nonempty => !meta.array ^ { min_items: 1 }
   box      => <T> { v: T }

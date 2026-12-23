@@ -1,6 +1,5 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/a-tagged-enum-construction-at-a-field-is-refused.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
 !schema {
   post => {
     status: !enum [OPEN DONE]

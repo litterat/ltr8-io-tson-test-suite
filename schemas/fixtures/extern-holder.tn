@@ -1,5 +1,5 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/extern-holder.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
+!!import:"https://tson.io/2027/41/m/numeric.tn"
 @doc:"""
   A fixture schema reading values through externs ([TSON-SCHEMA] §5.13, §7.9): an extern of each entry of
   extern-foreign.tn, an extern of extern-nested-mid.tn's `holder`, an alias of an extern, and `all`, whose fields

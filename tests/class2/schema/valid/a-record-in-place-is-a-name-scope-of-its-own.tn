@@ -1,6 +1,6 @@
 !!id:"https://tson.io/test-suite/class2/schema/valid/a-record-in-place-is-a-name-scope-of-its-own.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
+!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
   order => { comer: int32  at: { corner: int32 } }
 }

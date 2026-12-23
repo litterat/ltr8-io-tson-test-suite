@@ -1,6 +1,6 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/validate-same-document-incomplete-entry.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
+!!import:"https://tson.io/2027/41/m/numeric.tn"
 @doc:"""
   An incomplete entry and its completions in one document, each completion written before the entry it
   completes: `counted`, an array left open whose completions are unordered, and `counts` and `tags`

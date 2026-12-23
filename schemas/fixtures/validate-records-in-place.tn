@@ -1,6 +1,6 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/validate-records-in-place.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
+!!import:"https://tson.io/2027/41/m/numeric.tn"
 @doc:"""
   Records in place ([TSON-SCHEMA] §5.10): `p: page<order>` closes in place to the record `page` states with `T` bound
   to `order`, a type with no name read where it is written, untagged, with the parametric record's field states. `ps`

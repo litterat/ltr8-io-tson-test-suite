@@ -1,5 +1,5 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/validate-meta-contribution.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
 @doc:"""
   A schema contributing an incomplete entry to the kernel's open namespace `meta`: `meta.code_list` is an array
   left open with `max_items` written as 4, and `codes` is its completion, naming it by its path.

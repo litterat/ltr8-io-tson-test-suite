@@ -1,5 +1,5 @@
 !!id:"https://tson.io/test-suite/class2/schema/valid/an-alias-of-an-incomplete-entry-is-another-name-for-it.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
 !schema {
   nonempty => !meta.array ^ { min_items: 1 }
   filled   => nonempty

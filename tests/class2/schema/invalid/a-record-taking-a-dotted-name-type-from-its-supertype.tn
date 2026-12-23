@@ -1,6 +1,5 @@
 !!id:"https://tson.io/test-suite/class2/schema/invalid/a-record-taking-a-dotted-name-type-from-its-supertype.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
 !schema {
   dotted        => !unicode.identifier_type { continue_add: "." }
   dotted_record => !meta.record { name_type: dotted  extension: ABSTRACT  fields: {} }

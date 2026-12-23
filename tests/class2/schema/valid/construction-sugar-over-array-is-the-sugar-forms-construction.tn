@@ -1,6 +1,6 @@
 !!id:"https://tson.io/test-suite/class2/schema/valid/construction-sugar-over-array-is-the-sugar-forms-construction.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
+!!import:"https://tson.io/2027/41/m/uuid.tn"
 !schema {
   post => {
     a: meta.array<uuid>

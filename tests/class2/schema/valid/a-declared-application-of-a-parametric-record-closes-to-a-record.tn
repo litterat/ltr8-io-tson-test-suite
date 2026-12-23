@@ -1,6 +1,6 @@
 !!id:"https://tson.io/test-suite/class2/schema/valid/a-declared-application-of-a-parametric-record-closes-to-a-record.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
+!!import:"https://tson.io/2027/41/m/numeric.tn"
 !schema {
   page      => <T> { items: [T]  total: int32 }
   text_page => page<text>

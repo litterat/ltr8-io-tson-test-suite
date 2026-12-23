@@ -1,5 +1,5 @@
 !!id:"https://tson.io/test-suite/class2/schema/valid/a-specification-address-is-any-text.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
 !schema {
   iso_week_type => meta.atom & atom.specification & {
     spec?: = "ISO 8601-1:2019, 5.2.4"

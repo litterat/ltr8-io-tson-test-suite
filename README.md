@@ -127,7 +127,7 @@ written.
 §2.2.3's import closure binds, what §5.4 derives for a choice, what §8.2's `subtypes` index holds,
 which type names a reference over a constructor admits, derived at link and never written.
 Linking derives a handful of things and merges a namespace, and a vector exercising one of them should
-not have to write out every entry of core.tn to say so.
+not have to write out every entry of the libraries it imports to say so.
 
 **`validate/` is where §8.1's `validation` category finally has vectors** — it is "reserved for data
 checked against a successfully loaded schema", which is exactly what a subject here is. The expected side
@@ -191,8 +191,7 @@ implementation under test, so a broken parser fails loudly rather than quietly a
 The circularity is the point.
 
 It also means the sidecars are held to their own schemas. `schemas/<layer>-sidecar.tn` is a real TSON
-schema importing the bundled core.tn, and through it numeric.tn, binary.tn, net.tn, uuid.tn, http.tn, docs.tn and the
-kernel, and each layer's sidecars import it with
+schema importing the kernel, meta.tn, and `sidecar-common.tn`, and each layer's sidecars import it with
 `!!import`. Each is one **field group** ([TSON-SCHEMA] §5.11) over the layer's outcomes, so exactly
 one of `valid`/`error`/`schema-document` is present and the member label *is* the outcome — there is
 no separate `outcome` field that could disagree with the payload beside it. `valid` cannot omit what
@@ -217,8 +216,10 @@ exactly what is on disk — the same reason the subject is a standalone file at 
 The cost is that the bundled schemas' identities carry the spec revision, so a revision bump rewrites them
 in every subject that imports one, as it rewrites them in the fixtures. meta.tn is the kernel; numeric.tn,
 binary.tn, temporal.tn, net.tn, uuid.tn and http.tn are the data-format libraries and docs.tn the documentation
-annotations, each importing the kernel alone; and core.tn imports all of them but temporal.tn and declares nothing, so
-a subject naming a temporal type imports temporal.tn too. Each keeps its root to the vocabulary an author writes and
+annotations, each importing the kernel alone; and core.tn imports all of them but temporal.tn and declares nothing. A
+schema document imports each library whose names it writes, on a line of its own, and one naming only the kernel's
+imports meta.tn alone, so what a vector depends on is in its own header; only the vectors about core.tn import it
+(RUNNER.md states the rule). Each bundled schema keeps its root to the vocabulary an author writes and
 its machinery under a nested map of its own name, `meta` (open), `numeric`, `binary`, `temporal`, `net` or `http`, but
 uuid.tn, which declares no map, its constructor being at its root beside `uuid`, and docs.tn, which has no machinery:
 

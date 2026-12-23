@@ -1,6 +1,5 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/validate-nested-choice-extern.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
 @doc:"""
   Choices of extern-choices.tn named through externs ([TSON-SCHEMA] §5.13, §5.4). `narrow_x` reaches a disjoint
   choice and is a variant of `outer`, which is not disjoint, a nested choice having no class. `either_x` reaches a

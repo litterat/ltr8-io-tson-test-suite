@@ -1,6 +1,5 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/link-handler-api.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
 @doc:"""
   Two families and records holding a member of each. `handler` is abstract and selects its members by tag; `route`
   selects its members by the pin on `kind` ([TSON-SCHEMA] §5.2), and declares one, `get`. An importing schema adds

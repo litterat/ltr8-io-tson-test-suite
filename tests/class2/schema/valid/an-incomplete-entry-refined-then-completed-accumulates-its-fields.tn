@@ -1,5 +1,5 @@
 !!id:"https://tson.io/test-suite/class2/schema/valid/an-incomplete-entry-refined-then-completed-accumulates-its-fields.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
 !schema {
   bounded  => !meta.array ^ { min_items: 2 }
   capped   => !bounded ^ { max_items: 5 }

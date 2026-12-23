@@ -141,9 +141,16 @@ skip is how a corpus stops measuring anything.
 ## Every subject is a complete document
 
 A subject carries its own header: an optional `!!id`, then an `!!import` for each schema it needs, each named
-by its full, unpinned identity (`https://tson.io/2027/41/m/core.tn`). A runner adds nothing to it and feeds it
+by its full, unpinned identity (`https://tson.io/2027/41/m/numeric.tn`). A runner adds nothing to it and feeds it
 as it is on disk (rule 1). The bundled schemas' identities carry the spec revision, so a revision bump rewrites
 them in every subject, as it rewrites them in the fixtures; nothing else in the corpus moves with the revision.
+
+A schema document, subject or fixture, imports each bundled library whose names it writes, one `!!import` apiece, in
+the order numeric.tn, binary.tn, temporal.tn, net.tn, uuid.tn, http.tn, docs.tn; one naming only the kernel's names
+imports meta.tn alone. A name a document writes never reaches it only through another document's imports. A data
+document importing a single schema imports the library its data names, or a fixture importing it. core.tn, which imports
+numeric.tn, binary.tn, net.tn, uuid.tn, http.tn and docs.tn and declares nothing, is imported only by the vectors
+about core.tn itself.
 
 **The corpus's own schemas are named by their path under `schemas/`**: `fixtures/link-money.tn` is
 `https://tson.io/test-suite/schemas/fixtures/link-money.tn`, which a runner serves from its checkout. That is a

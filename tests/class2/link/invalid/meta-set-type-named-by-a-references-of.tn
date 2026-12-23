@@ -1,5 +1,5 @@
 !!id:"https://tson.io/test-suite/class2/link/invalid/meta-set-type-named-by-a-references-of.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
+!!import:"https://tson.io/2027/41/m/meta.tn"
 !schema {
   sets => !meta.ref { of: meta.set_type }
 }

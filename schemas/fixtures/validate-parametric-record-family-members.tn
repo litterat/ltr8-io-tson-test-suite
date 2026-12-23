@@ -1,6 +1,6 @@
 !!id:"https://tson.io/test-suite/schemas/fixtures/validate-parametric-record-family-members.tn"
 !!import:"https://tson.io/2027/41/m/meta.tn"
-!!import:"https://tson.io/2027/41/m/core.tn"
+!!import:"https://tson.io/2027/41/m/numeric.tn"
 @doc:"""
   No position names a parametric record, so a family whose members are applications is based on a record
   ([TSON-SCHEMA] §5.10). `boxed` is the abstract base, `box` composes it, and `bt` declares an application of
